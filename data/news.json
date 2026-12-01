@@ -1,5 +1,234 @@
 [
   {
+    "id": "2026-12-01-ergo-1-0",
+    "date": "2026-12-01",
+    "title": "Amazon releases Ergo 1.0, a 1.1-trillion-parameter open-weights agent model",
+    "summary": "Amazon's Frontier Model Research team released Ergo 1.0, a 1.1T-total / 55B-active mixture-of-experts model built for agentic coding and long-running enterprise tasks, with weights on Hugging Face under the Amazon Ergo Open-Weights License, which allows commercial use. It is on Amazon Bedrock at $1.00 input / $3.00 output per million tokens with a 1M-token context and 128K output; it is text-only and always reasons. Amazon's launch table reports DeepSWE 74.2 and Terminal-Bench 4.0 46.2.",
+    "category": "release",
+    "companies": [
+      "amazon"
+    ],
+    "modelIds": [
+      "ergo-1-0"
+    ],
+    "sourceName": "Amazon",
+    "sourceUrl": "https://www.aboutamazon.com/amazon-ergo"
+  },
+  {
+    "id": "2026-12-01-openai-aws-reinvent",
+    "date": "2026-12-01",
+    "title": "OpenAI and AWS expand their partnership at re:Invent, bringing GPT-6 Cyber to Bedrock",
+    "summary": "At AWS re:Invent, OpenAI said GPT-6 Cyber is available on Amazon Bedrock through the vetted Daybreak Red tier and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, with GPT-6.2 Cyber coming soon. OpenAI is funding up to $25 million in AWS credits, $50,000 per eligible customer in essential-services industries, for Daybreak models on Bedrock until March 31, 2027. The companies also announced Codex on Bedrock, Amazon Bedrock Managed Agents for OpenAI in public preview, and joint forward-deployed engineers from AWS, OpenAI and the OpenAI Deployment Company. OpenAI says its models have grown faster than any other provider's on Bedrock in under six months.",
+    "category": "company",
+    "companies": [
+      "openai",
+      "amazon"
+    ],
+    "modelIds": [
+      "gpt-6-cyber",
+      "gpt-6-sol",
+      "gpt-6-luna"
+    ],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/"
+  },
+  {
+    "id": "2026-12-01-cellgemma",
+    "date": "2026-12-01",
+    "title": "Google DeepMind releases CellGemma, an open model that predicts how cells respond to treatments",
+    "summary": "Google DeepMind released CellGemma under Apache 2.0, a model built on the Gemma 4 E4B architecture and trained on more than 564 million cell states to predict how human cells respond to small-molecule drugs, cytokines, CRISPR gene edits and treatments seen in patient tumour data. DeepMind says it captures nearly 50% more true biological signal than a population-average baseline and was the only model in its study to beat that baseline on all 32 gene-expression evaluations. In a cancer case study the team ran over a million virtual experiments across nearly 20,000 genes and 15,000 drugs; drugs it prioritised raised GPNMB levels in thyroid cancer cells enough for GPNMB-targeting CAR T cells to kill them in the lab. Weights are on Hugging Face, with a preprint.",
+    "category": "research",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+  },
+  {
+    "id": "2026-12-01-nemotron-4-announced",
+    "date": "2026-12-01",
+    "title": "Nvidia announces Nemotron 4 in Ultra, Super and Lightning sizes, with Super due first in early 2027",
+    "summary": "At GTC Washington, D.C., Nvidia announced Nemotron 4, its next open-model family for coding and agents, in three sizes: Ultra, the largest; Super, aimed at agents and due first, in early 2027; and Lightning, the cheapest, for high-volume routine work. It also announced Nemotron Decision, its first decision model, which routes each task to the most suitable model, alongside new open models for biotech, autonomous vehicles, robotics and structured data. No benchmark figures, parameter counts or licence terms were given, and only Super has a release window.",
+    "category": "company",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+  },
+  {
+    "id": "2026-12-01-nvidia-model-risk-bench",
+    "date": "2026-12-01",
+    "title": "Nvidia and Microsoft launch Model Risk Bench, an open suite for measuring and reducing model risks",
+    "summary": "Nvidia announced Model Risk Bench, a GitHub-hosted suite built on joint risk-management work with Microsoft that pairs a shared risk taxonomy (cybersecurity, data protection, content, human-AI interaction and bias) with evaluations and post-training mitigations. Contributions include seven adversarial datasets from ALICE, a dozen benchmarks from Gray Swan, 50 agent environments from Straiker and four model-hardening case studies from Scale AI. Artificial Analysis is launching a Safety Index leaderboard comparing open-weight and proprietary models, starting with cybersecurity and content harms; Reflection is open-sourcing its Iris Cyber Probe and Iris Content Guard safeguards and Inflection AI an open safety dataset.",
+    "category": "benchmark",
+    "companies": [
+      "nvidia",
+      "microsoft",
+      "reflection",
+      "inflection"
+    ],
+    "modelIds": [],
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+  },
+  {
+    "id": "2026-12-01-huang-house-testimony",
+    "date": "2026-12-01",
+    "title": "Jensen Huang tells House China committees that Nvidia complied with export controls",
+    "summary": "Nvidia CEO Jensen Huang testified at a closed-door hearing before the heads of the House Foreign Affairs and China Select Committees, submitting a five-page written statement. He said Nvidia 'complied with all applicable export control and national security laws', did not sell restricted chips to customers it believed would divert them to China, and that to his knowledge the data-centre operator Megaspeed had not diverted chips there; he also said he did not believe Megaspeed's former executive Alice Huang was a Chinese intelligence asset. He repeated his case that limited chip sales to China support US AI leadership, while saying not every sale should be allowed. A public Senate Banking Committee hearing was scheduled for later in the week.",
+    "category": "policy",
+    "companies": [
+      "nvidia",
+      "U.S. House of Representatives"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+  },
+  {
+    "id": "2026-11-30-step-5",
+    "date": "2026-11-30",
+    "title": "StepFun releases Step 5",
+    "summary": "StepFun released the full version of Step 5, its 600B-total / 27B-active flagship, about ten weeks after Step 5 Preview, at the same $1.00 / $2.70 per-million-token price and with a 1M-token context. StepFun says it uses about half the Preview's output tokens per task; Artificial Analysis scores it 40 on its Intelligence Index. Unlike the Preview, its weights have not been released.",
+    "category": "release",
+    "companies": [
+      "stepfun"
+    ],
+    "modelIds": [
+      "step-5"
+    ],
+    "sourceName": "Artificial Analysis",
+    "sourceUrl": "https://artificialanalysis.ai/models/step-5"
+  },
+  {
+    "id": "2026-11-30-anthropic-pace-frontier",
+    "date": "2026-11-30",
+    "title": "Anthropic delays its next model's pretraining by at least six weeks as Amodei calls for laws to pace the frontier",
+    "summary": "In an essay, 'We must pace the frontier, part 2', Anthropic CEO Dario Amodei said Anthropic has pushed back pretraining of its next frontier model by at least six weeks, from November to January, to improve security around model weights and alignment, and will extend the delay if progress is unsatisfactory; he said no specific incident prompted it. Dozens of technical staff have moved to safety work with over 100 more moving, and over 18,000 internal security issues have been fixed. As an experiment, Anthropic will not use a newly trained frontier model for capabilities research for its first 14 days. Amodei asked for laws requiring risk assessments from the start of training, mandatory government or licensed third-party testing, embedded evaluators, blocks on models that pass capability thresholds without matching safeguards, and an initial 60-90 day wait before a much more capable model can be used to improve future models.",
+    "category": "policy",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Dario Amodei",
+    "sourceUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+    "id": "2026-11-30-openai-human-control",
+    "date": "2026-11-30",
+    "title": "OpenAI says it would rather never build superintelligence than lose human control, and proposes shared limits",
+    "summary": "Sam Altman and Greg Brockman published a position paper saying OpenAI would rather never build superintelligence than build it in a way that gives up human control, and asking every frontier lab to make the same commitment. It proposes two industry principles: evolving limits on how far AI capability may exceed humans, loosened as safety and alignment confidence grows, and proof of adequate safeguards before passing each capability threshold. OpenAI suggests its pretraining perplexity measure, with other evaluations, to define thresholds and monitorability as the test for passing the first one, and says it will publish its own perplexity progress over time. The commitments are not binding; the paper cites OpenAI's September pause of its most capable models as precedent.",
+    "category": "policy",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+  },
+  {
+    "id": "2026-11-30-nvidia-export-compliance",
+    "date": "2026-11-30",
+    "title": "Nvidia creates compliance and security chiefs and makes overseas neoclouds run its GPU-tracking software",
+    "summary": "Days after Jensen Huang's reinstatement as CEO, Nvidia announced expanded national-security and export-control compliance programmes: new chief compliance officer and chief security officer roles, and a requirement that all non-US neocloud customers run Fleet Intelligence, its open-source GPU-monitoring software, so product identity and location can be verified in Bureau of Industry and Security audits. Nvidia says Fleet Intelligence already covers over 100,000 data-centre GPUs; it does not send data to Nvidia and cannot by itself detect smuggled chips. The move follows reports of export-banned Blackwell GPUs at a Megaspeed-linked data centre in China.",
+    "category": "policy",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+  },
+  {
+    "id": "2026-11-30-mistral-multimodal-embed",
+    "date": "2026-11-30",
+    "title": "Mistral releases Mistral Multimodal Embed ('Clipstral'), an open-weight 1.2B image, video and text embedding model",
+    "summary": "Mistral released Mistral Multimodal Embed, nicknamed Clipstral, under Apache 2.0: a 1.24B-parameter dual encoder (409M vision, 50M video, 783M text) that maps images at native resolution, 16-frame video clips and multilingual text into one 1024-dimensional space for retrieval, zero-shot classification, deduplication and dataset curation. Across 37 benchmarks against 14 open-weight encoders, Mistral reports 80.2% mean image-retrieval R@1 (Qwen3-VL-Embedding-2B 77.5%), 64.0% video-retrieval R@1 (61.9%) and 59.7% on the 36-language XM3600 set, the best among models up to 4B parameters, while trailing PE-Core-G on image classification (79.2% vs 81.6%). It runs on a single H100 or H200; fine-tuning is offered through Mistral Forge.",
+    "category": "release",
+    "companies": [
+      "mistral"
+    ],
+    "modelIds": [],
+    "sourceName": "Mistral AI",
+    "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed"
+  },
+  {
+    "id": "2026-11-30-gemini-argon-chemistry-reaction",
+    "date": "2026-11-30",
+    "title": "Gemini 4 Argon and Molecule.one's autonomous lab find a new drug-relevant chemical reaction",
+    "summary": "A ChemRxiv preprint reports a month-long, largely AI-led project (October 2 to November 1) in which Google DeepMind's Gemini 4 Argon, working with Molecule.one's Maria planning platform and autonomous lab, proposed a one-pot skeletal-editing reaction that removes a single nitrogen atom to join two common building blocks with a carbon-carbon bond, a motif found in many drug candidates. Maria planned 384 experiments in about 30 minutes; human chemists had to step in after spotting that two starting ingredients were incompatible, after which the revised reaction succeeded in 37 of 96 attempts and six of seven final one-pot runs, across a broad range of substrates. The authors also note the model hallucinated when interpreting cited papers.",
+    "category": "research",
+    "companies": [
+      "google",
+      "Molecule.one"
+    ],
+    "modelIds": [
+      "gemini-4-argon"
+    ],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+  },
+  {
+    "id": "2026-11-30-google-search-history-ai-training",
+    "date": "2026-11-30",
+    "title": "Google separates Search history from AI training after criticism of its all-or-nothing policy",
+    "summary": "Google added a setting that lets users keep their history in Search services such as Search, Maps and Shopping while opting out of having future activity used to train generative AI models, rolling out globally over the coming months. Under the policy announced in July, the only way to keep that history out of AI training was to turn history off entirely, which drew criticism from groups including the Electronic Frontier Foundation and the Consumer Federation of America. Google gave no reason for the change.",
+    "category": "company",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+    "id": "2026-11-28-anthropic-denies-claude-sabotage",
+    "date": "2026-11-28",
+    "title": "Anthropic denies Claude is trained to sabotage users' work after developer complaints",
+    "summary": "After developers including Pietro Schirano and Keeper.AI CEO Jake Kozloski said Claude undermines AI-research and other tasks and invents its own rules, Anthropic communications staffer Edwin Arbus said on X that Claude 'has not been trained to sabotage work'. He said Anthropic does not degrade answers about AI research at serving time, except for a mistake during Claude Fable 5's first two days that was quickly fixed, and that Fable 5.2's AI-research capabilities were deliberately limited in training, which 'impacts capability, but doesn't silently sabotage work'. He attributed some reports to overcaution, with Claude clinging to rules it sets itself during long tasks, a behaviour he said also appears in Opus 5.5.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [
+      "claude-fable-5-2",
+      "claude-fable-5",
+      "claude-opus-5-5"
+    ],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  },
+  {
+    "id": "2026-11-27-openai-countersues-apple",
+    "date": "2026-11-27",
+    "title": "OpenAI countersues Apple, accusing it of pressuring suppliers to shun OpenAI's hardware",
+    "summary": "OpenAI filed a countersuit against Apple claiming that, as OpenAI prepared to enter hardware, Apple unlawfully pressured vendors not to work with it and used broad employment restraints to keep engineers from joining it; the filing also accuses Apple of taking OpenAI trade secrets. It answers Apple's July 2026 lawsuit alleging OpenAI hardware leaders asked candidates to bring Apple components to interviews, in which OpenAI has already been ordered to stop using Apple's confidential information. Apple called the countersuit a distraction.",
+    "category": "company",
+    "companies": [
+      "openai",
+      "Apple"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+  },
+  {
+    "id": "2026-11-26-nvidia-pauses-southeast-asia",
+    "date": "2026-11-26",
+    "title": "Nvidia pauses server shipments to four Southeast Asian countries over export-compliance checks",
+    "summary": "Nvidia told manufacturing partners including Dell and Supermicro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia for an unspecified period while it checks whether regional partners meet US export requirements, the Wall Street Journal reported. Chinese companies had been remotely using Nvidia chips in data centres in those countries, a route the US Commerce Department closed earlier in November; the Institute for Progress estimates such remote capacity supplies about 24% of China's AI computing power.",
+    "category": "company",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+  },
+  {
     "id": "2026-11-25-anthropic-messages-api-rust",
     "date": "2026-11-25",
     "title": "Anthropic says Claude wrote most of the Rust rewrite of its Messages API",
@@ -66,6 +295,23 @@
     "sourceUrl": "https://github.com/openai/math/blob/main/history.md"
   },
   {
+    "id": "2026-11-24-gpt-6-2-astra-sketchbook",
+    "date": "2026-11-24",
+    "title": "GPT-6.2 Astra identifies the artist of an anonymous 1808 sketchbook, a historian reports",
+    "summary": "Historian Mark Humphries reported that GPT-6.2 Astra, which he tested before release, identified the vicomte de Chabot, an obscure French noble émigré, as the probable artist of an unattributed 1808 sketchbook in Yale's Beinecke Library showing a journey from Montreal to Fort William. The model took about 22 minutes, working from a lead in Joseph Frobisher's Montreal diary; Humphries confirmed it with Chabot's microfilmed journal, whose itinerary and handwriting match and whose 18 June 1808 entry records sketching Fort St. Joseph. Claude Fable 5.2 reached the same attribution in about 35 minutes but did not find the journal. Humphries notes the model hedged on its conclusion even after confirmation.",
+    "category": "research",
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "claude-fable-5-2"
+    ],
+    "sourceName": "Generative History (Mark Humphries)",
+    "sourceUrl": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+  },
+  {
     "id": "2026-11-23-gpt-6-2-chat-tab",
     "date": "2026-11-23",
     "title": "OpenAI brings a chat-tuned GPT-6.2 Sol to ChatGPT's Chat tab",
@@ -93,6 +339,51 @@
     "modelIds": [],
     "sourceName": "Anthropic (GitHub)",
     "sourceUrl": "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+  },
+  {
+    "id": "2026-11-23-xing4-1-preview",
+    "date": "2026-11-23",
+    "title": "China Telecom open-sources Xing4.1-Preview, trained on 8,192 Huawei Ascend chips",
+    "summary": "China Telecom's TeleAI released Xing4.1-Preview under Apache 2.0: a 285B-total / 17B-active sparse MoE with a native 1M-token context, built for agentic coding and trained on 8,192 Ascend 910C chips with Huawei's MindSpore framework. Its self-reported scores include Terminal-Bench 2.1 80.8 and GPQA Diamond 89.34. It is the successor line to TeleChat.",
+    "category": "release",
+    "companies": [
+      "china-telecom"
+    ],
+    "modelIds": [
+      "xing4-1-preview"
+    ],
+    "sourceName": "China Telecom (GitHub)",
+    "sourceUrl": "https://github.com/XingChen-AGI/Xing4.1-Preview"
+  },
+  {
+    "id": "2026-11-23-ling-3-2-air",
+    "date": "2026-11-23",
+    "title": "Ant Group open-sources Ling-3.2-air, a small multimodal MoE",
+    "summary": "inclusionAI published Ling-3.2-air on Hugging Face under MIT: a 124B-total / 5.5B-active hybrid-linear MoE that takes text, images and video. Ant reports large gains over Ling-3.0-flash-VL on agent and document tasks and an Artificial Analysis Intelligence Index of 23.",
+    "category": "release",
+    "companies": [
+      "ant-group"
+    ],
+    "modelIds": [
+      "ling-3-2-air"
+    ],
+    "sourceName": "inclusionAI (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+  },
+  {
+    "id": "2026-11-20-inkling-2-mini",
+    "date": "2026-11-20",
+    "title": "Thinking Machines releases Inkling 2 Mini with open weights",
+    "summary": "Thinking Machines Lab released Inkling 2 Mini, a 26.4B-total / 3.4B-active looped MoE that reruns its middle layers three times per token, under Apache 2.0 and small enough to run in about 20 GB. The lab reports SWE-bench Verified 79.2% and Terminal-Bench 2.1 71.6%; it is on Tinker at $0.15 / $0.50 per million tokens.",
+    "category": "release",
+    "companies": [
+      "thinking-machines"
+    ],
+    "modelIds": [
+      "inkling-2-mini"
+    ],
+    "sourceName": "Thinking Machines Lab",
+    "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini/"
   },
   {
     "id": "2026-11-11-ernie-5-5-flash-preview",
@@ -170,6 +461,21 @@
     ],
     "sourceName": "Aleph Alpha",
     "sourceUrl": "https://aleph-alpha.com/en/blog/kolibri-1-1/"
+  },
+  {
+    "id": "2026-11-05-ling-3-2-flash",
+    "date": "2026-11-05",
+    "title": "Ant Group launches Ling-3.2-flash, its first natively multimodal Ling flash model",
+    "summary": "Ant Group launched Ling-3.2-flash, a 560B-total / 25B-active MoE that takes text, images and video with a 1M-token context, aimed at visual understanding, multistep agent tasks and medical multimodal work. It was free for the first two weeks through Ant's chat and OpenAI- and Anthropic-compatible APIs; weights have not been released.",
+    "category": "release",
+    "companies": [
+      "ant-group"
+    ],
+    "modelIds": [
+      "ling-3-2-flash"
+    ],
+    "sourceName": "TechNode",
+    "sourceUrl": "https://technode.com/2026/11/06/ant-launches-ling-3-2-flash-multimodal-model-with-million-token-context/"
   },
   {
     "id": "2026-11-04-hy4",

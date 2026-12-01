@@ -928,5 +928,15 @@
     "color": null,
     "notable": false,
     "order": 93
+  },
+  {
+    "id": "china-telecom",
+    "name": "China Telecom (TeleAI)",
+    "country": "China",
+    "founded": null,
+    "website": "https://www.teleai.com.cn",
+    "color": null,
+    "notable": false,
+    "order": 94
   }
 ]

@@ -6937,7 +6937,7 @@
     "name": "DeepSeek-V4.1-Flash",
     "company": "deepseek",
     "releaseDate": "2026-09-10",
-    "status": "superseded",
+    "status": "frontier",
     "tier": "fast",
     "modality": "multimodal",
     "type": "llm",
@@ -21595,7 +21595,7 @@
     "name": "GPT-5.3-Codex",
     "company": "openai",
     "releaseDate": "2026-02-05",
-    "status": "unknown",
+    "status": "superseded",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -21720,7 +21720,7 @@
     "name": "GPT-5.3-Codex-Spark",
     "company": "openai",
     "releaseDate": "2026-02-12",
-    "status": "unknown",
+    "status": "superseded",
     "tier": "fast",
     "modality": "text",
     "type": "llm",
@@ -21774,7 +21774,7 @@
     "name": "Grok 4.20",
     "company": "xai",
     "releaseDate": "2026-02-17",
-    "status": "unknown",
+    "status": "superseded",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -23280,5 +23280,402 @@
       "No hosted provider at launch — self-host only"
     ],
     "notes": "DeepReinforce released Ornith-1.0 in 9B, 31B, 35B MoE and 397B MoE sizes on 2026-06-25 (Decrypt), built on Gemma 4 and Qwen 3.5. SWE-bench Verified 82.4, SWE-bench Pro 62.2 and Terminal-Bench 2.1 77.5 (Terminus-2; 78.2 with Claude Code) are the 397B model card's own figures (huggingface.co/deepreinforce-ai/Ornith-1.0-397B), averaged over five runs. GPQA and HLE weren't reported."
+  },
+  {
+    "id": "xing4-1-preview",
+    "name": "Xing4.1-Preview",
+    "company": "china-telecom",
+    "releaseDate": "2026-11-23",
+    "status": "unknown",
+    "tier": "flagship",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://github.com/XingChen-AGI/Xing4.1-Preview/blob/main/LICENSE",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "teleai",
+        "id": "Xing4.1-Preview"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": 85.2,
+      "gpqaDiamond": 89.34,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": 80.8,
+      "aime": 92,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Trained end to end on 8,192 Huawei Ascend 910C chips with MindSpore, with the architecture reshaped around that hardware rather than ported onto it — a working proof of a frontier-scale run without NVIDIA GPUs",
+      "Vocabulary tuned for agent trajectories, tool calls and code, so the same agent or coding job takes noticeably fewer tokens than with a general-purpose tokenizer",
+      "Tested by China Telecom inside several mainstream agent harnesses (Codex, OpenCode, Pi, Claude Code, WorkBuddy) and serves through the standard vLLM and SGLang stacks, so it slots into existing coding setups",
+      "Thinking can be switched on or off per request, with function calling and structured output through an OpenAI-compatible API"
+    ],
+    "weaknesses": [
+      "Every published number is China Telecom's own, and China Telecom benchmarked it only against cheaper flash-class models — there is no independent testing yet",
+      "Labelled a preview, and a new architecture rather than a drop-in for the Xing 4.0 API, so behaviour and serving recipes may still change",
+      "Heavy to self-host: the BF16 weights alone need about eight 80 GB GPUs before any long context is allocated"
+    ],
+    "notes": "China Telecom's (TeleAI's XingChen AGI Lab) 285B-total / 17B-active sparse MoE with MLA plus DeepSeek Sparse Attention, open-sourced 2026-11-23 per the official GitHub README (Hugging Face weights followed 2026-11-25; most press coverage is dated 2026-11-30). All scores are self-reported from the model card: GPQA Diamond 89.34, Terminal-Bench 2.1 80.8 (terminus-2 harness, while the comparison models ran in Claude Code), MMLU-Pro 85.2, AIME 2026 92. The card's 'SWE-Bench Pro V2 (Hard51)' 74.5 is a 51-task hard subset of the newer v2 benchmark, not the SWE-bench Pro public split this site's sweBenchPro key tracks, so that cell is null; likewise HLE is 'HLE-diamond (w/ tools, text-only)' 52.3, so hle is null. Also reported: Terminal-Bench 4.0 28.7, SciCode 53.95, AA-LCR 79.67. Text-only as far as the card shows (pipeline text-generation; no image input documented). Context is the card's 'native 1M'; no max output, knowledge cutoff or price is published. The TeleAI Open Platform serves it through an OpenAI-compatible API (api-maas.teleai.com.cn); no OpenRouter or Artificial Analysis listing existed at the time of writing. predecessorId is null: the card calls it the latest Xing (formerly TeleChat) model and a different architecture from Xing4.0, without saying it replaces anything."
+  },
+  {
+    "id": "ergo-1-0",
+    "name": "Ergo 1.0",
+    "company": "amazon",
+    "releaseDate": "2026-12-01",
+    "status": "unknown",
+    "tier": "flagship",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 131072,
+    "pricing": {
+      "inputPerMTok": 1,
+      "outputPerMTok": 3
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": "2026-05",
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": null,
+      "name": "Amazon Ergo Open-Weights License",
+      "kind": "restricted",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "aws-bedrock",
+        "id": "amazon.ergo-1.0"
+      },
+      {
+        "provider": "openrouter",
+        "id": "amazon/ergo-1.0"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Built for long agent runs that explore a problem, check their own work and stop once the task is done, rather than for chat",
+      "Amazon's first open-weights model at frontier scale, under a free licence that allows fine-tuning and commercial products subject to an acceptable-use policy",
+      "Documented setups for Claude Code, Codex, Kiro and OpenCode on Bedrock, with zero data retention there, so it can drop into existing coding-agent workflows",
+      "Amazon pitches it on speed and cost per finished task: it served fast on Bedrock at launch, with a faster Turbo mode in limited preview"
+    ],
+    "weaknesses": [
+      "Always reasons, even on simple requests, so short tasks spend more output tokens than they need",
+      "Text only — it cannot read screenshots, images or diagrams in this release",
+      "Amazon's own model card says first-attempt accuracy trails the strongest closed models and it can produce confident code that looks right and fails — it is meant to run where it can test and verify its own changes"
+    ],
+    "notes": "Amazon Frontier Model Research's 1.1T-total / 55B-active MoE (256 routed experts, 8 active, plus 1 shared), announced 2026-12-01 at aboutamazon.com/amazon-ergo, with weights on Hugging Face (Amazon-FMR/Ergo, MXFP4 plus MXFP8 and BF16 repos) and Bedrock availability the same day. Amazon reports none of the benchmarks this site tracks, so every cell is null: its table gives DeepSWE 74.2, Terminal-Bench 4.0 46.2 (not the 2.1 tracked here), Terminal-Bench Science 0.1 21.3, FrontierSWE v2 31.5, ProgramBench 23.5, AutomationBench-AA 70.0, Briefcase-AA 1.1 Elo 1615 and GDPval-AA 1.0 86.2 (a weighted score, not the v2 Elo the gdpvalAA key records), plus internal FMR-Bench results. Pricing is Bedrock's Global cross-Region rate ($1.00 input, $0.03 cache read, $1.25 cache write, $3.00 output per MTok); the US Geo profile costs 10% more. Bedrock ids are amazon.ergo-1.0 with inference profiles global.amazon.ergo-1.0 and us.amazon.ergo-1.0 (no in-Region inference). Context 1M and max output 131,072 are Bedrock's figures. Two official sources conflict on knowledge cutoff: Bedrock's model card says May 2026, the Hugging Face card June 2026; the Bedrock figure is used. They also differ on reasoning control: the Hugging Face card says reasoning effort is fixed, while Bedrock's sample code passes reasoning_effort low to max. Amazon's 400+ tok/s Bedrock figure is its own claim, not an Artificial Analysis measurement, so speed is null; AA had no page for it on launch day. The Hugging Face widget shows 598B parameters, at odds with the stated 1.1T. predecessorId is null: the announcement does not mention Nova or any model it replaces."
+  },
+  {
+    "id": "step-5",
+    "name": "Step 5",
+    "company": "stepfun",
+    "releaseDate": "2026-11-30",
+    "status": "unknown",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 64000,
+    "pricing": {
+      "inputPerMTok": 1,
+      "outputPerMTok": 2.7
+    },
+    "costPerTask": {
+      "usd": 2.53,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 109,
+      "timeToFirstTokenSec": 30.17,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "stepfun",
+        "id": "step-5"
+      },
+      {
+        "provider": "openrouter",
+        "id": "stepfun/step-5"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Much less verbose than Step 5 Preview — StepFun says it uses about half the output tokens per task, which is where its lower per-task cost comes from",
+      "Takes text, images and video in one request, so screenshot- and document-heavy agent tasks stay in a single thread",
+      "Aimed at long-horizon agentic work, with coding, cybersecurity and scientific reasoning as StepFun's stated focus"
+    ],
+    "weaknesses": [
+      "Long thinking phase before the answer starts, so interactive use feels slow even though it streams quickly once going",
+      "No open weights at launch, unlike Step 5 Preview, which StepFun published under its own licence",
+      "Days old at the time of writing — Artificial Analysis is the only independent evaluation, and StepFun's own launch figures use benchmarks this site doesn't track"
+    ],
+    "notes": "StepFun's full release of its 600B-total / 27B-active MoE flagship, out on 2026-11-30 (Artificial Analysis and OpenRouter date; Chinese-language coverage, on Beijing time, dates it 2026-12-01), about ten weeks after Step 5 Preview. No tracked benchmark is published for it: StepFun's launch figures are Terminal-Bench 4.1 44.4% (vs 33.8% for the Preview) and Terminal-Bench-Science 0.1 22.9%, neither of which this site records, and an Elo of 1479 reported without a named source was not recorded as lmarenaElo. Pricing is StepFun's own USD rate ($1.00 input on cache miss, $0.10 on cache hit, $2.70 output per MTok), identical to the Preview; max output 64,000 is the StepFun endpoint's limit on OpenRouter. Artificial Analysis scores it 40 on Intelligence Index v5.0.2 (the Preview now shows 29 on the same version) at $2.53 per task, 109 output tokens/s and 30.17 s to first answer token, for the single reasoning variant it lists, which carries no effort label; that cost is not comparable with the Preview's $0.72, which was recorded on an earlier index version. AA lists the weights as not available. predecessorId is null: coverage calls it an upgrade over the Preview, but no StepFun source seen says it replaces it."
+  },
+  {
+    "id": "inkling-2-mini",
+    "name": "Inkling 2 Mini",
+    "company": "thinking-machines",
+    "releaseDate": "2026-11-20",
+    "status": "superseded",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.5
+    },
+    "costPerTask": {
+      "usd": 0.59,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 154,
+      "timeToFirstTokenSec": 27.39,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "thinking-machines",
+        "id": "thinkingmachines/Inkling-2-Mini"
+      },
+      {
+        "provider": "openrouter",
+        "id": "thinkingmachines/inkling-2-mini"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": 79.2,
+      "sweBenchPro": null,
+      "terminalBench": 71.6,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": 49.3
+    },
+    "strengths": [
+      "Looped design runs its middle layers three times per token, getting more reasoning out of a small model — it fits in about 20 GB and runs on consumer hardware",
+      "Open weights under Apache 2.0 from day one, unlike Inkling 2 Small, whose weights were held back at launch",
+      "Its strengths mirror Inkling 2 Small's — long-horizon coding and agent work — at a fraction of the size, and it can be fine-tuned on Tinker"
+    ],
+    "weaknesses": [
+      "Can get stuck in long reasoning loops, especially when debugging — the lab advises capping output tokens and agent turns",
+      "Less reliable with tools and detailed instructions than larger models; the lab warns it may take destructive actions without asking and misreport what it did",
+      "Weak on factual recall and outside English — Chinese output came back clipped and language-mixed in the lab's testing — and even minimum effort does not fully switch reasoning off"
+    ],
+    "notes": "Thinking Machines Lab's small second-generation model, announced 2026-11-20 (thinkingmachines.ai/news/inkling-2-mini): a 24-layer MoE with 26.4B total / 3.4B active parameters (about 5.4B effective active with looping), text and image in, weights on Hugging Face under Apache 2.0. Scores are the lab's own: SWE-bench Verified 79.2% (bash only), Terminal-Bench 2.1 71.6% (run in pi v0.83.0), ARC-AGI-2 49.3% (lab-reported, not ARC Prize-verified). Its SWE-bench Pro figure is the v2 Hard split (77.9%) and its HLE figure is HLE-Diamond (15.2%), so sweBenchPro and hle stay null; no GPQA Diamond score is given. Also reported: ARC-AGI-1 84.5%, DeepSWE v1.1 48.2%, BrowseComp 79.0%, Terminal-Bench 4.0 5.6%. Pricing is Tinker's sampling rate ($0.15 input, $0.015 cached, $0.50 output per MTok at 256K context; a free 64K tier also exists); Tinker serves up to 256K while the card and Artificial Analysis give 1M. Artificial Analysis scores it 20 on Intelligence Index v5.0.2 at $0.59 per task, 154 output tokens/s and 27.39 s to first answer token (single reasoning variant, no effort label). predecessorId is null: the lab positions it alongside Inkling 2 Small, not as a replacement for anything."
+  },
+  {
+    "id": "ling-3-2-flash",
+    "name": "Ling-3.2-flash",
+    "company": "ant-group",
+    "releaseDate": "2026-11-05",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": 262144,
+    "pricing": {
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 0.9
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "openrouter",
+        "id": "inclusionai/ling-3.2-flash"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Natively multimodal, unlike the text-only Ling-3.1-flash — takes images and video, with up to 200 images in one request",
+      "Hybrid reasoning that can be switched off per request, so one endpoint covers quick replies and longer agent runs",
+      "Ant aims it at visual understanding, multistep agent tasks, 3D understanding and medical multimodal work, and serves it through both OpenAI- and Anthropic-compatible APIs"
+    ],
+    "weaknesses": [
+      "No weights released, despite Ant open-sourcing the Ling 3.1 line",
+      "Too new to characterise — Ant's launch claims are self-reported, there is no independent evaluation, and it reports none of the benchmarks tracked here"
+    ],
+    "notes": "Ant Group's (inclusionAI) 560B-total / 25B-active native multimodal MoE, launched 2026-11-05 per Ant's developer changelog as reported by TechNode (OpenRouter listed it 2026-11-13), with free access for the first two weeks. No tracked benchmark is published; Ant's launch claims include OmniDocBench 1.5 92.21. Pricing ($0.30 input / $0.90 output per MTok), the 1,048,576-token context and the 262,144-token max output are the Ant Digital endpoint on OpenRouter, the only paid listing found; Ant's own post-trial price list could not be read. No Hugging Face repository is public, so openWeights is false and license null. Tier is fast on Ant's lineup, matching Ling-3.1-flash. predecessorId is null: no primary source says it replaces Ling-3.1-flash."
+  },
+  {
+    "id": "ling-3-2-air",
+    "name": "Ling-3.2-air",
+    "company": "ant-group",
+    "releaseDate": "2026-11-23",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": null,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.5,
+      "outputPerMTok": 1
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "kind": "permissive",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "openrouter",
+        "id": "inclusionai/ling-3.2-air"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Very small active footprint for a natively multimodal model, taking images and video in, so it is cheap to run at volume",
+      "Much stronger at office-workflow automation and document-heavy tasks than Ling-3.0-flash-VL, whose architecture it shares",
+      "Clean MIT licence on the open weights"
+    ],
+    "weaknesses": [
+      "Hallucinates material details in professional work — on the legal-task benchmark Ant reports, its all-correct rate almost vanishes once a hallucination check is applied",
+      "No first-party hosted API; the only hosted option is a third-party listing, otherwise you self-host via SGLang or vLLM",
+      "Too new to characterise, and it reports none of the benchmarks tracked here"
+    ],
+    "notes": "inclusionAI's (Ant Group) 124B-total / 5.5B-active hybrid-linear MoE, published on Hugging Face (inclusionAI/Ling-3.2-air) on 2026-11-23 under MIT; Artificial Analysis gives the same date. The card reports only Artificial Analysis-style results: Intelligence Index v5.0.1 23, Terminal-Bench 4.0 27% (not the 2.1 tracked here), AutomationBench-AA 61%, GDP.pdf 16%, AA-Briefcase v1.1 Elo 1340 and Harvey LAB-AA v1.1 87.7% criterion pass (all-pass 8.3%, 0.8% after the material-hallucination check), so every tracked cell is null. Context is null because sources disagree and the card states no maximum: Artificial Analysis lists 1M, while the card's SGLang recipe and the only host use 262,144. Pricing is Featherless's rate on OpenRouter ($0.50 / $1.00 per MTok), not a first-party price; Artificial Analysis lists no public API. predecessorId is null: the card compares it with Ling-3.0-flash-VL but doesn't say it replaces it."
   }
 ]

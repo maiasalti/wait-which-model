@@ -2427,3 +2427,16 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | kimi-k2-7-code | sweBenchPro | 2026-11-27 | Moonshot's card reports only in-house and MCP benchmarks |
 | fugu-ultra | knowledgeCutoff | 2026-11-27 | orchestrator over an undisclosed model pool; no cutoff published |
 | ornith-1-0-397b | gpqaDiamond | 2026-11-27 | model card reports no GPQA or HLE |
+| xing4-1-preview | sweBenchPro | 2026-12-01 | card reports only 'SWE-Bench Pro V2 (Hard51)' 74.5, a 51-task hard subset of v2, not the public split tracked |
+| xing4-1-preview | hle | 2026-12-01 | card reports only 'HLE-diamond (w/ tools, text-only)' 52.3 |
+| xing4-1-preview | pricing | 2026-12-01 | TeleAI Open Platform price not published in any source read; no OpenRouter listing |
+| xing4-1-preview | maxOutput | 2026-12-01 | not stated on the GitHub README or Hugging Face card |
+| ergo-1-0 | gpqaDiamond | 2026-12-01 | Amazon's announcement and model card report no GPQA, HLE, SWE-bench Verified/Pro or Terminal-Bench 2.1; GDPval-AA is v1.0 weighted score, not v2 Elo |
+| step-5 | gpqaDiamond | 2026-12-01 | launch figures are Terminal-Bench 4.1 and Terminal-Bench-Science only; GPQA 93.5 in coverage belongs to Step 5 Preview |
+| step-5 | lmarenaElo | 2026-12-01 | an Elo of 1479 is reported in coverage without a named source; not found on LMArena at launch |
+| inkling-2-mini | sweBenchPro | 2026-12-01 | lab reports only SWE-bench Pro v2 (Hard) 77.9% |
+| inkling-2-mini | hle | 2026-12-01 | lab reports only HLE-Diamond 15.2% |
+| inkling-2-mini | gpqaDiamond | 2026-12-01 | launch post discusses GPQA token efficiency but gives no score |
+| ling-3-2-flash | gpqaDiamond | 2026-12-01 | no tracked benchmark published; launch claims are OmniDocBench and other in-house multimodal evals |
+| ling-3-2-air | contextWindow | 2026-12-01 | card states no maximum; Artificial Analysis says 1M, card's SGLang recipe and Featherless use 262,144 |
+| ling-3-2-air | gpqaDiamond | 2026-12-01 | card reports only AA-style evals (Terminal-Bench 4.0, AutomationBench-AA, GDP.pdf, Briefcase, Harvey LAB) |

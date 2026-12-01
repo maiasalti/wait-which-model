@@ -467,3 +467,13 @@ ernie-5-5-flash-preview · predecessorId · 2026-11-27 · Baidu's blog and HF ca
 ernie-5-5-flash-preview · speed · 2026-11-27 · Not on Artificial Analysis (404). Baidu's "over 200 tokens per second" is a vendor figure. Left null.
 ernie-5-5-flash-preview · apiIds · 2026-11-27 · Qianfan's pricing page (cloud.baidu.com/doc/qianfan/s/wmh4sv6ya) shows only the display/version name "ERNIE-5.5-Flash-Preview", not the API model string, so no baidu-qianfan id recorded. OpenRouter id recorded as baidu/ernie-5.5-flash-preview:free (the route Baidu's blog links; the paid baidu/ernie-5.5-flash-preview slug lists no endpoints).
 ernie-5-5-flash-preview · retirementDate · 2026-11-27 · No lifecycle notice; Baidu says an official release will follow but gives no date or shutdown plan for the Preview. Left null.
+xing4-1-preview · predecessorId · 2026-12-01 · GitHub README and HF card call it the latest Xing (formerly TeleChat) model and "a different architecture from Xing4.0"; no replacement statement. Left null.
+xing4-1-preview · speed · 2026-12-01 · No Artificial Analysis page (404). Left null.
+ergo-1-0 · predecessorId · 2026-12-01 · aboutamazon.com/amazon-ergo, HF card and Bedrock model card do not mention Nova or any replaced model. Left null.
+ergo-1-0 · speed · 2026-12-01 · No Artificial Analysis page on launch day; Amazon's 400+ tok/s on Bedrock is a vendor figure. Left null.
+step-5 · predecessorId · 2026-12-01 · Coverage calls it an upgrade over Step 5 Preview; no StepFun statement that it replaces the Preview was found. Left null.
+inkling-2-mini · predecessorId · 2026-12-01 · Launch post and HF card position it alongside Inkling 2 Small; no replacement statement. Left null.
+ling-3-2-flash · predecessorId · 2026-12-01 · No primary source read says it replaces Ling-3.1-flash. Left null.
+ling-3-2-flash · speed · 2026-12-01 · No Artificial Analysis page (404). Left null.
+ling-3-2-air · predecessorId · 2026-12-01 · HF card compares it with Ling-3.0-flash-VL (shared architecture) but makes no replacement statement. Left null.
+ling-3-2-air · speed · 2026-12-01 · Artificial Analysis page lists no speed (no public API). Left null.
