@@ -23677,5 +23677,52 @@
       "Too new to characterise, and it reports none of the benchmarks tracked here"
     ],
     "notes": "inclusionAI's (Ant Group) 124B-total / 5.5B-active hybrid-linear MoE, published on Hugging Face (inclusionAI/Ling-3.2-air) on 2026-11-23 under MIT; Artificial Analysis gives the same date. The card reports only Artificial Analysis-style results: Intelligence Index v5.0.1 23, Terminal-Bench 4.0 27% (not the 2.1 tracked here), AutomationBench-AA 61%, GDP.pdf 16%, AA-Briefcase v1.1 Elo 1340 and Harvey LAB-AA v1.1 87.7% criterion pass (all-pass 8.3%, 0.8% after the material-hallucination check), so every tracked cell is null. Context is null because sources disagree and the card states no maximum: Artificial Analysis lists 1M, while the card's SGLang recipe and the only host use 262,144. Pricing is Featherless's rate on OpenRouter ($0.50 / $1.00 per MTok), not a first-party price; Artificial Analysis lists no public API. predecessorId is null: the card compares it with Ling-3.0-flash-VL but doesn't say it replaces it."
+  },
+  {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "company": "minimax",
+    "releaseDate": "2026-12-03",
+    "status": "unknown",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": { "inputPerMTok": 0.8, "outputPerMTok": 3.1 },
+    "costPerTask": { "usd": null, "effort": null },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": { "outputTokensPerSec": null, "timeToFirstTokenSec": null, "effort": null },
+    "license": null,
+    "apiIds": [
+      { "provider": "openrouter", "id": "minimax/minimax-m4" }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Built to train and serve on non-Nvidia accelerators, including Chinese chips, without the usual performance tax of leaving CUDA",
+      "Takes images and video alongside text in one request, so screenshot- and document-heavy agent tasks stay in a single thread",
+      "Leads most of the benchmarks MiniMax itself reports against other open-weight models, by MiniMax's own tables"
+    ],
+    "weaknesses": [
+      "No downloadable weights at launch — MiniMax has only promised them, so self-hosting isn't yet an option",
+      "Trails Claude Opus 5.5 on the coding and agent tests third parties have run against it, even where it closes the gap on finance and design work",
+      "Days old at the time of writing — Artificial Analysis hasn't scored it yet, and MiniMax's own launch figures use benchmarks this site doesn't track"
+    ],
+    "notes": "MiniMax's 2.74T-total / 66B-active MoE flagship, announced on MiniMax's own blog (minimax.io/blog/m4) on 2026-12-03. No tracked benchmark is published for it: MiniMax's own figures are SWE-Marathon v1.2 44.0%, Frontier SWE-v2 38.8%, SWE-bench Multimodal 58.5% and Frontier Finance 64.1%, none of which this site records, and Artificial Analysis had not scored it on the Intelligence Index as of this writing. Pricing ($0.80 input / $3.10 output per MTok, plus $0.05 cached input) is MiniMax's own listed rate, reflected on OpenRouter. maxOutput is null because OpenRouter (524,288) and Vercel AI Gateway (262,144) disagree and no first-party figure was found. openWeights is false and license null because weights are promised but not yet published; apiIds carries only the OpenRouter route since MiniMax's own API model string wasn't confirmed from a primary source. predecessorId is null: coverage treats it as the successor to MiniMax-M3, but no MiniMax source seen explicitly says it replaces it."
   }
 ]

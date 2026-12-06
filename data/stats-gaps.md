@@ -2440,3 +2440,7 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | ling-3-2-flash | gpqaDiamond | 2026-12-01 | no tracked benchmark published; launch claims are OmniDocBench and other in-house multimodal evals |
 | ling-3-2-air | contextWindow | 2026-12-01 | card states no maximum; Artificial Analysis says 1M, card's SGLang recipe and Featherless use 262,144 |
 | ling-3-2-air | gpqaDiamond | 2026-12-01 | card reports only AA-style evals (Terminal-Bench 4.0, AutomationBench-AA, GDP.pdf, Briefcase, Harvey LAB) |
+| minimax-m4 | gpqaDiamond | 2026-12-06 | MiniMax's own figures are SWE-Marathon v1.2, Frontier SWE-v2, SWE-bench Multimodal and Frontier Finance, none tracked here; no GPQA/HLE/ARC-AGI-2/LMArena/GDPval-AA found |
+| minimax-m4 | knowledgeCutoff | 2026-12-06 | blog says pre/mid-training finished "50 days" before launch but gives no calendar date |
+| minimax-m4 | costPerTask | 2026-12-06 | model is 3 days old; Artificial Analysis has not yet scored it on the Intelligence Index |
+| minimax-m4 | maxOutput | 2026-12-06 | OpenRouter (524,288) and Vercel AI Gateway (262,144) disagree; no first-party figure found |
