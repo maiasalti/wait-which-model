@@ -477,3 +477,7 @@ ling-3-2-flash · predecessorId · 2026-12-01 · No primary source read says it 
 ling-3-2-flash · speed · 2026-12-01 · No Artificial Analysis page (404). Left null.
 ling-3-2-air · predecessorId · 2026-12-01 · HF card compares it with Ling-3.0-flash-VL (shared architecture) but makes no replacement statement. Left null.
 ling-3-2-air · speed · 2026-12-01 · Artificial Analysis page lists no speed (no public API). Left null.
+minimax-m4 · speed · 2026-12-06 · Model is 3 days old; not yet on Artificial Analysis. Left null.
+minimax-m4 · apiIds · 2026-12-06 · MiniMax's own API docs/model string not fetched (no primary-source confirmation, only pattern-consistent with prior MiniMax entries); only the confirmed OpenRouter route (minimax/minimax-m4) recorded.
+minimax-m4 · retirementDate · 2026-12-06 · No lifecycle notice on the blog post; model just launched. Left null.
+minimax-m4 · predecessorId · 2026-12-06 · Coverage treats it as M3's successor, but no MiniMax source seen explicitly states it replaces MiniMax-M3. Left null.

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-03-minimax-m4",
+    "date": "2026-12-03",
+    "title": "MiniMax releases MiniMax M4, a 2.74-trillion-parameter flagship built for non-Nvidia chips",
+    "summary": "MiniMax launched M4, a 2.74T-total / 66B-active MoE model designed to train and run efficiently on non-Nvidia accelerators including Chinese hardware, with a 1M-token context window and native image/video input. It's available now via MiniMax's API and M Plan subscription at $0.80 input / $3.10 output per million tokens; open weights are promised but not yet published.",
+    "category": "release",
+    "companies": [
+      "minimax"
+    ],
+    "modelIds": [
+      "minimax-m4"
+    ],
+    "sourceName": "MiniMax",
+    "sourceUrl": "https://minimax.io/blog/m4"
+  },
+  {
     "id": "2026-12-01-ergo-1-0",
     "date": "2026-12-01",
     "title": "Amazon releases Ergo 1.0, a 1.1-trillion-parameter open-weights agent model",
