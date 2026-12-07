@@ -10,6 +10,7 @@
 // BigScience's cherry blossom and Ricursive's italic "RI" are our own redraws of
 // their avatar / favicon PNGs (flagged custom). Microsoft keeps its four-colour
 // squares via `parts`.
+// China Telecom is the mark from its logo SVG on Wikipedia, without the wordmark.
 // Keyed by companies.json id. Rendered tinted via lib/logos usage sites.
 //
 // Entries may override `viewBox` when the official mark is authored at another
@@ -465,5 +466,10 @@ export const LOGO_PATHS: Record<
     "path": "M4.2 20.5L7.4 3.5H11.6C14.3 3.5 15.4 5.3 15 7.6 14.6 9.9 12.9 11.5 10.4 11.5H5.9M10.4 11.5L12.4 20.5M17.4 20.5L20.6 3.5",
     "stroke": 2.4,
     "custom": true
+  },
+  "china-telecom": {
+    "title": "China Telecom",
+    "viewBox": "-35 -60 1674 1674",
+    "path": "M 1014,261 C 1014,261 986,230 949,230 C 949,230 868,230 813,405 C 813,405 766,558 766,785 C 766,785 766,999 810,1150 C 810,1150 854,1303 918,1303 C 918,1303 963,1303 1001,1219 C 1001,1219 1039,1135 1055,998 L 1175,968 C 1175,968 1144,1223 1048,1388 C 1048,1388 949,1554 824,1554 C 824,1554 674,1554 568,1329 C 568,1329 462,1104 462,785 C 462,785 462,466 568,239 C 568,239 674,13 824,13 C 824,13 974,13 1081,243 L 1014,261 M 1436,568 C 1436,568 1229,739 899,822 C 899,822 568,904 305,850 C 305,850 42,794 3,633 C 3,633 -30,499 115,351 C 115,351 258,204 515,106 L 532,172 C 532,172 382,236 299,317 C 299,317 214,402 233,475 C 233,475 258,568 434,596 C 434,596 609,623 836,567 C 836,567 1061,511 1205,404 C 1205,404 1347,296 1323,202 C 1323,202 1303,121 1159,86 L 1137,0 C 1137,0 1324,7 1448,69 C 1448,69 1575,131 1601,236 C 1601,236 1642,396 1436,568"
   }
 };

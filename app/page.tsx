@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type PointerEvent } from "react";
 import { companyById, companyColor, modelCompanies, models } from "@/lib/data";
 import type { Model, ModelStatus } from "@/lib/types";
 import { countriesOf } from "@/lib/format";
@@ -8,6 +8,18 @@ import { ModelCard } from "@/components/ModelCard";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { CompanySelect } from "@/components/CompanySelect";
 import { DirectoryTabs } from "@/components/directory/DirectoryTabs";
+
+/** Nudge a logo's centred name tooltip sideways so it never runs off the screen edge. */
+function keepTooltipOnScreen(e: PointerEvent<HTMLDivElement>) {
+  const tip = e.currentTarget.querySelector<HTMLElement>('[role="tooltip"]');
+  if (!tip) return;
+  const margin = 8;
+  const box = e.currentTarget.getBoundingClientRect();
+  const left = box.left + box.width / 2 - tip.offsetWidth / 2;
+  const maxLeft = document.documentElement.clientWidth - margin - tip.offsetWidth;
+  const shift = Math.max(margin, Math.min(left, maxLeft)) - left;
+  tip.style.setProperty("--tip-shift", `${shift}px`);
+}
 
 type SortKey =
   | "newest"
@@ -120,7 +132,7 @@ export default function DirectoryPage() {
           {modelCompanies.map((c) => {
             const active = companyIds.includes(c.id);
             return (
-              <div key={c.id} className="group relative">
+              <div key={c.id} className="group relative" onPointerEnter={keepTooltipOnScreen}>
                 <button
                   onClick={() => toggleCompany(c.id)}
                   aria-pressed={active}
@@ -140,7 +152,7 @@ export default function DirectoryPage() {
                 </button>
                 <span
                   role="tooltip"
-                  className="mono pointer-events-none absolute left-1/2 top-full z-10 mt-2 -translate-x-1/2 whitespace-nowrap rounded border border-line-strong bg-surface-2 px-2 py-1 text-[11px] text-ink opacity-0 shadow-xl transition-opacity delay-150 group-hover:opacity-100"
+                  className="mono pointer-events-none absolute left-1/2 top-full z-10 mt-2 translate-x-[calc(-50%+var(--tip-shift,0px))] whitespace-nowrap rounded border border-line-strong bg-surface-2 px-2 py-1 text-[11px] text-ink opacity-0 shadow-xl transition-opacity delay-150 group-hover:opacity-100"
                 >
                   {c.name}
                 </span>

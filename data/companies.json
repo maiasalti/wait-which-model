@@ -495,7 +495,7 @@
     "country": null,
     "founded": null,
     "website": "https://cursor.com",
-    "color": null,
+    "color": "#F45A23",
     "notable": false,
     "order": 50
   },
@@ -615,7 +615,7 @@
     "country": null,
     "founded": null,
     "website": "https://www.jetbrains.com",
-    "color": null,
+    "color": "#F5506A",
     "notable": false,
     "order": 62
   },
@@ -625,7 +625,7 @@
     "country": null,
     "founded": null,
     "website": "https://devin.ai",
-    "color": null,
+    "color": "#256BCF",
     "notable": false,
     "order": 63
   },
@@ -805,7 +805,7 @@
     "country": "United States",
     "founded": 2025,
     "website": "https://www.ricursive.com",
-    "color": null,
+    "color": "#7C8BE9",
     "notable": false,
     "order": 81
   },
@@ -825,7 +825,7 @@
     "country": "China",
     "founded": null,
     "website": "https://www.01.ai",
-    "color": null,
+    "color": "#008C5F",
     "notable": false,
     "order": 83
   },
@@ -835,7 +835,7 @@
     "country": "Israel",
     "founded": null,
     "website": "https://www.ai21.com",
-    "color": null,
+    "color": "#E8477D",
     "notable": false,
     "order": 84
   },
@@ -845,7 +845,7 @@
     "country": "United States",
     "founded": null,
     "website": "https://inflection.ai",
-    "color": null,
+    "color": "#008046",
     "notable": false,
     "order": 85
   },
@@ -855,7 +855,7 @@
     "country": "United Arab Emirates",
     "founded": null,
     "website": "https://www.tii.ae",
-    "color": null,
+    "color": "#6B56E0",
     "notable": false,
     "order": 86
   },
@@ -865,7 +865,7 @@
     "country": "France",
     "founded": null,
     "website": "https://bigscience.huggingface.co",
-    "color": null,
+    "color": "#C87698",
     "notable": false,
     "order": 87
   },
@@ -875,7 +875,7 @@
     "country": "United States",
     "founded": null,
     "website": "https://www.databricks.com",
-    "color": null,
+    "color": "#C41F0E",
     "notable": false,
     "order": 88
   },
@@ -885,7 +885,7 @@
     "country": "United States",
     "founded": null,
     "website": "https://www.reka.ai",
-    "color": null,
+    "color": "#A8933B",
     "notable": false,
     "order": 89
   },
@@ -895,7 +895,7 @@
     "country": "United States",
     "founded": null,
     "website": "https://www.snowflake.com",
-    "color": null,
+    "color": "#00A2D3",
     "notable": false,
     "order": 90
   },
@@ -905,7 +905,7 @@
     "country": "United States",
     "founded": null,
     "website": "https://allenai.org",
-    "color": null,
+    "color": "#E8477B",
     "notable": false,
     "order": 91
   },
@@ -915,7 +915,7 @@
     "country": null,
     "founded": null,
     "website": "https://www.arcee.ai",
-    "color": null,
+    "color": "#009494",
     "notable": false,
     "order": 92
   },
@@ -925,7 +925,7 @@
     "country": "India",
     "founded": null,
     "website": "https://www.sarvam.ai",
-    "color": null,
+    "color": "#E96800",
     "notable": false,
     "order": 93
   },
@@ -935,7 +935,7 @@
     "country": "China",
     "founded": null,
     "website": "https://www.teleai.com.cn",
-    "color": null,
+    "color": "#356DBE",
     "notable": false,
     "order": 94
   }
