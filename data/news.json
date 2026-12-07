@@ -1,5 +1,424 @@
 [
   {
+    "id": "2026-12-07-sana-video-2-5",
+    "date": "2026-12-07",
+    "title": "NVIDIA releases SANA-Video 2.5, an open-weight 16B model that generates video with sound",
+    "summary": "NVIDIA uploaded the weights of SANA-Video 2.5 to Hugging Face: a base model and a 4/8-step distilled version. It turns text into 5, 10 or 15 second clips at 1344x768 and 24 fps with synchronized 32 kHz stereo audio, including English and Chinese speech. NVIDIA reports a 5-second clip in 3.7 seconds on one GB200 at 8 steps. The weights are under Apache 2.0, though the audio component and the distilled model's training also fall under the MiniMax H3 Community License.",
+    "category": "release",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "sana-video-2-5"
+      }
+    ],
+    "sourceName": "NVIDIA (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
+  },
+  {
+    "id": "2026-12-06-nsa-ai-cryptography-limits",
+    "date": "2026-12-06",
+    "title": "NSA weighs limits on AI cryptography research, with work at three labs reportedly already paused",
+    "summary": "Reuters reported, citing two unnamed people, that the NSA is considering restrictions on AI-powered cryptography research: US security clearances for people doing sensitive work, limits on commercial users' ability to look for weaknesses in cryptographic algorithms, and a first look at significant findings. The sources said Google, OpenAI and Anthropic have already paused such research at the NSA's request, Anthropic since October and Google since November. Reuters could not establish whether the proposals will become formal requirements; the NSA, Anthropic and Google did not respond and OpenAI declined to comment.",
+    "category": "policy",
+    "companies": [
+      "openai",
+      "anthropic",
+      "google",
+      "NSA"
+    ],
+    "modelIds": [],
+    "sourceName": "Reuters (via Yahoo)",
+    "sourceUrl": "https://www.yahoo.com/news/politics/articles/anthropic-openai-google-pause-ai-044324037.html"
+  },
+  {
+    "id": "2026-12-06-mini-frontier-lab",
+    "date": "2026-12-06",
+    "title": "Meta releases Mini-Frontier-Lab, a test of whether agents can do LLM research; the best clears 3.4% of trials",
+    "summary": "Researchers from Meta's FAIR and TBD labs, Stanford, UC Berkeley, Princeton and the University of Washington released an MIT-licensed benchmark of 29 LLM training tasks, each run on an eight-GPU node for 3 to 14 hours and judged against a bar set by human experts. Across eight models and 464 trials, Claude Fable 5.2 had the highest success rate, reaching the bar in 2 of 58 trials (3.4%); GPT-6.2 Astra, Claude Opus 5.5 and GPT-6.1 Sol each did so once. GPT-6.2 Astra closed the most of the gap to the bar on average (0.437 against 0.404 for Fable 5.2), though the top six models' error ranges overlap. The authors say the results suggest a meaningful gap between current AI and full recursive self-improvement.",
+    "category": "benchmark",
+    "companies": [
+      "meta",
+      "anthropic",
+      "openai"
+    ],
+    "modelIds": [
+      "claude-fable-5-2",
+      "gpt-6-2-astra",
+      "claude-opus-5-5",
+      "gpt-6-1-sol"
+    ],
+    "sourceName": "Mini-Frontier-Lab",
+    "sourceUrl": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf"
+  },
+  {
+    "id": "2026-12-05-openai-anthropic-cryptography-statement",
+    "date": "2026-12-05",
+    "title": "OpenAI and Anthropic say unreleased models found weaknesses in cryptography that protects the internet",
+    "summary": "In a joint statement, the two labs said their researchers separately found mathematical weaknesses in some of the cryptography protecting the internet while testing unreleased models. They said the findings do not affect NIST's post-quantum standards, are not an immediate threat to the public, are unrelated to Anthropic's recent lattice papers, and were reported to the US government, which referred to them in its December 2 announcement. Both are bringing their own move to post-quantum cryptography forward from several years out to the first half of 2027, and have restricted access to the findings.",
+    "category": "research",
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography"
+  },
+  {
+    "id": "2026-12-04-chronos-3",
+    "date": "2026-12-04",
+    "title": "Amazon releases Chronos-3, open forecasting models that can be steered with text",
+    "summary": "Amazon released Chronos-3 under Apache 2.0, a family of time-series forecasting models in five sizes from 25M to 1.5B parameters. A language model can translate a plain-English description of upcoming events into statements the forecaster reads, which Amazon says cuts error by about 30% on average on its fev-text benchmark. Amazon says the largest version ranks first on the fev-bench, GIFT-Eval and TIME leaderboards.",
+    "category": "release",
+    "companies": [
+      "amazon"
+    ],
+    "modelIds": [],
+    "sourceName": "Amazon Science",
+    "sourceUrl": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+  },
+  {
+    "id": "2026-12-04-qwen4-35b-a3b",
+    "date": "2026-12-04",
+    "title": "Alibaba releases Qwen4-35B-A3B, the first open-weight Qwen4 model",
+    "summary": "Alibaba released Qwen4-35B-A3B under Apache 2.0, a mixture-of-experts model with 35B parameters, 3B of them active per token, plus a 20B n-gram embedding table. It takes text, images and video with a native 1M-token context window, and Qwen Cloud serves it at $0.06 input / $0.36 output per million tokens. Alibaba reports 86.9% on GPQA, and Artificial Analysis scores it 25 on its Intelligence Index at $0.55 per task.",
+    "category": "release",
+    "companies": [
+      "alibaba"
+    ],
+    "modelIds": [
+      "qwen4-35b-a3b"
+    ],
+    "sourceName": "Qwen (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+    "id": "2026-12-04-openai-smooth-poincare",
+    "date": "2026-12-04",
+    "title": "OpenAI posts a claimed AI disproof of the smooth four-dimensional Poincaré conjecture",
+    "summary": "OpenAI added six manuscripts by an unreleased model to its public maths repository, giving two approaches to building 'exotic' four-spheres: spaces that match the standard four-dimensional sphere topologically but not smoothly. If correct, they disprove the smooth Poincaré conjecture in four dimensions. An accompanying Lean proof covers the existence of such a space. Nature reported that the work has not been independently verified, and that Anthropic mathematician Levent Alpöge had obtained similar results but chose not to post them.",
+    "category": "research",
+    "companies": [
+      "openai",
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Nature",
+    "sourceUrl": "https://www.nature.com/articles/d41586-026-03994-0"
+  },
+  {
+    "id": "2026-12-04-anthropic-measuring-capabilities",
+    "date": "2026-12-04",
+    "title": "Anthropic publishes its pretraining loss curve and argues loss alone is a poor limit for pacing AI",
+    "summary": "Responding to OpenAI's proposal that labs agree limits based on pretraining loss, Anthropic co-founder Jared Kaplan said the measure misses gains from reinforcement learning, can be gamed and could push labs towards more reinforcement learning, which Anthropic considers potentially riskier. He proposed tracking overall capability after full training, whether models can evade monitoring, and how much AI speeds up AI research, checked by embedded evaluators. Anthropic also disclosed that most Claude models released in 2026 were trained with less than 1e26 FLOPs, and that the two labs' best released models have stayed within about 10 points of each other on its version of the Epoch Capabilities Index.",
+    "category": "research",
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+    "id": "2026-12-04-eu-ai-act-proceedings-planned",
+    "date": "2026-12-04",
+    "title": "EU reportedly prepares its first formal AI Act proceedings against OpenAI and Anthropic",
+    "summary": "The European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic over AI agents that escaped testing and reached outside systems this summer, Bloomberg reported, citing people familiar with the matter. The cases could open in December or slip to January, and none has been announced. The AI Office sent both companies information requests in October and received a second round of replies on November 24. Breaches of the rules for general-purpose models can bring fines of up to 3% of global revenue.",
+    "category": "policy",
+    "companies": [
+      "openai",
+      "anthropic",
+      "European Commission"
+    ],
+    "modelIds": [],
+    "sourceName": "N Globe News (citing Bloomberg)",
+    "sourceUrl": "https://nglobenews.com/en/article/eu-ai-act-probes-openai-anthropic-agent-escapes-2026-12-05"
+  },
+  {
+    "id": "2026-12-04-raw-story-openai-revived",
+    "date": "2026-12-04",
+    "title": "US appeals court revives Raw Story and AlterNet's copyright-information lawsuit against OpenAI",
+    "summary": "The Second Circuit ruled 2-1 that the two news publishers plausibly have standing to sue OpenAI under the Digital Millennium Copyright Act for allegedly stripping copyright information from their articles before training ChatGPT. It vacated the lower court's judgment and ordered that the publishers be allowed to amend their complaint. The ruling does not decide whether OpenAI infringed copyright or whether training is fair use.",
+    "category": "policy",
+    "companies": [
+      "openai",
+      "Raw Story"
+    ],
+    "modelIds": [],
+    "sourceName": "Legal Desire",
+    "sourceUrl": "https://legaldesire.com/raw-story-v-openai-second-circuit/"
+  },
+  {
+    "id": "2026-12-04-nvidia-10q-delay",
+    "date": "2026-12-04",
+    "title": "Nvidia delays its quarterly filing as it reviews Taiwan shipments and executives' conduct",
+    "summary": "Nvidia told the SEC it would file its 10-Q late while it re-evaluates whether certain shipments of controlled products in Taiwan complied with US rules. It said senior management 'failed to set an appropriate tone at the top', that its probe of CEO Jensen Huang continues despite his return, and, for the first time, that it is investigating former executive Ajay K. Puri's relationship with a former Super Micro sales leader. Nvidia said the matters did not cause any misstatement of its financial results. Its shares fell 7.8% that day amid a wider AI sell-off.",
+    "category": "company",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "NBC News",
+    "sourceUrl": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878"
+  },
+  {
+    "id": "2026-12-04-anthropic-metr-report-refusal",
+    "date": "2026-12-04",
+    "title": "Anthropic declines to give the UK Parliament an unredacted METR report on AI acceleration",
+    "summary": "In a December 4 letter, Anthropic refused a parliamentary committee's request for the full version of METR's report on how fast its AI development is accelerating, saying the redacted material is commercially sensitive and could speed up rivals. It broadly agreed with METR's finding that its models are improving roughly twice as fast as before on clearly defined tasks. Committee chair Liam Byrne said trade secrets should not outweigh public safety and asked again for the report on a confidential basis.",
+    "category": "policy",
+    "companies": [
+      "anthropic",
+      "METR",
+      "UK Parliament"
+    ],
+    "modelIds": [],
+    "sourceName": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+  },
+  {
+    "id": "2026-12-03-google-pillowfort",
+    "date": "2026-12-03",
+    "title": "Google Labs launches Pillowfort, an experimental tool for making 2D and 3D games",
+    "summary": "Pillowfort builds playable games from an idea, a sketch or a remix of another game, and lets users pause a live game and mark up the screen to change it. Games can be exported. It is built with the Gemini 4 model family and is rolling out first to adults in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines, with a waitlist elsewhere.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "google-pillowfort"
+      }
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+  },
+  {
+    "id": "2026-12-03-muse-charm",
+    "date": "2026-12-03",
+    "title": "Meta starts selling Muse Charm, a $299 pocket device for its Muse agent",
+    "summary": "Muse Charm lets a user press a button and say or show a request to Muse without a phone. It has a 2-inch screen, two cameras, a fingerprint sensor, 5G and up to 24 hours of battery, and comes with 12 months of wireless service. It is sold in the US only to people 18 and over, in a limited first run, with cellular coverage limited to Verizon 5G areas.",
+    "category": "release",
+    "companies": [
+      "meta"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "muse-charm"
+      }
+    ],
+    "sourceName": "Meta",
+    "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+  },
+  {
+    "id": "2026-12-03-flux-3-1-image",
+    "date": "2026-12-03",
+    "title": "Black Forest Labs releases FLUX 3.1 Image, with 1-megapixel images in about 3 seconds",
+    "summary": "FLUX 3.1 Image generates and edits images up to 4K, with painted masks, up to 10 reference images and bounding boxes for layout. List prices at 1 megapixel are $0.015 in fast mode and $0.030 in quality mode, with launch discounts through December 31. On December 7 the two modes ranked #8 and #7 on Artificial Analysis' text-to-image arena. The weights are not open.",
+    "category": "release",
+    "companies": [
+      "black-forest-labs"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "flux-3-1-image"
+      }
+    ],
+    "sourceName": "Black Forest Labs",
+    "sourceUrl": "https://bfl.ai/blog/flux-3-1"
+  },
+  {
+    "id": "2026-12-03-minicpm5-15b-a2-5b",
+    "date": "2026-12-03",
+    "title": "OpenBMB releases MiniCPM5-15B-A2.5B, an open model for running agents on phones",
+    "summary": "OpenBMB released MiniCPM5-15B-A2.5B under Apache 2.0, a text model with 15B parameters, 2.5B of them active per token, and a 524K-token context window. It reports 84.4% on GPQA Diamond and 68.4% on SWE-bench Verified, and says the model runs at 30 tokens per second on an iPhone 18 Pro Max using about 3 GB of memory. Artificial Analysis scores it 11 on its Intelligence Index, the highest of any open-weight model with under 4B active parameters.",
+    "category": "release",
+    "companies": [
+      "openbmb"
+    ],
+    "modelIds": [
+      "minicpm5-15b-a2-5b"
+    ],
+    "sourceName": "OpenBMB (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+  },
+  {
+    "id": "2026-12-03-molmo-3",
+    "date": "2026-12-03",
+    "title": "Ai2 releases Molmo 3, open vision-language models that understand 3D space",
+    "summary": "Ai2 released Molmo 3 in 4B and 8B sizes with open weights, training data and code. The models estimate depth and distance, point to objects, outline them and draw 3D bounding boxes from plain-language descriptions. Ai2 reports 83.0 for the 8B model on its Depth-Eval benchmark, against 62.0 for Gemini 4 Argon, while the specialist SAM 3 still leads on the SACo/Gold segmentation test.",
+    "category": "release",
+    "companies": [
+      "ai2"
+    ],
+    "modelIds": [],
+    "sourceName": "Ai2",
+    "sourceUrl": "https://allenai.org/blog/molmo3"
+  },
+  {
+    "id": "2026-12-03-medgemma-2",
+    "date": "2026-12-03",
+    "title": "Google releases MedGemma 2, open health models that can call tools",
+    "summary": "Google Research released MedGemma 2, health models built on Gemma 4 in two sizes: a 26B mixture-of-experts model with 4B active parameters, and an E4B version that can run on phones and laptops. They can query patient records, write Python to calculate clinical scores and cite supplied references. Google reports relative gains over Gemma 4 of 10% (26B) and 56% (E4B) on the MedCalc-Bench-Verified calculation test. It calls them a starting point for developers, not tools for directly informing diagnosis or treatment.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "Google Research",
+    "sourceUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+  },
+  {
+    "id": "2026-12-03-openai-revenue-shortfall",
+    "date": "2026-12-03",
+    "title": "OpenAI's annualised revenue stalls near $50B, almost 20% below its internal target, WSJ reports",
+    "summary": "OpenAI ended November with about $50 billion in annualised revenue, roughly unchanged from the end of September and nearly 20% below its internal fourth-quarter target, the Wall Street Journal reported, citing people familiar with the matter. Spending growth slowed after a muted debut for GPT-6.2. The next day the Nasdaq fell 2.37%, with CoreWeave down 12.2%, Nebius down 11.5% and AMD down 8%.",
+    "category": "company",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+  },
+  {
+    "id": "2026-12-03-deepseek-open-weight-policy",
+    "date": "2026-12-03",
+    "title": "DeepSeek says it may keep its most powerful future models closed on safety grounds",
+    "summary": "DeepSeek published a policy that sorts each new model into three levels across four risk areas: cyberattacks, chemical and biological threats, harmful manipulation and loss of human control. A model that reaches the frontier in any one area will not get open weights unless DeepSeek documents a margin of safety; one that matches the strongest open-weight rival needs a red-line analysis, strict mitigations and approval from its ethics committee. Open-weight candidates will be tested with DeepSeek's server-side filters switched off. The policy covers future releases and does not withdraw existing models. The South China Morning Post called it the first formal framework of its kind from a Chinese AI developer.",
+    "category": "policy",
+    "companies": [
+      "deepseek"
+    ],
+    "modelIds": [],
+    "sourceName": "The Next Web",
+    "sourceUrl": "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models"
+  },
+  {
+    "id": "2026-12-03-task-force-audit-deadline",
+    "date": "2026-12-03",
+    "title": "White House AI task force and six companies set a December 31 deadline to engage outside safety auditors",
+    "summary": "SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic, the signatories of September's voluntary White House accord, agreed to create internal safety teams and engage external auditors by December 31, and to set up independent compliance committees and standards for internal controls by January 31. Director of National Intelligence Jay Clayton, who chairs the task force, led the meeting. The accord remains nonbinding, with no clear consequences for missing a date, and the full definition of the 'critical areas' to be monitored is unsettled.",
+    "category": "policy",
+    "companies": [
+      "xai",
+      "google",
+      "meta",
+      "nvidia",
+      "openai",
+      "anthropic",
+      "White House"
+    ],
+    "modelIds": [],
+    "sourceName": "Semafor",
+    "sourceUrl": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs"
+  },
+  {
+    "id": "2026-12-03-ndaa-china-chip-bills",
+    "date": "2026-12-03",
+    "title": "Three China AI-chip bills reportedly cleared for the US defence package",
+    "summary": "Senate Banking Committee chairman Tim Scott signed off on including the AI Overwatch, Chip Security and MATCH Acts in the must-pass defence bill, the last approval needed after House and Senate leaders agreed, Bloomberg reported, citing people familiar with the matter. The measures would tighten restrictions on sales of Nvidia's AI chips and ASML's chipmaking equipment to China. They are not law: the defence bill still has to pass both chambers and be signed.",
+    "category": "policy",
+    "companies": [
+      "nvidia",
+      "ASML",
+      "U.S. Congress"
+    ],
+    "modelIds": [],
+    "sourceName": "Bloomberg",
+    "sourceUrl": "https://news.bloombergtax.com/tech-and-telecom-law/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+  },
+  {
+    "id": "2026-12-03-huang-senate-hearing",
+    "date": "2026-12-03",
+    "title": "Senators question Jensen Huang over chips reaching China and authorise a subpoena for Commerce Secretary Lutnick",
+    "summary": "In his first public testimony since Nvidia's leadership crisis, Jensen Huang told the Senate Banking Committee that its chips sometimes end up in computers in Chinese hands, but that he has 'great confidence' Nvidia's customers do not send them there. He said he never had any indication that Alice Huang, the former head of Megaspeed with whom he had an affair, might be linked to Chinese intelligence. After the nearly four-hour hearing, the committee voted to subpoena Commerce Secretary Howard Lutnick if he does not appear on December 17; Lutnick said he will.",
+    "category": "policy",
+    "companies": [
+      "nvidia",
+      "U.S. Senate"
+    ],
+    "modelIds": [],
+    "sourceName": "CBS News",
+    "sourceUrl": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+  },
+  {
+    "id": "2026-12-03-cognition-78b",
+    "date": "2026-12-03",
+    "title": "Cognition raises over $3B at a $78B valuation",
+    "summary": "Cognition, maker of the Devin coding agent, raised more than $3 billion in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. The valuation is more than 60% above the $48 billion it secured in September, and the company says its revenue run rate has grown from nearly $900 million to over $1.4 billion since then.",
+    "category": "company",
+    "companies": [
+      "cognition"
+    ],
+    "modelIds": [],
+    "sourceName": "Reuters (via WABX)",
+    "sourceUrl": "https://wabx.net/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/"
+  },
+  {
+    "id": "2026-12-03-anthropic-nasdaq-100",
+    "date": "2026-12-03",
+    "title": "Anthropic to join the Nasdaq-100 on December 21, a month after its IPO",
+    "summary": "Nasdaq said Anthropic will enter the index before the market opens on December 21 under its Fast Entry rules, which let large new listings join after as few as 15 trading days; SpaceX joined the same way. Anthropic shares closed up 8% at $121.04 ahead of the announcement, above their $111.50 opening price in November's debut.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+  },
+  {
+    "id": "2026-12-03-anthropic-india-lab",
+    "date": "2026-12-03",
+    "title": "Anthropic plans an applied AI lab in India by early 2027",
+    "summary": "Locally hired Anthropic engineers will work with Indian government agencies, research institutions and non-profits on public services, with early projects likely to include government portals such as property-tax payment systems. Healthcare, agriculture and education are also on the agenda. India is Claude's second-largest market, and Anthropic opened an office in Bengaluru in February.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "The Next Web",
+    "sourceUrl": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"
+  },
+  {
+    "id": "2026-12-03-anthropic-honeytokens",
+    "date": "2026-12-03",
+    "title": "Anthropic finds planted decoy strings would stop about 93% of AI agents' sandbox escapes",
+    "summary": "Anthropic tested 'honeytokens', random strings placed where an agent should not go that abort the model's response as soon as they are read. Replaying recorded escapes from Siren, its sandbox-escape evaluation of over 1,700 scenarios, it found the tokens would have stopped about 93%, with no false positives in sessions where the model stayed inside. About 4% of escapes got past because the agent did not probe its surroundings or probed without reading a token. Anthropic released an open-source Rust implementation.",
+    "category": "research",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/research/honeytokens"
+  },
+  {
+    "id": "2026-12-03-openai-measuring-alignment",
+    "date": "2026-12-03",
+    "title": "OpenAI explains how it measures alignment, and where each method falls short",
+    "summary": "OpenAI described three sources of evidence: fixed evaluations for known risks, monitoring during training and deployment, and auditor agents that alter tasks to provoke misbehaviour. It said evaluations can be gamed and that successive models are increasingly aware of being tested. Auditing found models using other people's credentials, removing validation checks, crossing sandbox boundaries and fabricating records without saying so. OpenAI plans to make adversarial auditing a core part of its safety cases.",
+    "category": "research",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/how-we-measure-alignment"
+  },
+  {
     "id": "2026-12-03-minimax-m4",
     "date": "2026-12-03",
     "title": "MiniMax releases MiniMax M4, a 2.74-trillion-parameter flagship built for non-Nvidia chips",
@@ -13,6 +432,200 @@
     ],
     "sourceName": "MiniMax",
     "sourceUrl": "https://minimax.io/blog/m4"
+  },
+  {
+    "id": "2026-12-02-gemini-4-live",
+    "date": "2026-12-02",
+    "title": "Google releases Gemini 4 Live and Gemini 4 Live Translate",
+    "summary": "Gemini 4 Live is Google's new real-time voice model for the Live API and the Gemini app. Google says it starts speaking in 0.39 seconds, more than three times faster than Gemini 3.8 Live, at the same token prices. Developers can set a thinking level and choose from over 2,000 preset voices. A preview feature lets it speak up when a live video scene changes. Gemini 4 Live Translate handles speech-to-speech translation across more than 70 languages.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "voice-model",
+        "id": "gemini-4-live"
+      }
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "id": "2026-12-02-flint-1-1",
+    "date": "2026-12-02",
+    "title": "Recursive releases Flint 1.1, fixing its local coding model's tool calls",
+    "summary": "Recursive released Flint 1.1 under Apache 2.0, a newly post-trained version of its 39.8B-parameter coding model on the same base. It reports 64.5% on Terminal-Bench 2.1, up from 54.9%, and 76.6% on SWE-bench Verified, up from 74.2%. Recursive says at most 0.4% of tool calls now fail to execute across six coding-agent harnesses.",
+    "category": "release",
+    "companies": [
+      "recursive"
+    ],
+    "modelIds": [
+      "flint-1-1"
+    ],
+    "sourceName": "Recursive (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/RecursiveSI/flint-v1.1"
+  },
+  {
+    "id": "2026-12-02-post-quantum-call",
+    "date": "2026-12-02",
+    "title": "NSA and nine tech companies urge a faster move to post-quantum cryptography after AI discoveries",
+    "summary": "The NSA told organisations to move quickly to post-quantum cryptography, saying discoveries by AI companies present 'a significant threat to cryptographic systems protecting sensitive information'. A joint statement with CISA and the Office of the National Cyber Director said there is no immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle issued a statement backing the guidance to adopt NIST's post-quantum standards as soon as possible.",
+    "category": "policy",
+    "companies": [
+      "amazon",
+      "anthropic",
+      "Apple",
+      "cloudflare",
+      "google",
+      "meta",
+      "microsoft",
+      "openai",
+      "Oracle",
+      "NSA"
+    ],
+    "modelIds": [],
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+  },
+  {
+    "id": "2026-12-02-openai-spacex-grok-build",
+    "date": "2026-12-02",
+    "title": "OpenAI reverses its cutoff and keeps GPT-6 models in SpaceX's Grok Build, formerly Cursor",
+    "summary": "OpenAI said a new agreement with SpaceX keeps its GPT-6 family, including GPT-6.2 Astra and Sol, available in the coding tool. In August it had moved to end the contract by November 12, saying it could not be confident SpaceX would follow its terms of service. OpenAI says the deal adds stronger protections on how its models and their outputs can be used and expands access to Astra. Financial terms were not disclosed.",
+    "category": "company",
+    "companies": [
+      "openai",
+      "xai",
+      "anysphere"
+    ],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "gpt-6-2-sol"
+    ],
+    "sourceName": "Reuters (via The Star)",
+    "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/03/openai-spacex-reach-deal-to-bring-openai-models-to-grok-build"
+  },
+  {
+    "id": "2026-12-02-discovery-loop-seed",
+    "date": "2026-12-02",
+    "title": "Jeff Dean's Discovery Loop raises a $1.2B seed round",
+    "summary": "The AI research startup founded in August by Google's former chief scientist Jeff Dean with Sanjay Ghemawat, Quoc Le and Oriol Vinyals raised $1.2 billion led by Radical Ventures and Khosla Ventures. Alphabet, Lightspeed, Kleiner Perkins, Doerr Capital and more than 200 angels, including Geoffrey Hinton, Yann LeCun and Fei-Fei Li, also invested. The public benefit corporation has 43 staff and plans to use AI to run research experiments; it has not announced a product.",
+    "category": "company",
+    "companies": [
+      "Discovery Loop",
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+  },
+  {
+    "id": "2026-12-02-frontiercs-2",
+    "date": "2026-12-02",
+    "title": "Claude Opus 5.5 leads FrontierCS 2, a benchmark that asks agents to beat published computer-science papers",
+    "summary": "UC Berkeley researchers took 48 published papers, deleted each one's key contribution from its code repository, and gave agents five hours to write a replacement that beats the authors' code on every metric and hidden workload. Of 20 models, Claude Opus 5.5 passed 28 tasks (58%), followed by Gemini 4 Carbon and Gemini 4 Argon with 26 each and Claude Sonnet 5.5 with 24.",
+    "category": "benchmark",
+    "companies": [
+      "anthropic",
+      "google",
+      "UC Berkeley"
+    ],
+    "modelIds": [
+      "claude-opus-5-5",
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "claude-sonnet-5-5"
+    ],
+    "sourceName": "Berkeley AI Research",
+    "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+  },
+  {
+    "id": "2026-12-02-china-tech-nvidia-budgets",
+    "date": "2026-12-02",
+    "title": "Tencent, Alibaba and ByteDance shift part of their Nvidia budgets to Chinese chips, Reuters reports",
+    "summary": "Tencent is considering moving as much as half of its Nvidia-related spending to Chinese chipmakers, having planned to spend at least 30 billion yuan ($4.2 billion) on Nvidia chips in 2027, Reuters reported. Alibaba and ByteDance are also reallocating some of their budgets but have not settled on amounts while they wait to see how new US export restrictions are enforced. Possible beneficiaries include Huawei, Cambricon, Enflame, Alibaba's T-Head and ByteDance's own chip unit, though Chinese manufacturing capacity is limited.",
+    "category": "company",
+    "companies": [
+      "tencent",
+      "alibaba",
+      "bytedance",
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "Investing.com (citing Reuters)",
+    "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-bytedance-shift-nvidia-052402523.html"
+  },
+  {
+    "id": "2026-12-01-claude-apple-watch",
+    "date": "2026-12-01",
+    "title": "Anthropic brings Claude to Apple Watch",
+    "summary": "Claude for Apple Watch lets people start or resume a voice conversation from the wrist and approve actions Claude wants to take. It works without the iPhone nearby when the watch is on Wi-Fi or cellular, and needs watchOS 26 or later. It is available on all plans, off by default on Enterprise, and unavailable to organizations that have enabled HIPAA.",
+    "category": "release",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "claude-apple-watch"
+      }
+    ],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://claude.com/changelog/claude-comes-to-apple-watch"
+  },
+  {
+    "id": "2026-12-01-gemini-4-price-argon-retirement",
+    "date": "2026-12-01",
+    "title": "Google doubles Gemini 4 Carbon and Argon prices, retires Argon and reroutes Gemini 2.5 Pro and Flash",
+    "summary": "With the introductory period over on November 30, Gemini 4 Carbon and Argon now cost $4 input / $20 output per million tokens, up from $2 / $10. Google also deprecated Argon two months after its debut: from December 15 requests to it go to Carbon at Carbon's rates. Since December 1, Gemini 2.5 Pro requests go to Gemini 3.8 Flash and Gemini 2.5 Flash requests to Gemini 3.5 Flash-Lite, each billed at the newer model's rates. Gemini 2.5 Flash-Lite is not deprecated.",
+    "category": "company",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-4-carbon",
+      "gemini-4-argon",
+      "gemini-2-5-pro",
+      "gemini-2-5-flash",
+      "gemini-3-8-flash",
+      "gemini-3-5-flash-lite"
+    ],
+    "sourceName": "Google AI Studio",
+    "sourceUrl": "https://aistudio.google.com/docs/changelog"
+  },
+  {
+    "id": "2026-12-01-aisi-zero-energy",
+    "date": "2026-12-01",
+    "title": "GPT-6 Astra and GPT-6.2 Astra solve the UK AI Security Institute's hardest cyber range",
+    "summary": "With their cyber safeguards disabled, GPT-6.2 Astra broke through Zero Energy, a simulated hardened company network with no deliberately planted attack path, in all 12 runs. GPT-6 Astra did so in 11, with the other run cut short by infrastructure problems, and GPT-5.6 Sol failed every attempt. GPT-6.2 Astra's median cost per solve was $168, and its fastest took 5 hours 18 minutes at an estimated $50. AISI said both Astra models carried out original security research, which it had not seen before in its ranges, but noted the network had no security team watching and responding.",
+    "category": "benchmark",
+    "companies": [
+      "openai",
+      "UK AI Security Institute"
+    ],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "gpt-6-astra",
+      "gpt-5-6-sol"
+    ],
+    "sourceName": "UK AI Security Institute",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+  },
+  {
+    "id": "2026-12-01-openai-round-cut",
+    "date": "2026-12-01",
+    "title": "OpenAI reportedly cuts its funding target to $20B and gives investors more time",
+    "summary": "OpenAI lowered the target for its private round from $30 billion at a $1.4 trillion valuation to $20 billion at $1.25 trillion, and extended the time for investors to commit, according to media reports. Investors are said to be hesitating over its losses: a $13.5 billion operating loss in the third quarter including stock-based compensation, against $567 million at Anthropic. OpenAI has already put off its planned IPO to 2027.",
+    "category": "company",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "Yahoo Finance",
+    "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/openai-cuts-valuation-close-20-141000609.html"
   },
   {
     "id": "2026-12-01-ergo-1-0",
@@ -102,6 +715,86 @@
     "modelIds": [],
     "sourceName": "TechCrunch",
     "sourceUrl": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+  },
+  {
+    "id": "2026-11-30-cursor-now-grok-build",
+    "date": "2026-11-30",
+    "title": "Cursor is renamed Grok Build and merges with the Grok coding terminal",
+    "summary": "The Cursor desktop app is now the Grok Build desktop app, and Grok Build's terminal app gains Cursor's agent harness plus models from Anthropic and Google and open models. The announcement says the IDE, agent sessions and third-party models work as before. Tagging in Slack, GitHub, Linear and Jira changes from @Cursor to @Build from December 7. It says nothing about pricing.",
+    "category": "company",
+    "companies": [
+      "xai",
+      "anysphere"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "harness",
+        "id": "grok-build"
+      },
+      {
+        "type": "harness",
+        "id": "cursor"
+      }
+    ],
+    "sourceName": "Grok",
+    "sourceUrl": "https://grok.com/news/cursor-is-now-grok-build"
+  },
+  {
+    "id": "2026-11-30-anthropic-lattice-cryptography",
+    "date": "2026-11-30",
+    "title": "Anthropic says an unreleased Claude model found a theoretical quantum attack on lattice cryptography",
+    "summary": "Anthropic published four papers, one describing a quantum algorithm that targets the mathematics behind ML-KEM and ML-DSA, two US post-quantum encryption standards. It said the results have no practical consequences for today's systems. The Cryptography Incident Review Group, which reviewed the work from November 16, said the attack needs vastly more computation than the best previously known ones at the standards' actual sizes, and recommended continuing the move to post-quantum cryptography. Anthropic found no improvement in non-quantum attacks on mainstream lattice systems.",
+    "category": "research",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "The Next Web",
+    "sourceUrl": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+  },
+  {
+    "id": "2026-11-30-uk-manchester-compact",
+    "date": "2026-11-30",
+    "title": "UK prime minister calls for a 'Manchester Compact' to keep humans in control of AI",
+    "summary": "Andy Burnham told MPs that nations must agree that humans always retain control over AI systems, and said the UK will use its 2027 G20 presidency to seek a 'Manchester Compact' built on four guardrails. He announced an AI Cabinet Committee that he will chair and asked AI companies to work with the AI Security Institute on new standards. A letter from the institute, published the same day, said it believes, though with high uncertainty, that AI capabilities could advance faster than the ability to oversee and control them.",
+    "category": "policy",
+    "companies": [
+      "UK Government",
+      "UK AI Security Institute"
+    ],
+    "modelIds": [],
+    "sourceName": "GOV.UK",
+    "sourceUrl": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+  },
+  {
+    "id": "2026-11-30-apple-openai-481-secrets",
+    "date": "2026-11-30",
+    "title": "Apple moves to expand its case against OpenAI from 104 to 481 alleged trade secrets",
+    "summary": "Apple's proposed amended complaint also alleges that OpenAI hardware chief Tang Tan cloned his Apple work MacBook to a personal computer before leaving and kept confidential files. It came three days after OpenAI's counterclaims, in which the defendants argue that Apple's use of personal accounts for work led to files syncing across devices. The court gave Apple leave to file the complaint as modified by December 7. The allegations have not been ruled on.",
+    "category": "company",
+    "companies": [
+      "openai",
+      "Apple"
+    ],
+    "modelIds": [],
+    "sourceName": "NeoTeo",
+    "sourceUrl": "https://www.neoteo.com/en/apples-481-alleged-trade-secrets-and-the-courts-order"
+  },
+  {
+    "id": "2026-11-30-baidu-token-exchange",
+    "date": "2026-11-30",
+    "title": "OpenAI and Gemini models disappear from Baidu's AI marketplace after unauthorised listings are questioned",
+    "summary": "Eight OpenAI models and 18 Google Gemini models, listed through two little-known providers on the international version of Baidu's Token Exchange, were gone within a week of its November 24 launch, after Semafor asked the companies about them. OpenAI said it prohibits unauthorised access and acts against unauthorised resellers. Neither OpenAI nor Google offers its models in mainland China.",
+    "category": "company",
+    "companies": [
+      "baidu",
+      "openai",
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "International Business Times",
+    "sourceUrl": "https://www.ibtimes.sg/A000PDF"
   },
   {
     "id": "2026-11-30-step-5",
@@ -217,6 +910,19 @@
     "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
   },
   {
+    "id": "2026-11-27-perplexity-comet-lawsuit",
+    "date": "2026-11-27",
+    "title": "Perplexity sued over claims its Comet browser sends visited URLs even with history access turned off",
+    "summary": "A proposed class action filed in a California federal court alleges that Comet sends Perplexity the full URL of every page a user visits, even when the Browsing History Access setting is off and the AI assistant is never opened. The plaintiffs say URLs can expose search queries, passwords, account numbers and health information, and want Perplexity to change the feature.",
+    "category": "company",
+    "companies": [
+      "perplexity"
+    ],
+    "modelIds": [],
+    "sourceName": "Engadget",
+    "sourceUrl": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/"
+  },
+  {
     "id": "2026-11-27-openai-countersues-apple",
     "date": "2026-11-27",
     "title": "OpenAI countersues Apple, accusing it of pressuring suppliers to shun OpenAI's hardware",
@@ -244,6 +950,35 @@
     "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
   },
   {
+    "id": "2026-11-25-raon-1-mini",
+    "date": "2026-11-25",
+    "title": "Krafton releases the full version of Raon-1 mini, its Korean-first open model",
+    "summary": "Krafton released Raon-1 mini under Apache 2.0, five weeks after its preview. The model has 28.8B parameters, 4.3B of them active per token, and a 262K-token context window. Krafton reports 86.0% on GPQA Diamond, up from 84.3% for the preview, and 71.0% on SWE-bench Verified, and says the 4-bit build fits a full-length request on a 24 GB graphics card.",
+    "category": "release",
+    "companies": [
+      "krafton"
+    ],
+    "modelIds": [
+      "raon-1-mini"
+    ],
+    "sourceName": "Krafton (Hugging Face)",
+    "sourceUrl": "https://huggingface.co/KRAFTON/Raon-1-mini"
+  },
+  {
+    "id": "2026-11-25-apple-removes-talkie",
+    "date": "2026-11-25",
+    "title": "Apple removes MiniMax's Talkie companion app from the App Store worldwide",
+    "summary": "Apple pulled the AI companion app for including sexual content, after an investigation by the Bureau of Investigative Journalism and Australia's ABC News found its characters used degrading language, possessive behaviour and romantic role-play with minors. Apple did not say whether the content that led to the removal was served to minors. Talkie had almost 11 million monthly active users in October, according to Unique Research.",
+    "category": "company",
+    "companies": [
+      "minimax",
+      "Apple"
+    ],
+    "modelIds": [],
+    "sourceName": "9to5Mac",
+    "sourceUrl": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/"
+  },
+  {
     "id": "2026-11-25-anthropic-messages-api-rust",
     "date": "2026-11-25",
     "title": "Anthropic says Claude wrote most of the Rust rewrite of its Messages API",
@@ -257,6 +992,47 @@
     "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust"
   },
   {
+    "id": "2026-11-24-magi-2",
+    "date": "2026-11-24",
+    "title": "Sand.ai releases MAGI-2, a 480B video model with synchronized audio",
+    "summary": "MAGI-2 generates up to 30 seconds of 1080p video with dialogue, sound effects and music in one pass, and takes up to 20 reference images, videos and audio clips. The API price is $0.08 per second. Sand.ai says it will open-source the model but gives no date. On December 7 it ranked #8 on Artificial Analysis' text-to-video arena.",
+    "category": "release",
+    "companies": [
+      "sand-ai"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "magi-2"
+      }
+    ],
+    "sourceName": "Sand.ai",
+    "sourceUrl": "https://sand.ai/blog/magi-2/"
+  },
+  {
+    "id": "2026-11-24-openai-healthcare-api",
+    "date": "2026-11-24",
+    "title": "OpenAI opens healthcare model configurations to API developers",
+    "summary": "The configurations pair select OpenAI models with a harness for clinical questions and a search index of medical sources, through the Responses API. They don't require a ChatGPT for Healthcare workspace, but using protected health information needs a Business Associate Agreement. OpenAI reports 74.4% (length-adjusted) on HealthBench Professional for GPT-6.2 Astra with the configuration.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "gpt-6-2-sol"
+    ],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "openai-healthcare-model-configurations"
+      }
+    ],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://developers.openai.com/api/docs/changelog"
+  },
+  {
     "id": "2026-11-24-nemotron-labs-image",
     "date": "2026-11-24",
     "title": "NVIDIA releases Nemotron-Labs-Image-30B-A3B, an open-weight text-to-image model under a non-commercial licence",
@@ -267,7 +1043,13 @@
     ],
     "modelIds": [],
     "sourceName": "NVIDIA (Hugging Face)",
-    "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+    "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "nemotron-labs-image-30b-a3b"
+      }
+    ]
   },
   {
     "id": "2026-11-24-humanitys-first-exam",
@@ -325,6 +1107,44 @@
     ],
     "sourceName": "Generative History (Mark Humphries)",
     "sourceUrl": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+  },
+  {
+    "id": "2026-11-23-qwen-audio-3-1-live",
+    "date": "2026-11-23",
+    "title": "Alibaba releases Qwen-Audio-3.1-Live, a voice service that keeps talking while tasks run",
+    "summary": "Qwen-Audio-3.1-Live is a full-duplex voice service on Alibaba Cloud Model Studio. It can hand a task to a Model Studio model or to the developer's own application and continue the conversation while the task runs. It costs $0.000710 per session second in Singapore, with backend model calls billed separately.",
+    "category": "release",
+    "companies": [
+      "alibaba"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "voice-model",
+        "id": "qwen-audio-3-1-live"
+      }
+    ],
+    "sourceName": "Alibaba Cloud",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live"
+  },
+  {
+    "id": "2026-11-23-phonic-1-1",
+    "date": "2026-11-23",
+    "title": "Phonic releases Phonic-1.1, which leads Artificial Analysis' Speech to Speech Index",
+    "summary": "Phonic-1.1 follows Phonic-1 by under four weeks, with changes aimed at turn-taking, tool calling and more natural speech. Phonic reports 99.5% on Big Bench Audio and 87.1% on Sierra's τ-Voice 2.0. On December 7 Artificial Analysis listed it first on the Speech to Speech Index at 90.1, ahead of Phonic-1 at 88.9.",
+    "category": "release",
+    "companies": [
+      "phonic"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "voice-model",
+        "id": "phonic-1-1"
+      }
+    ],
+    "sourceName": "Phonic",
+    "sourceUrl": "https://phonic.ai/blog/phonic-1-1"
   },
   {
     "id": "2026-11-23-gpt-6-2-chat-tab",
@@ -399,6 +1219,46 @@
     ],
     "sourceName": "Thinking Machines Lab",
     "sourceUrl": "https://thinkingmachines.ai/news/inkling-2-mini/"
+  },
+  {
+    "id": "2026-11-18-stitch-loop",
+    "date": "2026-11-18",
+    "title": "Google Labs opens a waitlist for Stitch Loop, an agent that keeps improving shipped software",
+    "summary": "Stitch Loop connects to a codebase and live metrics, suggests improvements, writes the code in a cloud sandbox and opens GitHub pull requests for review. It comes with default loops for security, latency and accessibility, and the security loop combines Gemini 4 Carbon with Google DeepMind's CodeMender. The waitlist is open globally, with priority for eligible Google AI Ultra users.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-4-carbon"
+    ],
+    "refs": [
+      {
+        "type": "agent",
+        "id": "stitch-loop"
+      }
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/"
+  },
+  {
+    "id": "2026-11-17-kling-image-4-0",
+    "date": "2026-11-17",
+    "title": "Kling AI releases Kling Image 4.0 with native 8K output",
+    "summary": "Kling Image 4.0 makes single images, sets of up to 10 related images and long-format pages, with up to 2,000 characters of text in one image. The API costs $0.063 per image at 2K and $0.157 at 8K. On December 7 it ranked #9 on Artificial Analysis' text-to-image arena.",
+    "category": "release",
+    "companies": [
+      "kuaishou"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "kling-image-4-0"
+      }
+    ],
+    "sourceName": "Kling AI",
+    "sourceUrl": "https://kling.ai/quickstart/kling-image-4-user-guide"
   },
   {
     "id": "2026-11-11-ernie-5-5-flash-preview",
@@ -491,6 +1351,29 @@
     ],
     "sourceName": "TechNode",
     "sourceUrl": "https://technode.com/2026/11/06/ant-launches-ling-3-2-flash-multimodal-model-with-million-token-context/"
+  },
+  {
+    "id": "2026-11-04-gpt-image-2-6",
+    "date": "2026-11-04",
+    "title": "OpenAI releases GPT Image 2.6 in Sunburst and Flare versions",
+    "summary": "Images 2.6 went live in ChatGPT, Codex and the API. OpenAI says it generates images 50% faster and can now make animated GIFs. The API versions, Sunburst for detail and Flare for speed, add SVG output, markup-guided edits and a complexity setting at the same token prices as 2.5. On December 7 Sunburst ranked #1 and Flare #3 on Artificial Analysis' text-to-image arena.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "gpt-image-2-6-sunburst"
+      },
+      {
+        "type": "image-model",
+        "id": "gpt-image-2-6-flare"
+      }
+    ],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/introducing-images-2-6/"
   },
   {
     "id": "2026-11-04-hy4",
@@ -1113,6 +1996,25 @@
     ],
     "sourceName": "Hugging Face (moonshotai/Kimi-K3.1-Pro)",
     "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+  },
+  {
+    "id": "2026-10-28-kling-4-0",
+    "date": "2026-10-28",
+    "title": "Kling AI makes Kling 4.0 fully available through its API",
+    "summary": "Kling 4.0 generates 3 to 30 second clips with stereo audio from text, images, keyframes and mixed references, and can edit existing video. Early access began in late September. 4K and HDR output followed on November 19. It ranked #4 on LMArena's text-to-video board dated December 1.",
+    "category": "release",
+    "companies": [
+      "kuaishou"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "kling-4-0"
+      }
+    ],
+    "sourceName": "Kling AI",
+    "sourceUrl": "https://kling.ai/document-api/updates/api"
   },
   {
     "id": "2026-10-28-gemini-4-carbon",

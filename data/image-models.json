@@ -1,5 +1,193 @@
 [
   {
+    "id": "flux-3-1-image",
+    "name": "FLUX 3.1 Image",
+    "company": "black-forest-labs",
+    "releaseDate": "2026-12-03",
+    "notable": true,
+    "description": "Black Forest Labs' image generation and editing model, with a quality mode for typography and fine detail and a fast mode for high-volume work.",
+    "strengths": [
+      "1 MP images in about 3 seconds (BFL)",
+      "Painted masks that lock pixels outside the edited region",
+      "Up to 10 reference images and 1 to 32 bounding boxes per request",
+      "$0.015 (fast) or $0.030 (quality) per 1 MP image, edits included"
+    ],
+    "weaknesses": [
+      "Quality mode costs $0.280 per image at 4K, over 9x the 1 MP price",
+      "No open weights"
+    ],
+    "links": {
+      "official": "https://bfl.ai/blog/flux-3-1",
+      "docs": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+    },
+    "pricing": {
+      "perImageUsd": 0.03,
+      "notes": "BFL API list price for the default quality mode at 1 MP. Quality: 2 MP $0.042, 4 MP $0.060, 8 MP $0.130, 12 MP $0.203, 16 MP $0.280. Fast: $0.015, $0.024, $0.040, $0.066, $0.089, $0.110. Launch discount of 50% for December 3 to 17, 2026 and 25% for December 17 to 31."
+    },
+    "maxResolution": "4096x4096",
+    "capabilities": [
+      "text-to-image",
+      "editing",
+      "inpainting",
+      "text-rendering",
+      "reference-images"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "bfl",
+        "id": "flux-3.1-image"
+      }
+    ],
+    "scores": {
+      "aaImageArenaElo": 1185,
+      "lmarenaImageElo": null
+    },
+    "notes": "Notable by clause 1: #7 (quality mode, 1185) and #8 (fast mode, 1183) on the Artificial Analysis text-to-image arena, checked 2026-12-07. Not on LMArena text-to-image (Nov 29 update). Released and generally available 2026-12-03 per BFL's release notes and blog. The API id is the endpoint path POST /v1/flux-3.1-image; fast and quality are values of the mode parameter, so they share one entry. maxResolution is the documented 1:1 4K size. Up to 9 reference images when a mask is used. Optional web grounding is off by default. BFL licenses weights to companies commercially, with no public download. BFL claims 16 MP in under 15 seconds."
+  },
+  {
+    "id": "nemotron-labs-image-30b-a3b",
+    "name": "Nemotron-Labs-Image-30B-A3B",
+    "company": "nvidia",
+    "releaseDate": "2026-11-24",
+    "notable": false,
+    "description": "NVIDIA's open-weight autoregressive text-to-image model, a mixture-of-experts initialised from Nemotron 3 Nano that generates images as visual tokens.",
+    "strengths": [
+      "30B total parameters, 3B active",
+      "97.98 on LongTextBench (NVIDIA-reported)",
+      "86.0 on BizGenEval (NVIDIA-reported)"
+    ],
+    "weaknesses": [
+      "Non-commercial research and evaluation licence",
+      "65.43 on GenEval2, behind GPT Image 2's 81.00 (NVIDIA-reported)",
+      "Text-to-image only, no editing documented"
+    ],
+    "links": {
+      "official": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "docs": null
+    },
+    "pricing": {
+      "perImageUsd": null,
+      "notes": "Open weights, free to self-host for non-commercial research and evaluation. No hosted API price published."
+    },
+    "maxResolution": null,
+    "capabilities": [
+      "text-to-image"
+    ],
+    "openWeights": true,
+    "license": {
+      "spdx": null,
+      "name": "NVIDIA License (non-commercial)",
+      "kind": "restricted",
+      "url": "https://developer.download.nvidia.com/licenses/NVIDIA-OneWay-Noncommercial-License-22Mar2022.pdf",
+      "commercialUse": false
+    },
+    "apiIds": [
+      {
+        "provider": "huggingface",
+        "id": "nvidia/Nemotron-Labs-Image-30B-A3B"
+      }
+    ],
+    "scores": {
+      "aaImageArenaElo": null,
+      "lmarenaImageElo": null
+    },
+    "notes": "releaseDate is the Hugging Face repo's release commit (2026-11-24); the model card gives no date. The benchmark figures are reported for the Nemotron-Labs-VisualCreation framework, and the card does not separate model-only results. The card accepts any size that is a multiple of 16 within the token budget and recommends about 1 MP (1024x1024, 1248x832 and similar), so maxResolution is null. The card warns that rendered text may be wrong. Not Notable: not in the Artificial Analysis top 25 or listed on LMArena text-to-image, checked 2026-12-07, and NVIDIA is not a frontier lab under the rule."
+  },
+  {
+    "id": "gpt-image-2-6-sunburst",
+    "name": "GPT Image 2.6 Sunburst",
+    "company": "openai",
+    "releaseDate": "2026-11-04",
+    "notable": true,
+    "description": "OpenAI's precision-tier image model from the Images 2.6 launch, for detailed visual work and consistency across edits.",
+    "strengths": [
+      "#1 on the Artificial Analysis text-to-image arena (2026-12-07)",
+      "SVG and animated GIF output",
+      "Markup-guided edits from an annotation layer",
+      "Complexity setting (low, medium, high) separate from quality"
+    ],
+    "weaknesses": [
+      "GIFs limited to 16 frames",
+      "OpenAI says text rendering and precise placement can still be imperfect"
+    ],
+    "links": {
+      "official": "https://openai.com/index/introducing-images-2-6/",
+      "docs": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst"
+    },
+    "pricing": {
+      "perImageUsd": null,
+      "notes": "Token-priced: $5/1M text input ($1.25 cached), $8/1M image input ($2 cached), $30/1M image output. Same rates for Sunburst and Flare. OpenAI publishes no per-image table for 2.6."
+    },
+    "maxResolution": "3840x2160",
+    "capabilities": [
+      "text-to-image",
+      "editing",
+      "inpainting",
+      "reference-images"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "openai",
+        "id": "gpt-image-2.6-sunburst"
+      }
+    ],
+    "scores": {
+      "aaImageArenaElo": 1265,
+      "lmarenaImageElo": 1414
+    },
+    "notes": "Notable: frontier-lab clause (also #1 on the Artificial Analysis text-to-image arena at max quality and #2 on LMArena text-to-image at medium, checked 2026-12-07). Release date from OpenAI's announcement and the API changelog, both 2026-11-04. Size limits from the image-generation guide: max edge 3840px, 655,360 to 8,294,400 total pixels, aspect ratio between 1:3 and 3:1. GIF output is 2 to 16 frames. Markup-guided edits can't be combined with a mask. The model page lists only the Images generation and edit endpoints, with Batch and Responses unsupported."
+  },
+  {
+    "id": "gpt-image-2-6-flare",
+    "name": "GPT Image 2.6 Flare",
+    "company": "openai",
+    "releaseDate": "2026-11-04",
+    "notable": true,
+    "description": "OpenAI's faster image model from the Images 2.6 launch, for quick iteration and interactive workflows.",
+    "strengths": [
+      "Images in as little as six seconds at low quality (OpenAI)",
+      "#3 on the Artificial Analysis text-to-image arena (2026-12-07)",
+      "SVG and animated GIF output",
+      "Markup-guided edits from an annotation layer"
+    ],
+    "weaknesses": [
+      "GIFs limited to 16 frames",
+      "OpenAI says text rendering and precise placement can still be imperfect"
+    ],
+    "links": {
+      "official": "https://openai.com/index/introducing-images-2-6/",
+      "docs": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare"
+    },
+    "pricing": {
+      "perImageUsd": null,
+      "notes": "Token-priced: $5/1M text input ($1.25 cached), $8/1M image input ($2 cached), $30/1M image output. Same rates for Sunburst and Flare. OpenAI publishes no per-image table for 2.6."
+    },
+    "maxResolution": "3840x2160",
+    "capabilities": [
+      "text-to-image",
+      "editing",
+      "inpainting",
+      "reference-images"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "openai",
+        "id": "gpt-image-2.6-flare"
+      }
+    ],
+    "scores": {
+      "aaImageArenaElo": 1227,
+      "lmarenaImageElo": 1377
+    },
+    "notes": "Notable: frontier-lab clause (also #3 on the Artificial Analysis text-to-image arena at max quality and #6 on LMArena text-to-image at medium, checked 2026-12-07). Release date from OpenAI's announcement and the API changelog, both 2026-11-04. Size limits from the image-generation guide: max edge 3840px, 655,360 to 8,294,400 total pixels, aspect ratio between 1:3 and 3:1. GIF output is 2 to 16 frames. Markup-guided edits can't be combined with a mask. The model page lists only the Images generation and edit endpoints, with Batch and Responses unsupported."
+  },
+  {
     "id": "sensenova-u1-6",
     "name": "SenseNova U1.6",
     "company": "sensetime",
@@ -834,5 +1022,52 @@
       "lmarenaImageElo": 1248
     },
     "notes": "Preview released 2025-11-20 (gemini-3-pro-image-preview, shut down 2026-06-25), GA 2026-05-28. Included as a current Google model with no shutdown date or replacement listed. It is outside both top 10s (AA #12, LMArena #16). The LMArena score is for the \"gemini-3-pro-image-2k\" entry. The preview entry scored 1234."
+  },
+  {
+    "id": "kling-image-4-0",
+    "name": "Kling Image 4.0",
+    "company": "kuaishou",
+    "releaseDate": "2026-11-17",
+    "notable": true,
+    "description": "Kling AI's image model for single images, coordinated sets of up to 10 and long-format pages, with native output up to 8K.",
+    "strengths": [
+      "Native 2K, 4K and 8K output",
+      "Up to 2,000 characters of text in one image",
+      "Sets of up to 10 related images from one prompt",
+      "Up to 10 reference images"
+    ],
+    "weaknesses": [
+      "Reference edits re-create the image, with no pixel-level guarantee",
+      "No custom pixel sizes",
+      "Long images limited to 1K and 2K"
+    ],
+    "links": {
+      "official": "https://kling.ai/quickstart/kling-image-4-user-guide",
+      "docs": "https://kling.ai/document-api/api/usage-guide/kling-image-4-0"
+    },
+    "pricing": {
+      "perImageUsd": 0.063,
+      "notes": "Kling API per output image: 2K $0.063 (16 units), 4K $0.094, 8K $0.157, plus $0.003 per reference image or element. Long images priced separately."
+    },
+    "maxResolution": "8K",
+    "capabilities": [
+      "text-to-image",
+      "editing",
+      "text-rendering",
+      "reference-images"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "kling",
+        "id": "image-generation/kling-4.0"
+      }
+    ],
+    "scores": {
+      "aaImageArenaElo": 1179,
+      "lmarenaImageElo": null
+    },
+    "notes": "Notable by clause 1: #9 on the Artificial Analysis text-to-image arena (1179, checked 2026-12-07). Not seen on LMArena text-to-image (Nov 29 update, ranks 1 to 15). releaseDate is the Kling API changelog entry (2026-11-17); the user guide is dated 2026-11-18. The API id is an endpoint path. Resolution is a tier; no pixel dimensions are published."
   }
 ]

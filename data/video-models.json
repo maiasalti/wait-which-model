@@ -1,5 +1,57 @@
 [
   {
+    "id": "sana-video-2-5",
+    "name": "SANA-Video 2.5",
+    "company": "nvidia",
+    "releaseDate": "2026-12-07",
+    "notable": false,
+    "description": "NVIDIA's open-weight 16B model that generates video and synchronized sound from text, built on hybrid linear attention and shipped with a 4/8-step distilled version.",
+    "strengths": [
+      "5-second clip with audio in 3.7 s on one GB200 (8 steps, NVIDIA-reported)",
+      "32 kHz stereo audio with English and Chinese speech",
+      "5, 10 or 15 second clips",
+      "Base and few-step weights under Apache 2.0"
+    ],
+    "weaknesses": [
+      "Text input only",
+      "768p maximum",
+      "Audio VAE and few-step training also fall under the MiniMax H3 Community License"
+    ],
+    "links": {
+      "official": "https://nvlabs.github.io/Sana/Video25/",
+      "docs": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
+    },
+    "notes": "releaseDate is the Hugging Face commit that uploaded the weights (2026-12-07); the GitHub news line says only 2026/12, and the repo's model card first went up 2026-11-30. The project page still marked the model 'soon' when checked. The card puts the base and few-step weights under Apache 2.0 and says use of MiniMax-H3 (the few-step model's training teacher and the source of the audio VAE) also follows the MiniMax H3 Community License. The 16B total is a 14B video stream plus a 2B audio stream. Not Notable: outside the Artificial Analysis text-to-video top 25 and not among the 15 models shown on LMArena's board, checked 2026-12-07, and NVIDIA is not a frontier lab under the rule.",
+    "pricing": {
+      "perSecondUsd": null,
+      "notes": "Open weights, free to self-host. No hosted API price published."
+    },
+    "maxDurationSec": 15,
+    "maxResolution": "1344x768",
+    "nativeAudio": true,
+    "capabilities": [
+      "text-to-video"
+    ],
+    "openWeights": true,
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "huggingface",
+        "id": "Efficient-Large-Model/SANA-Video_2.5"
+      }
+    ],
+    "scores": {
+      "aaVideoArenaElo": null,
+      "lmarenaVideoElo": null
+    }
+  },
+  {
     "id": "utopai-x",
     "name": "Utopai X",
     "company": "utopai-studios",
@@ -348,7 +400,7 @@
     "name": "FLUX 3",
     "company": "black-forest-labs",
     "releaseDate": "2026-07-23",
-    "notable": true,
+    "notable": false,
     "description": "Black Forest Labs' multimodal foundation model, trained jointly on images, video and audio. This entry covers its video generation (FLUX 3 Video), which makes clips of up to 20 seconds with native audio from text, images, keyframes or an input clip.",
     "strengths": [
       "Clips up to 20 s with native audio, including multilingual dialogue and lip-sync",
@@ -364,7 +416,7 @@
       "official": "https://bfl.ai/blog/flux-3-video",
       "docs": "https://docs.bfl.ai/flux_3"
     },
-    "notes": "FLUX 3 is a single multimodal family (video, image, action). This entry is its video generation only, and FLUX 3 Image is separate. releaseDate is the Jul 23, 2026 announcement, which opened FLUX 3 Video in Early Access (AA lists 'Jul 2026'). General availability via the BFL API and partners was announced Aug 4, 2026 (bfl.ai/blog/flux-3-video). The docs still say 'FLUX 3 is a preview model'. Audio is on by default and can be disabled. Duration is 5 to 20 s or auto. The blog's own internal Elo chart lists FLUX 3 T2V at 1135, which is not used. AA silent board: 1091 (#5). LMArena score is the preliminary 'flux-3-video' row (#3) from the board dated Sep 21, 2026. The blog mentions video-to-video generation from a reference clip, and editing ships as a separate product (FLUX Video Edit [fast], /v1/flux-tools/video-edit-v1, $0.03/s), so 'video-editing' is not claimed. fal ids come from fal's own model pages. fal also has first-last-frame-to-video, keyframes-to-video, /draft twins and draft-enhance endpoints.",
+    "notes": "FLUX 3 is a single multimodal family (video, image, action). This entry is its video generation only, and FLUX 3 Image is separate. releaseDate is the Jul 23, 2026 announcement, which opened FLUX 3 Video in Early Access (AA lists 'Jul 2026'). General availability via the BFL API and partners was announced Aug 4, 2026 (bfl.ai/blog/flux-3-video). The docs still say 'FLUX 3 is a preview model'. Audio is on by default and can be disabled. Duration is 5 to 20 s or auto. The blog's own internal Elo chart lists FLUX 3 T2V at 1135, which is not used. AA silent board: 1091 (#5). LMArena score is the preliminary 'flux-3-video' row (#3) from the board dated Sep 21, 2026. The blog mentions video-to-video generation from a reference clip, and editing ships as a separate product (FLUX Video Edit [fast], /v1/flux-tools/video-edit-v1, $0.03/s), so 'video-editing' is not claimed. fal ids come from fal's own model pages. fal also has first-last-frame-to-video, keyframes-to-video, /draft twins and draft-enhance endpoints. Notable removed 2026-12-07: #12 on Artificial Analysis text-to-video (1137) and #12 on LMArena (1456, Dec 1 update), outside both top 10s.",
     "pricing": {
       "perSecondUsd": 0.17,
       "notes": "Default resolution hd (720p), text- or image-to-video full render. fhd $0.29/s, qhd $0.40/s, uhd $0.80/s. Video continuation $0.41/$0.53/$0.65/$0.95 per s. Drafts $0.06/s (t2v/i2v) and $0.12/s (continuation). Enterprise volume discounts on request."
@@ -398,8 +450,8 @@
       }
     ],
     "scores": {
-      "aaVideoArenaElo": 1142,
-      "lmarenaVideoElo": 1493
+      "aaVideoArenaElo": 1137,
+      "lmarenaVideoElo": 1456
     }
   },
   {
@@ -547,7 +599,7 @@
     "name": "HappyHorse 1.0",
     "company": "alibaba",
     "releaseDate": "2026-04-28",
-    "notable": true,
+    "notable": false,
     "description": "Video-and-audio generation model from Alibaba's ATH (Alibaba Token Hub) business unit: multi-shot clips up to 15 seconds at 1080p with synchronized audio, including lip-synced dialogue.",
     "strengths": [
       "Synchronized audio, including lip-synced dialogue and ambient sound",
@@ -563,7 +615,7 @@
       "official": "https://www.alibabacloud.com/blog/alibaba-rolls-out-happyhorse-1-0-in-limited-beta_603068",
       "docs": "https://www.alibabacloud.com/help/en/model-studio/happyhorse-text-to-video-api-reference"
     },
-    "notes": "Developed by Alibaba's ATH (Alibaba Token Hub) business unit, per Alibaba's own post; filed under the existing 'alibaba' company id. releaseDate is the limited-beta launch in Alibaba's 2026-04-28 post (originally on Alizila). Press reports say it first appeared anonymously on the Artificial Analysis Video Arena around 2026-04-07 and that Alibaba confirmed it about 2026-04-10; no primary source verified. A newer HappyHorse 1.1 (happyhorse-1.1-t2v/i2v/r2v) is on Model Studio and is the version Alibaba's docs now use in their examples. It ranks outside the AA top 10, so it is skipped. Model Studio lists 1.0 output as '720P, 1080P. 3-15s. 24 fps', with audio. No Hugging Face repo found, so openWeights false.",
+    "notes": "Developed by Alibaba's ATH (Alibaba Token Hub) business unit, per Alibaba's own post; filed under the existing 'alibaba' company id. releaseDate is the limited-beta launch in Alibaba's 2026-04-28 post (originally on Alizila). Press reports say it first appeared anonymously on the Artificial Analysis Video Arena around 2026-04-07 and that Alibaba confirmed it about 2026-04-10; no primary source verified. A newer HappyHorse 1.1 (happyhorse-1.1-t2v/i2v/r2v) is on Model Studio and is the version Alibaba's docs now use in their examples. It ranks outside the AA top 10, so it is skipped. Model Studio lists 1.0 output as '720P, 1080P. 3-15s. 24 fps', with audio. No Hugging Face repo found, so openWeights false. Notable removed 2026-12-07: #25 on Artificial Analysis text-to-video (1031) and #13 on LMArena (1428, Dec 1 update), outside both top 10s.",
     "pricing": {
       "perSecondUsd": 0.24,
       "notes": "Alibaba Model Studio Singapore list price at the default 1080P. 720P costs $0.14/s. Beijing/global regions charge $0.220 (1080P) / $0.124 (720P). happyhorse-1.0-video-edit is priced the same, with input and output both billed."
@@ -597,8 +649,8 @@
       }
     ],
     "scores": {
-      "aaVideoArenaElo": 1023,
-      "lmarenaVideoElo": 1427
+      "aaVideoArenaElo": 1031,
+      "lmarenaVideoElo": 1428
     }
   },
   {
@@ -606,7 +658,7 @@
     "name": "SkyReels V4",
     "company": "skywork-ai",
     "releaseDate": "2026-02-25",
-    "notable": false,
+    "notable": true,
     "description": "Skywork AI's joint video-audio model (dual-stream MMDiT) that generates, inpaints and edits video from text, images, video clips, masks and audio references, at up to 1080p, 32 FPS and 15 seconds.",
     "strengths": [
       "Joint video and audio generation",
@@ -622,7 +674,7 @@
       "official": "https://www.skyreels.ai/api-platform",
       "docs": "https://www.skyreels.ai/dev/document"
     },
-    "notes": "releaseDate is arXiv v1 of the SkyReels-V4 paper (2602.21818, submitted 2026-02-25). No primary page gives a public API launch date; third-party sites suggest API access came in March 2026. Official API pricing is in credits (1 USD = 100 credits): without video input, V4 Std costs 35/14/11 credits per second and V4 Fast 27.5/11/8 at 1080P/720P/480P; with video input, Std costs 62.5/25/18 and Fast 50/20/15. The API's default is 1080p std. The API has no model-name string: V4 is called through endpoints such as https://api-gateway.skyreels.ai/api/v1/video/text2video/submit with mode 'std' or 'fast', so apiIds is empty. In the API, sound is an opt-in parameter (default False), and 'fast' mode does not support audio yet. No V4 weights on Hugging Face (Skywork has V2/V3 only) or GitHub (SkyworkAI/SkyReels-V3 is the latest), so openWeights false. skyreels-v4.ai is not verifiably official and was not used. Notable false as of 2026-10-27: AA-Video-T2V v2.1 #11 (Elo 1103, rank range 9–12, read from AA's Korean-language page) and not on LMArena's video board.",
+    "notes": "releaseDate is arXiv v1 of the SkyReels-V4 paper (2602.21818, submitted 2026-02-25). No primary page gives a public API launch date; third-party sites suggest API access came in March 2026. Official API pricing is in credits (1 USD = 100 credits): without video input, V4 Std costs 35/14/11 credits per second and V4 Fast 27.5/11/8 at 1080P/720P/480P; with video input, Std costs 62.5/25/18 and Fast 50/20/15. The API's default is 1080p std. The API has no model-name string: V4 is called through endpoints such as https://api-gateway.skyreels.ai/api/v1/video/text2video/submit with mode 'std' or 'fast', so apiIds is empty. In the API, sound is an opt-in parameter (default False), and 'fast' mode does not support audio yet. No V4 weights on Hugging Face (Skywork has V2/V3 only) or GitHub (SkyworkAI/SkyReels-V3 is the latest), so openWeights false. skyreels-v4.ai is not verifiably official and was not used. Notable false as of 2026-10-27: AA-Video-T2V v2.1 #11 (Elo 1103, rank range 9–12, read from AA's Korean-language page) and not on LMArena's video board. Notable restored 2026-12-07 by clause 1: #10 on LMArena text-to-video (1458, Dec 1 update). AA now has it #14 (1133).",
     "pricing": {
       "perSecondUsd": 0.35,
       "notes": "Official SkyReels API, V4 Std at the default 1080P without video input (35 credits/s, 1 USD = 100 credits). Std 720P $0.14, 480P $0.11. Fast 1080P $0.275, 720P $0.11, 480P $0.08. Requests with video input cost more: Std $0.625/$0.25/$0.18."
@@ -640,8 +692,8 @@
     "license": null,
     "apiIds": [],
     "scores": {
-      "aaVideoArenaElo": 1103,
-      "lmarenaVideoElo": null
+      "aaVideoArenaElo": 1133,
+      "lmarenaVideoElo": 1458
     }
   },
   {
@@ -909,9 +961,112 @@
       }
     ],
     "scores": {
-      "aaVideoArenaElo": null,
-      "lmarenaVideoElo": null
+      "aaVideoArenaElo": 1150,
+      "lmarenaVideoElo": 1541
     },
-    "notes": "Generally available on the Gemini API and Gemini for business (Google Cloud) from 2026-11-05 per Google's launch post, with Provisioned Throughput; also rolling out in Flow, Google Vids, the Gemini app (AI Ultra) and Google Ads. maxDurationSec is one generation (Google Cloud model page: 'Output video duration (generation and editing): 3 to 15 seconds'). Extension takes up to the last 10 seconds of input and adds 3 to 10 seconds, concatenated onto up to the last 30 seconds of the input. Up to 10 reference images and 3 reference videos (up to 3 seconds each) per prompt; first-and-last-frame generation supported; audio input is not supported on the Cloud page even though the launch post mentions audio cues. The Gemini API pricing page says requests to gemini-omni-1.1-flash are routed to 1.2 Flash and billed at 1.2 rates from 2026-12-03. Outputs carry SynthID and C2PA Content Credentials. Not yet on the Artificial Analysis or LMArena video boards as of 2026-11-09."
+    "notes": "Generally available on the Gemini API and Gemini for business (Google Cloud) from 2026-11-05 per Google's launch post, with Provisioned Throughput; also rolling out in Flow, Google Vids, the Gemini app (AI Ultra) and Google Ads. maxDurationSec is one generation (Google Cloud model page: 'Output video duration (generation and editing): 3 to 15 seconds'). Extension takes up to the last 10 seconds of input and adds 3 to 10 seconds, concatenated onto up to the last 30 seconds of the input. Up to 10 reference images and 3 reference videos (up to 3 seconds each) per prompt; first-and-last-frame generation supported; audio input is not supported on the Cloud page even though the launch post mentions audio cues. The Gemini API pricing page says requests to gemini-omni-1.1-flash are routed to 1.2 Flash and billed at 1.2 rates from 2026-12-03. Outputs carry SynthID and C2PA Content Credentials. Not yet on the Artificial Analysis or LMArena video boards as of 2026-11-09. Scores read 2026-12-07: #7 on Artificial Analysis text-to-video, #1 on LMArena (Dec 1 update)."
+  },
+  {
+    "id": "kling-4-0",
+    "name": "Kling 4.0",
+    "company": "kuaishou",
+    "releaseDate": "2026-10-28",
+    "notable": true,
+    "description": "Kling AI's video model with native stereo audio, generating clips of 3 to 30 seconds from text, images, keyframes and mixed references, and editing existing video.",
+    "strengths": [
+      "30-second single generation",
+      "Up to 4K, with HDR at 1080p and 4K",
+      "Up to 15 mixed reference assets and 10 keyframes",
+      "Two-channel stereo audio with lip-synced dialogue"
+    ],
+    "weaknesses": [
+      "Extension not available yet",
+      "4K costs $0.549/s, 3.5x the 720p price"
+    ],
+    "links": {
+      "official": "https://kling.ai/blog/kling40-kling-visual-realism-creative-control-introducing-storytelling",
+      "docs": "https://kling.ai/document-api/api/usage-guide/kling-4-0"
+    },
+    "notes": "Notable by clause 1: #4 on LMArena text-to-video (1505 as 'kling-4.0-20261103', Dec 1 update). #11 on Artificial Analysis text-to-video (1143). releaseDate is the API changelog's full-availability entry (2026-10-28). Early access began in late September; Kuaishou's investor site dates the official launch 2026-10-15, but that page returned 403, so the date was seen only in search results. 4K and HDR were added to the API 2026-11-19. Kling 4.0 Flash (2026-11-04, 720p, 3 to 20 s, $0.094/s) has no separate entry. API ids are endpoint paths.",
+    "pricing": {
+      "perSecondUsd": 0.235,
+      "notes": "Kling API at the default 1080p without video input. 720p $0.157/s, 4K $0.549/s. With video input: $0.094, $0.141 and $0.329 per billed second. HDR adds $0.047/s at 1080p and $0.078/s at 4K."
+    },
+    "maxDurationSec": 30,
+    "maxResolution": "4K",
+    "nativeAudio": true,
+    "capabilities": [
+      "text-to-video",
+      "image-to-video",
+      "video-editing"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "kling",
+        "id": "text-to-video/kling-4.0"
+      },
+      {
+        "provider": "kling",
+        "id": "image-to-video/kling-4.0"
+      },
+      {
+        "provider": "kling",
+        "id": "omni-video/kling-4.0"
+      }
+    ],
+    "scores": {
+      "aaVideoArenaElo": 1143,
+      "lmarenaVideoElo": 1505
+    }
+  },
+  {
+    "id": "magi-2",
+    "name": "MAGI-2",
+    "company": "sand-ai",
+    "releaseDate": "2026-11-24",
+    "notable": true,
+    "description": "Sand.ai's 480B mixture-of-experts video model, generating clips of up to 30 seconds at 1080p with synchronized audio from text and mixed references.",
+    "strengths": [
+      "30 seconds of 1080p video with audio in one generation",
+      "Dialogue with lip-sync, sound effects and music",
+      "Up to 20 references per request (10 images, 5 videos, 5 audio clips)",
+      "$0.08/s at 1080p"
+    ],
+    "weaknesses": [
+      "Continuity artifacts in extreme high-speed motion",
+      "Open weights promised with no date",
+      "API top-up not supported yet"
+    ],
+    "links": {
+      "official": "https://sand.ai/blog/magi-2/",
+      "docs": "https://platform.sand.ai/docs/model-pricing/"
+    },
+    "notes": "Notable by clause 1: #8 on Artificial Analysis text-to-video (1149, checked 2026-12-07). Not among the 15 models shown on LMArena text-to-video (Dec 1 update). Announcement dated 2026-11-24. About 28B of 480B parameters active; 1080p comes from an upscaler, at 25 fps. Sand.ai says it will open-source MAGI-2; its Hugging Face page lists only MAGI-2-preview (August 2026) and MAGI-1.",
+    "pricing": {
+      "perSecondUsd": 0.08,
+      "notes": "Sand AI Platform list price at 1080p."
+    },
+    "maxDurationSec": 30,
+    "maxResolution": "1080p",
+    "nativeAudio": true,
+    "capabilities": [
+      "text-to-video",
+      "image-to-video",
+      "video-editing"
+    ],
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "sand-ai",
+        "id": "magi-2"
+      }
+    ],
+    "scores": {
+      "aaVideoArenaElo": 1149,
+      "lmarenaVideoElo": null
+    }
   }
 ]

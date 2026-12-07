@@ -505,8 +505,8 @@
     "country": null,
     "founded": null,
     "website": "https://github.com",
-    "color": null,
-    "notable": false,
+    "color": "#2C967C",
+    "notable": true,
     "order": 51
   },
   {
@@ -938,5 +938,35 @@
     "color": "#356DBE",
     "notable": false,
     "order": 94
+  },
+  {
+    "id": "openbmb",
+    "name": "OpenBMB",
+    "country": "China",
+    "founded": null,
+    "website": "https://openbmb.cn/en",
+    "color": "#00AAA2",
+    "notable": false,
+    "order": 95
+  },
+  {
+    "id": "kuaishou",
+    "name": "Kuaishou (Kling AI)",
+    "country": "China",
+    "founded": null,
+    "website": "https://kling.ai",
+    "color": "#E96800",
+    "notable": true,
+    "order": 96
+  },
+  {
+    "id": "sand-ai",
+    "name": "Sand.ai",
+    "country": null,
+    "founded": null,
+    "website": "https://sand.ai",
+    "color": "#AD5AB5",
+    "notable": true,
+    "order": 97
   }
 ]

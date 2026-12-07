@@ -1354,8 +1354,7 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | hy4-flash | mmluPro / gpqaDiamond / sweBench / sweBenchPro / aime / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-11-22 | no primary-source figure maps to this site's tracked keys at launch — Tencent's own chart reports DeepSWE, OSWorld 2.1, Terminal-Bench 4.0 (not 2.1), MMLU and SuperGPQA instead; Artificial Analysis had not listed the model (model page 404 at launch week); no arena.ai text-board or arcprize.org entry found |
 | hy4-flash | terminalBench | 2026-11-22 | only Terminal-Bench 4.0 (15.2%, Tencent's chart) published; the 2.1 version this site tracks has no run |
 | hy4-flash | costPerTask / knowledgeCutoff | 2026-11-22 | not on Artificial Analysis at launch week; no knowledge cutoff published in any coverage found |
-| glm-5-4 | all benchmarks | 2026-11-24 | Z.ai published no benchmark scores at launch (docs.z.ai/guides/llm/glm-5.4 shows only a win-rate chart and 30B ablations); no API, so not on AA, arena.ai or arcprize.org |
-| glm-5-4 | pricing / costPerTask | 2026-11-24 | no Model API yet (after a security assessment); Coding Plan subscription only |
+| glm-5-4 | all benchmarks | 2026-12-07 | Z.ai publishes no scores on docs.z.ai/guides/llm/glm-5.4; Artificial Analysis lists HLE-Diamond 36.9 but no tracked key; not on arena.ai's text board (2026-11-22) |
 | glm-5-4 | knowledgeCutoff | 2026-11-24 | not stated in Z.ai's docs or launch coverage |
 | hy4 | mmluPro / gpqaDiamond / sweBench / sweBenchPro / aime / arcAgi2 | 2026-11-25 | Tencent's Hy4 charts (benchmark.jpg, benchmark-limitations.jpg, benchmark-appendix.jpg on huggingface.co/tencent/Hy4, read directly) have no row for these on the instruct model; the only MMLU-Pro figure (73.9) is the pretrained Hy4 *base* few-shot score — rejected; not on Artificial Analysis or arcprize.org |
 | hy4 | terminalBench | 2026-11-25 | only Terminal-Bench 4.0 (44.4) and Terminal-Bench Science 0.1 (19.8) published; no 2.1 run |
@@ -2440,7 +2439,13 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | ling-3-2-flash | gpqaDiamond | 2026-12-01 | no tracked benchmark published; launch claims are OmniDocBench and other in-house multimodal evals |
 | ling-3-2-air | contextWindow | 2026-12-01 | card states no maximum; Artificial Analysis says 1M, card's SGLang recipe and Featherless use 262,144 |
 | ling-3-2-air | gpqaDiamond | 2026-12-01 | card reports only AA-style evals (Terminal-Bench 4.0, AutomationBench-AA, GDP.pdf, Briefcase, Harvey LAB) |
-| minimax-m4 | gpqaDiamond | 2026-12-06 | MiniMax's own figures are SWE-Marathon v1.2, Frontier SWE-v2, SWE-bench Multimodal and Frontier Finance, none tracked here; no GPQA/HLE/ARC-AGI-2/LMArena/GDPval-AA found |
+| minimax-m4 | all tracked benchmarks | 2026-12-07 | technical report Table 2 has no tracked key (Terminal-Bench is 4.1); Artificial Analysis lists HLE-Diamond 43.7 and Terminal-Bench 4.1 only; not on arena.ai's text board (2026-11-22) |
 | minimax-m4 | knowledgeCutoff | 2026-12-06 | blog says pre/mid-training finished "50 days" before launch but gives no calendar date |
-| minimax-m4 | costPerTask | 2026-12-06 | model is 3 days old; Artificial Analysis has not yet scored it on the Intelligence Index |
-| minimax-m4 | maxOutput | 2026-12-06 | OpenRouter (524,288) and Vercel AI Gateway (262,144) disagree; no first-party figure found |
+| qwen4-35b-a3b | sweBench / sweBenchPro / terminalBench / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-07 | card chart has GPQA but Terminal-Bench 4.1 only; Artificial Analysis lists HLE-Diamond 11.1; not on arena.ai's text board (2026-11-22) |
+| qwen4-35b-a3b | knowledgeCutoff | 2026-12-07 | not on the HF card, Qwen Cloud page or Artificial Analysis |
+| flint-1-1 | gpqaDiamond / sweBenchPro / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-07 | card covers Terminal-Bench 2.1, SWE-bench Pro v2 (not the tracked split), SWE-bench Verified, MCP-Atlas, WideSearch and IFEval only |
+| flint-1-1 | pricing / costPerTask / maxOutput | 2026-12-07 | no per-token price (OpenRouter free route only); no Artificial Analysis page; only the shared 262,144 context is documented |
+| minicpm5-15b-a2-5b | sweBenchPro / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-07 | card has SWE-Bench Pro Verified, HLE-Diamond and GDPval-AA v2.1, none of them the tracked versions; not on arena.ai's text board (2026-11-22) |
+| minicpm5-15b-a2-5b | pricing / costPerTask / maxOutput / knowledgeCutoff | 2026-12-07 | Artificial Analysis lists OpenBMB's API as free, so cost per task is $0; no max output or cutoff on the card |
+| raon-1-mini | sweBenchPro / terminalBench / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-07 | HF card chart has Terminal-Bench Lite and a GDPVal judge score, not the tracked versions; none of the others |
+| raon-1-mini | pricing / costPerTask / maxOutput / knowledgeCutoff | 2026-12-07 | free limited-time API only; no Artificial Analysis page; not stated on the HF card |

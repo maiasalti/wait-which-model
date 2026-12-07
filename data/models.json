@@ -88,7 +88,7 @@
     },
     "license": null,
     "apiIds": [],
-    "retirementDate": null,
+    "retirementDate": "2026-10-23",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": 63.7,
@@ -112,7 +112,7 @@
       "Recall thins out toward the middle of a long prompt, so the bigger window isn't fully usable",
       "No way to make it think harder on a question it gets wrong"
     ],
-    "notes": "Announced at OpenAI's first DevDay. Knowledge cutoff corrected on 2026-09-03 to April 2023 per OpenAI's DevDay post for gpt-4-1106-preview; the December 2023 cutoff previously recorded belongs to the later gpt-4-0125-preview / gpt-4-turbo-2024-04-09 checkpoints, which the MMLU-Pro and GPQA figures here most likely measure."
+    "notes": "Announced at OpenAI's first DevDay. Knowledge cutoff corrected on 2026-09-03 to April 2023 per OpenAI's DevDay post for gpt-4-1106-preview; the December 2023 cutoff previously recorded belongs to the later gpt-4-0125-preview / gpt-4-turbo-2024-04-09 checkpoints, which the MMLU-Pro and GPQA figures here most likely measure. OpenAI shut down gpt-4-turbo, gpt-4-turbo-2024-04-09 and gpt-4-1106-preview on 2026-10-23."
   },
   {
     "id": "gpt-4o",
@@ -148,7 +148,7 @@
         "id": "gpt-4o"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2027-01-14",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": 74.7,
@@ -172,14 +172,14 @@
       "Answers immediately, so multi-step problems fail in ways it has no chance to catch",
       "Shallow on anything needing a sustained derivation"
     ],
-    "notes": "OpenAI's first natively multimodal flagship."
+    "notes": "OpenAI's first natively multimodal flagship. OpenAI shuts GPT-4o down in the API on 2027-01-14: the notice names both remaining snapshots, including the one the gpt-4o alias points to."
   },
   {
     "id": "o1",
     "name": "o1",
     "company": "openai",
     "releaseDate": "2024-12-05",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -272,7 +272,7 @@
         "id": "gpt-4.1"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2027-01-14",
     "predecessorId": "gpt-4-5",
     "benchmarks": {
       "mmluPro": 80.5,
@@ -296,7 +296,7 @@
       "No thinking mode, so genuinely hard problems stay out of reach at any prompt length",
       "Long-context recall degrades well before the window's nominal limit"
     ],
-    "notes": "Workhorse non-reasoning line before GPT-5 unified the stack."
+    "notes": "Workhorse non-reasoning line before GPT-5 unified the stack. OpenAI shuts GPT-4.1 down in the API on 2027-01-14: the notice names gpt-4.1-2025-04-14, the snapshot the gpt-4.1 alias points to."
   },
   {
     "id": "o3",
@@ -327,7 +327,7 @@
     },
     "license": null,
     "apiIds": [],
-    "retirementDate": null,
+    "retirementDate": "2026-12-11",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": 85.6,
@@ -351,7 +351,7 @@
       "Latency swings wildly with effort — the same prompt takes seconds or minutes",
       "Clipped, telegraphic prose that reads as brusque after the 4o line"
     ],
-    "notes": "Pricing reflects the June 2025 cut from $10/$40. OpenAI is retiring o3 from ChatGPT on 2026-08-26 following a 90-day sunset notice; marked deprecated ahead of that date. API availability after the ChatGPT retirement was not specified in the announcement."
+    "notes": "Pricing reflects the June 2025 cut from $10/$40. OpenAI scheduled o3's removal from ChatGPT for 2026-08-26 and shuts down the API's o3 alias and o3-2025-04-16 snapshot on 2026-12-11."
   },
   {
     "id": "gpt-5",
@@ -873,7 +873,7 @@
     "name": "Claude Sonnet 4.5",
     "company": "anthropic",
     "releaseDate": "2025-09-29",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "balanced",
     "modality": "multimodal",
     "type": "llm",
@@ -933,7 +933,7 @@
       "Hits a ceiling on genuinely novel reasoning; more thinking doesn't produce a better answer",
       "Declares a task finished before verifying that it is"
     ],
-    "notes": "SWE-bench Pro 43.6% is Scale's public-set figure (also Table 1 of the SWE-Bench Pro paper, arXiv 2509.16941) — third-party, not Anthropic-reported. Anthropic deprecated Sonnet 4.5 on 2026-09-30 and retires claude-sonnet-4-5-20250929 from the Claude API on 2026-11-30 (platform.claude.com model-deprecations page); Bedrock and Google Cloud set their own schedules."
+    "notes": "SWE-bench Pro 43.6% is Scale's public-set figure (also Table 1 of the SWE-Bench Pro paper, arXiv 2509.16941) — third-party, not Anthropic-reported. Anthropic deprecated Sonnet 4.5 on 2026-09-30 and retired it from the Claude API on 2026-11-30 (platform.claude.com model-deprecations page); Bedrock and Google Cloud set their own schedules."
   },
   {
     "id": "claude-haiku-4-5",
@@ -1048,7 +1048,7 @@
         "id": "claude-opus-4-5@20251101"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2027-01-22",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": null,
@@ -1071,7 +1071,7 @@
       "Context felt tight for whole-repository work by the standards of its own moment",
       "Verbose by default — explains its reasoning even when you only wanted the answer"
     ],
-    "notes": "SWE-bench Pro 45.89% is Scale's public-set leaderboard figure for claude-opus-4-5-20251101 — third-party, not Anthropic-reported."
+    "notes": "SWE-bench Pro 45.89% is Scale's public-set leaderboard figure for claude-opus-4-5-20251101 — third-party, not Anthropic-reported. Anthropic deprecated Opus 4.5 on 2026-11-23 and retires it from the Claude API on 2027-01-22, recommending claude-opus-5-5; Bedrock and Google Cloud set their own schedules."
   },
   {
     "id": "gemini-1-5-pro",
@@ -1133,7 +1133,7 @@
     "name": "Gemini 2.0 Flash",
     "company": "google",
     "releaseDate": "2024-12-11",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "fast",
     "modality": "multimodal",
     "type": "llm",
@@ -1196,7 +1196,7 @@
     "name": "Gemini 2.5 Pro",
     "company": "google",
     "releaseDate": "2025-03-25",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -1225,7 +1225,7 @@
         "id": "gemini-2.5-pro"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2026-12-01",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": 86.2,
@@ -1249,14 +1249,14 @@
       "Drifts in agentic work — makes edits beyond what was asked",
       "Thinking is hard to bound; it over-deliberates on small requests"
     ],
-    "notes": ""
+    "notes": "Google shut it down on 2026-12-01: it has left AI Studio and Gemini API requests route to gemini-3.8-flash. Google Cloud sets its own schedule."
   },
   {
     "id": "gemini-3-pro",
     "name": "Gemini 3 Pro",
     "company": "google",
     "releaseDate": "2025-11-18",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -8276,20 +8276,20 @@
     "contextWindow": 1048576,
     "maxOutput": 1048576,
     "pricing": {
-      "inputPerMTok": 2,
-      "outputPerMTok": 10
+      "inputPerMTok": 4,
+      "outputPerMTok": 20
     },
     "costPerTask": {
-      "usd": 1.99,
-      "effort": "high"
+      "usd": 8.6292,
+      "effort": "medium"
     },
     "openWeights": false,
     "availability": "general",
     "knowledgeCutoff": "2026-03",
     "speed": {
-      "outputTokensPerSec": null,
-      "timeToFirstTokenSec": null,
-      "effort": null
+      "outputTokensPerSec": 64.1,
+      "timeToFirstTokenSec": 11.06,
+      "effort": "medium"
     },
     "license": null,
     "apiIds": [
@@ -8302,7 +8302,7 @@
         "id": "gemini-4-argon"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2026-12-15",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": null,
@@ -8324,9 +8324,9 @@
     "weaknesses": [
       "Thinks at great length — Artificial Analysis' runs average more than twice the output tokens per task of comparable frontier models, so the low per-token rate understates what a job costs",
       "The 1M-token output ceiling is the exception, not the default — a normal synchronous call stops at 65,536 tokens, and the full budget needs long decode on the Interactions API as a background job, sharing one window with the input",
-      "The $2/$10 price is introductory and doubles to $4/$20 after November 30, 2026, which on top of its long thinking makes it costlier than its launch rate suggests"
+      "On its way out within weeks of general release — Google sends API requests to Carbon from mid-December, so anything tuned to Argon needs retesting"
     ],
-    "notes": "Google's first Gemini 4 model, announced 2026-09-30 and rolled out first to trusted cyber defenders through the Fairwind Program; it became generally available on 2026-10-13 through the Gemini API, AI Studio and Google Cloud (model id gemini-4-argon on both, per ai.google.dev/gemini-api/docs/models/gemini-4-argon and docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon), and to Google AI Pro and Ultra subscribers in the Gemini app. A gemini-4-argon-cyber-permissive variant stays behind the Fairwind allowlist and isn't tracked separately. Pricing is the introductory $2/$10 per MTok (cached input 95% off) through 2026-11-30, then $4/$20. contextWindow is the Gemini API's unified 1,048,576-token window, shared by input, thinking and output; maxOutput is the same 1,048,576 ceiling, reachable only with long decode on the Interactions API — the default synchronous limit is 65,536. knowledgeCutoff is from the DeepMind model card ('March 2026, but knowledge in some domains may be less up to date'). Google Cloud gives a retirement of 'October 13, 2027 or later', a floor rather than a scheduled date, so retirementDate stays null. These GA figures rest on search excerpts of the official pages (WebFetch was unavailable in the 2026-10-15 sweep). Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-argon) uses only untracked suites: Vals Index 68.9%, AutomationBench 51.3%, Vals Finance Agent v2 65.4%, Harvey Legal Agent 19.6%, DeepSWE v1.1 77.9%, FrontierSWE v2 55.0%, Vibe Code Bench 91.9%, Terminal-Bench 4.0 57.4% (not the tracked 2.1), PostTrainBench 45.3%, Terminal-Bench Science 0.1 57.6%, LABBench2 88.8%, RiemannBench 76.0%, GraphWalks 99.7% (to 128K) / 84.2% (256K–1M), Agent's Last Exam 39.5%, OSWorld 2.0 offline partial 69.2%, Chartography 71.6%, LVBench 91.7% and CWE-bench v1 68.0%; no GPQA Diamond, SWE-bench, HLE or ARC-AGI-2 figures. hle is null: Google's evaluation PDF has no HLE row, and Artificial Analysis' 57% (high) comes from its own 2,158-question text-only subset whose tool setting its methodology doesn't state, so it can't be pinned to a primary source. LMArena Elo 1525 (±9, preliminary, 4,942 votes) is the 'gemini-4-argon-high' text-arena listing, rank 1 on the 2026-09-30 update. Artificial Analysis scores it 53 on its Intelligence Index at high effort (the only variant AA lists) at $1.99 per task at introductory pricing ($3.98 at standard pricing), averaging about 62K output tokens per task against GPT-6 Astra's 27K, with an AA-Omniscience hallucination rate of 15%; AA publishes no speed figures and rates it 1611 on GDPval-AA v2.1, a different scale from the v2 this key records, so gdpvalAA stays null. predecessorId is null: Google names no model it replaces. ARC-AGI-2 91.3% is ARC Prize-verified at high effort, the highest effort tested ($0.32/task; medium 87.1%, low 42.1%), published 2026-10-13 at arcprize.org/results/google-gemini-4-argon; the page's best-Semi-Private summary line reads 91.2%, while its verified table and ARC Prize's announcement give 91.3%."
+    "notes": "Google's first Gemini 4 model, announced 2026-09-30 and rolled out first to trusted cyber defenders through the Fairwind Program; it became generally available on 2026-10-13 through the Gemini API, AI Studio and Google Cloud (model id gemini-4-argon on both, per ai.google.dev/gemini-api/docs/models/gemini-4-argon and docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon), and to Google AI Pro and Ultra subscribers in the Gemini app. A gemini-4-argon-cyber-permissive variant stays behind the Fairwind allowlist and isn't tracked separately. Pricing is $4/$20 per MTok ($0.20 cached input), Google's standard rate since the introductory $2/$10 ended on 2026-11-30. contextWindow is the Gemini API's unified 1,048,576-token window, shared by input, thinking and output; maxOutput is the same 1,048,576 ceiling, reachable only with long decode on the Interactions API — the default synchronous limit is 65,536. knowledgeCutoff is from the DeepMind model card ('March 2026, but knowledge in some domains may be less up to date'). Google deprecated it on 2026-12-01: from 2026-12-15 it leaves AI Studio and Gemini API requests route to gemini-4-carbon at Carbon's rates. Google Cloud sets its own schedule and had listed 'October 13, 2027 or later' when last checked in October. These GA figures rest on search excerpts of the official pages (WebFetch was unavailable in the 2026-10-15 sweep). Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-argon) uses only untracked suites: Vals Index 68.9%, AutomationBench 51.3%, Vals Finance Agent v2 65.4%, Harvey Legal Agent 19.6%, DeepSWE v1.1 77.9%, FrontierSWE v2 55.0%, Vibe Code Bench 91.9%, Terminal-Bench 4.0 57.4% (not the tracked 2.1), PostTrainBench 45.3%, Terminal-Bench Science 0.1 57.6%, LABBench2 88.8%, RiemannBench 76.0%, GraphWalks 99.7% (to 128K) / 84.2% (256K–1M), Agent's Last Exam 39.5%, OSWorld 2.0 offline partial 69.2%, Chartography 71.6%, LVBench 91.7% and CWE-bench v1 68.0%; no GPQA Diamond, SWE-bench, HLE or ARC-AGI-2 figures. hle is null: Google's evaluation PDF has no HLE row, and Artificial Analysis' 57% (high) comes from its own 2,158-question text-only subset whose tool setting its methodology doesn't state, so it can't be pinned to a primary source. LMArena Elo 1525 (±9, preliminary, 4,942 votes) is the 'gemini-4-argon-high' text-arena listing, rank 1 on the 2026-09-30 update. Cost per task ($8.63) and speed are Artificial Analysis' figures for its medium-effort variant at the $4/$20 rate; AA puts high effort lower, at $7.06 per task. At launch AA scored it 53 on an earlier Intelligence Index at $1.99 per task, averaging about 62K output tokens per task against GPT-6 Astra's 27K, with an AA-Omniscience hallucination rate of 15%; AA rated it 1611 on GDPval-AA v2.1, a different scale from the v2 this key records, so gdpvalAA stays null. predecessorId is null: Google names no model it replaces. ARC-AGI-2 91.3% is ARC Prize-verified at high effort, the highest effort tested ($0.32/task; medium 87.1%, low 42.1%), published 2026-10-13 at arcprize.org/results/google-gemini-4-argon; the page's best-Semi-Private summary line reads 91.2%, while its verified table and ARC Prize's announcement give 91.3%."
   },
   {
     "id": "gpt-6-1-sol",
@@ -9333,11 +9333,11 @@
       "Ships with a DFlash2 draft model for speculative decoding and an NVFP4 build that fits a single 32 GB RTX 5090"
     ],
     "weaknesses": [
-      "A preview, not the release: Krafton promises final weights and a technical report later, so behaviour may shift",
+      "Overtaken within weeks — the full Raon-1 mini followed in November with open weights, so there is little reason to start on the preview",
       "Broad-knowledge recall, some coding and long-context work are its soft spots, by Krafton's own table; it is a Korean-dialogue specialist more than a generalist",
       "Hugging Face weights are gated behind an access request, and there is no hosted API beyond a time-limited free playground"
     ],
-    "notes": "Krafton's first general-purpose LLM, released 2026-10-21 as a preview: 30B total / ~4.3B active MoE trained from scratch, mixing linear-style and full (MLA) attention, trained on Korean, English, Japanese, Chinese, Spanish, French and Thai. Benchmarks are Krafton's own model-card figures (GPQA Diamond 84.3, SWE-bench Verified 70.8 with the mini-SWE-agent harness, MMLU-Pro 76.5), judged with gpt-5.6-luna; the card's 'Terminal-Bench Lite' 47.0 is not Terminal-Bench 2.1, so terminalBench is null. Also reported: BrowseComp Plus 55.7, AA-LCR 67.3, and 92.9 on an internal Korean chatbot benchmark. Context is 262,144 tokens; card examples set max_tokens 32768, which is not stated as a cap. availability is self-host: weights are gated on request and no hosted API or OpenRouter listing was found, only a limited-time free playground."
+    "notes": "Krafton's first general-purpose LLM, released 2026-10-21 as a preview: 30B total / ~4.3B active MoE trained from scratch, mixing linear-style and full (MLA) attention, trained on Korean, English, Japanese, Chinese, Spanish, French and Thai. Benchmarks are Krafton's own model-card figures (GPQA Diamond 84.3, SWE-bench Verified 70.8 with the mini-SWE-agent harness, MMLU-Pro 76.5), judged with gpt-5.6-luna; the card's 'Terminal-Bench Lite' 47.0 is not Terminal-Bench 2.1, so terminalBench is null. Also reported: BrowseComp Plus 55.7, AA-LCR 67.3, and 92.9 on an internal Korean chatbot benchmark. Context is 262,144 tokens; card examples set max_tokens 32768, which is not stated as a cap. availability is self-host: weights are gated on request and no hosted API or OpenRouter listing was found, only a limited-time free playground. The full release, Raon-1 mini, followed on 2026-11-25 and is listed separately."
   },
   {
     "id": "mercury-3",
@@ -9904,20 +9904,20 @@
     "contextWindow": 1048576,
     "maxOutput": 1048576,
     "pricing": {
-      "inputPerMTok": 2,
-      "outputPerMTok": 10
+      "inputPerMTok": 4,
+      "outputPerMTok": 20
     },
     "costPerTask": {
-      "usd": 7.76,
-      "effort": "high"
+      "usd": 6.5858,
+      "effort": "medium"
     },
     "openWeights": false,
     "availability": "general",
     "knowledgeCutoff": "2026-03",
     "speed": {
-      "outputTokensPerSec": 99.8,
-      "timeToFirstTokenSec": null,
-      "effort": "high"
+      "outputTokensPerSec": 60.5,
+      "timeToFirstTokenSec": 33.41,
+      "effort": "medium"
     },
     "license": null,
     "apiIds": [
@@ -9955,7 +9955,7 @@
       "Guesses more often when it doesn't know than Argon did, so Argon's habit of declining rather than fabricating has weakened",
       "Spent its first two weeks open only to vetted cyber defenders, so it reached developers later than Argon and with less outside testing behind it"
     ],
-    "notes": "Google's second Gemini 4 model, announced 2026-10-28 two weeks after Argon and described as building on it; access started with a subset of cyber defenders through the Fairwind Program, and on 2026-11-10 Google made it generally available to all paying developers and enterprises through the Gemini API in AI Studio and Gemini for business, and to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity (blog.google, 'Gemini 4 Carbon is now available'), so availability is general; a 'Carbon for cyber' variant stays behind Fairwind. Pricing is Google's introductory $2/$10 per MTok (cached input 95% off) through 2026-11-30, rising to $4/$20 on 2026-12-01 per the Gemini API pricing page. Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-carbon, highest thinking setting) uses only untracked suites: Artificial Analysis Intelligence Index v5.0 59 (Argon 50, GPT-6 Astra 57, Claude Opus 5.5 58), Vals Index v2.2 70.4%, SWE-sweep 9.6%, FrontierSWE 2 61.2%, Terminal-Bench 4.0 65.2% (not the tracked 2.1), Agents' Last Exam v1.1 77.4%, OSWorld 2.1 offline 81.5%, AutomationBench 53.9%, Vending-Bench 2 $16,484, Chartography 72.5%, Blueprint-Bench 2 58.6%, GraphWalks 256K–1M 96.2%, RiemannBench 80.0%, Terminal-Bench Science 0.1 64.8%, CWE-bench 71.0%, ExploitGym 54.8% and SEC-bench Pro 88.2% (183-task May 2026 JavaScript-engine split, pass@1 over 3 attempts); the ExploitGym and SEC-bench Pro runs are Google's own, some with mitigations off. No GPQA Diamond, SWE-bench, HLE, ARC-AGI-2 or GDPval-AA v2 figure was published. LMArena Elo 1528 (±9, preliminary, 4,403 votes) is the 'Gemini 4 Carbon (High)' text-arena listing, rank 1 ahead of Argon (now 1520); it is 4th on WebDev Arena at 1768. costPerTask $7.76 and output speed 99.8 tok/s are Artificial Analysis' figures for the only variant it lists, Carbon (High), and AA prices the index run at the $4/$20 list rate, not the introductory one (so the per-task cost at launch pricing is about half). AA's FAQ gives a 103.13s time to first token on Google's API but its first-answer-token chart shows no value, so timeToFirstTokenSec is null. contextWindow is the 1,048,576-token window shared by input, thinking and output, and maxOutput the same ceiling reachable only with long decode — a synchronous response stops at 65,536 (AI Studio and Vertex model pages, added at GA); knowledgeCutoff is from the DeepMind model card ('March 2026, though in some domains the model's knowledge may be less up to date'). apiIds gemini-4-carbon is from the AI Studio model page (stable) and the Gemini Enterprise Agent Platform model page. predecessorId is null: Google says Carbon builds on Argon but names no model it replaces."
+    "notes": "Google's second Gemini 4 model, announced 2026-10-28 two weeks after Argon and described as building on it; access started with a subset of cyber defenders through the Fairwind Program, and on 2026-11-10 Google made it generally available to all paying developers and enterprises through the Gemini API in AI Studio and Gemini for business, and to Google AI Ultra subscribers in the Gemini app, AI Mode and Antigravity (blog.google, 'Gemini 4 Carbon is now available'), so availability is general; a 'Carbon for cyber' variant stays behind Fairwind. Pricing is $4/$20 per MTok ($0.20 cached input), Google's standard rate since the introductory $2/$10 ended on 2026-11-30. Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-carbon, highest thinking setting) uses only untracked suites: Artificial Analysis Intelligence Index v5.0 59 (Argon 50, GPT-6 Astra 57, Claude Opus 5.5 58), Vals Index v2.2 70.4%, SWE-sweep 9.6%, FrontierSWE 2 61.2%, Terminal-Bench 4.0 65.2% (not the tracked 2.1), Agents' Last Exam v1.1 77.4%, OSWorld 2.1 offline 81.5%, AutomationBench 53.9%, Vending-Bench 2 $16,484, Chartography 72.5%, Blueprint-Bench 2 58.6%, GraphWalks 256K–1M 96.2%, RiemannBench 80.0%, Terminal-Bench Science 0.1 64.8%, CWE-bench 71.0%, ExploitGym 54.8% and SEC-bench Pro 88.2% (183-task May 2026 JavaScript-engine split, pass@1 over 3 attempts); the ExploitGym and SEC-bench Pro runs are Google's own, some with mitigations off. No GPQA Diamond, SWE-bench, HLE, ARC-AGI-2 or GDPval-AA v2 figure was published. LMArena Elo 1528 (±9, preliminary, 4,403 votes) is the 'Gemini 4 Carbon (High)' text-arena listing, rank 1 ahead of Argon (now 1520); it is 4th on WebDev Arena at 1768. Cost per task ($6.59) and speed are Artificial Analysis' figures for its medium-effort variant at the $4/$20 rate; high effort costs $7.76 per task. contextWindow is the 1,048,576-token window shared by input, thinking and output, and maxOutput the same ceiling reachable only with long decode — a synchronous response stops at 65,536 (AI Studio and Vertex model pages, added at GA); knowledgeCutoff is from the DeepMind model card ('March 2026, though in some domains the model's knowledge may be less up to date'). apiIds gemini-4-carbon is from the AI Studio model page (stable) and the Gemini Enterprise Agent Platform model page. predecessorId is null: Google says Carbon builds on Argon but names no model it replaces."
   },
   {
     "id": "gpt-6-cyber",
@@ -11163,23 +11163,32 @@
     "contextWindow": 1000000,
     "maxOutput": 128000,
     "pricing": {
-      "inputPerMTok": null,
-      "outputPerMTok": null
+      "inputPerMTok": 1.4,
+      "outputPerMTok": 4.4
     },
     "costPerTask": {
-      "usd": null,
-      "effort": null
+      "usd": 5.0825,
+      "effort": "max"
     },
     "openWeights": false,
-    "availability": "restricted",
+    "availability": "general",
     "knowledgeCutoff": null,
     "speed": {
-      "outputTokensPerSec": null,
-      "timeToFirstTokenSec": null,
-      "effort": null
+      "outputTokensPerSec": 99.6,
+      "timeToFirstTokenSec": 37.4,
+      "effort": "max"
     },
     "license": null,
-    "apiIds": [],
+    "apiIds": [
+      {
+        "provider": "zai",
+        "id": "glm-5.4"
+      },
+      {
+        "provider": "openrouter",
+        "id": "z-ai/glm-5.4"
+      }
+    ],
     "retirementDate": null,
     "predecessorId": null,
     "benchmarks": {
@@ -11201,10 +11210,10 @@
     ],
     "weaknesses": [
       "Z.ai itself warns it can get caught in overly long \"marathon thinking\" loops — runs need a thinking budget or a watchful eye",
-      "Only usable through the GLM Coding Plan subscription, ZCode and Z.ai Chat for now — no API to build on and no weights to self-host",
-      "Too new to characterise — no independent testing or published benchmark scores yet, so every capability claim is Z.ai's own"
+      "No weights to self-host yet — Z.ai says they will follow safety hardening but gives no date",
+      "Wordy at its default max effort — Artificial Analysis saw far more output than the median model, despite Z.ai's claim that looping shortens answers"
     ],
-    "notes": "Z.ai published no benchmark scores at launch, only a win-rate chart and ablations, so every benchmark cell is null; its claim of intelligence 'comparable to 2T-3T parameter models' is unverified. No total parameter count is published — Z.ai's docs refer only to deployment 'at the 750B scale', and the widely repeated ~750B figure is secondary-source. The Loop Transformer reuses 28 layers of the GLM-5 base across two passes, with per-token gates on the second pass's updates and a hybrid KV cache (first-pass sparse KV shared, plus a sliding window for the second pass) to keep 1M-context serving cheap; it was adapted from the pretrained base by continued training, not trained from scratch. Availability is restricted: live for GLM Coding Plan subscribers (1.5x the GLM-5.3 weekly quota), ZCode and Z.ai Chat; Z.ai says the Model API follows a security assessment and that weights will be open-sourced after safety hardening, with no date for either — so pricing, apiIds, license and speed are null. Z.ai's own throughput claim is up to 200 tok/s off-peak and 70–80 tok/s at peak. predecessorId is null: Z.ai calls it its 'latest flagship' and keeps GLM-5.3 available, without saying it replaces it."
+    "notes": "Z.ai published no benchmark scores at launch, only a win-rate chart and ablations, so every benchmark cell is null; its claim of intelligence 'comparable to 2T-3T parameter models' is unverified. No total parameter count is published — Z.ai's docs refer only to deployment 'at the 750B scale', and the widely repeated ~750B figure is secondary-source. The Loop Transformer reuses 28 layers of the GLM-5 base across two passes, with per-token gates on the second pass's updates and a hybrid KV cache (first-pass sparse KV shared, plus a sliding window for the second pass) to keep 1M-context serving cheap; it was adapted from the pretrained base by continued training, not trained from scratch. It launched for GLM Coding Plan subscribers, ZCode and Z.ai Chat only; the pay-as-you-go API opened on 2026-12-02 at $1.40 input / $4.40 output per MTok ($0.26 cached input), per Z.ai's pricing page. Weights are still promised after safety hardening, with no date, so license is null. Cost per task ($5.08) and speed are Artificial Analysis figures at max effort; it also lists HLE-Diamond 36.9%, which is not the HLE tracked here. Z.ai's own throughput claim is up to 200 tok/s off-peak and 70–80 tok/s at peak. predecessorId is null: Z.ai calls it its 'latest flagship' and keeps GLM-5.3 available, without saying it replaces it."
   },
   {
     "id": "hy4",
@@ -18387,7 +18396,7 @@
     "name": "Gemini 2.5 Flash",
     "company": "google",
     "releaseDate": "2025-04-17",
-    "status": "superseded",
+    "status": "deprecated",
     "tier": "fast",
     "modality": "multimodal",
     "type": "llm",
@@ -18438,7 +18447,7 @@
       "Thinking output cost far more than non-thinking in the preview pricing, so budgets needed managing",
       "Preview checkpoints changed behaviour between April and the June GA release"
     ],
-    "notes": "Launched in preview at $0.15 input and $0.60 output non-thinking ($3.50 thinking); GA in June 2025 moved to a single $0.30/$2.50. Scores are Google's for the 04-17 preview (AIME is AIME 2025). ARC-AGI-2 2.5% is ARC Prize's semi-private score for the 05-20 preview with a 24K thinking budget. Google lists gemini-2.5-flash as deprecated, routing to gemini-3.5-flash-lite from 2026-12-01."
+    "notes": "Launched in preview at $0.15 input and $0.60 output non-thinking ($3.50 thinking); GA in June 2025 moved to a single $0.30/$2.50. Scores are Google's for the 04-17 preview (AIME is AIME 2025). ARC-AGI-2 2.5% is ARC Prize's semi-private score for the 05-20 preview with a 24K thinking budget. Google shut it down on 2026-12-01: it has left AI Studio and Gemini API requests route to gemini-3.5-flash-lite."
   },
   {
     "id": "qwen3-30b-a3b",
@@ -21918,7 +21927,7 @@
         "id": "gemini-3.1-flash-lite"
       }
     ],
-    "retirementDate": null,
+    "retirementDate": "2027-05-07",
     "predecessorId": null,
     "benchmarks": {
       "mmluPro": null,
@@ -21939,7 +21948,7 @@
     "weaknesses": [
       "Launched as a preview; code pinned to the preview id broke when it was shut down in May 2026"
     ],
-    "notes": "Preview (gemini-3.1-flash-lite-preview) announced 2026-03-03; the stable gemini-3.1-flash-lite followed in May 2026 at the same $0.25/$1.50 text price ($0.50 audio input). GPQA Diamond 86.9 and Arena Elo 1432 are Google's launch-post figures (Google's own citation of LMArena at launch, not a later re-check); other launch benchmarks are only in an image table. Limits from Google's model page."
+    "notes": "Preview (gemini-3.1-flash-lite-preview) announced 2026-03-03; the stable gemini-3.1-flash-lite followed in May 2026 at the same $0.25/$1.50 text price ($0.50 audio input). GPQA Diamond 86.9 and Arena Elo 1432 are Google's launch-post figures (Google's own citation of LMArena at launch, not a later re-check); other launch benchmarks are only in an image table. Limits from Google's model page. Google lists a shutdown date of 2027-05-07, with gemini-3.5-flash-lite as the recommended replacement."
   },
   {
     "id": "gpt-5-3-instant",
@@ -23688,16 +23697,33 @@
     "modality": "multimodal",
     "type": "llm",
     "contextWindow": 1000000,
-    "maxOutput": null,
-    "pricing": { "inputPerMTok": 0.8, "outputPerMTok": 3.1 },
-    "costPerTask": { "usd": null, "effort": null },
+    "maxOutput": 262144,
+    "pricing": {
+      "inputPerMTok": 0.8,
+      "outputPerMTok": 3.1
+    },
+    "costPerTask": {
+      "usd": 1.7373,
+      "effort": "max"
+    },
     "openWeights": false,
     "availability": "general",
     "knowledgeCutoff": null,
-    "speed": { "outputTokensPerSec": null, "timeToFirstTokenSec": null, "effort": null },
+    "speed": {
+      "outputTokensPerSec": 149.3,
+      "timeToFirstTokenSec": 55.82,
+      "effort": "max"
+    },
     "license": null,
     "apiIds": [
-      { "provider": "openrouter", "id": "minimax/minimax-m4" }
+      {
+        "provider": "minimax",
+        "id": "MiniMax-M4"
+      },
+      {
+        "provider": "openrouter",
+        "id": "minimax/minimax-m4"
+      }
     ],
     "retirementDate": null,
     "predecessorId": null,
@@ -23714,15 +23740,278 @@
       "arcAgi2": null
     },
     "strengths": [
-      "Built to train and serve on non-Nvidia accelerators, including Chinese chips, without the usual performance tax of leaving CUDA",
+      "Designed to run on Chinese accelerators as well as Nvidia's — MiniMax reports serving it on Huawei's Ascend 950DT at speeds comparable to smaller models on Nvidia hardware",
       "Takes images and video alongside text in one request, so screenshot- and document-heavy agent tasks stay in a single thread",
-      "Leads most of the benchmarks MiniMax itself reports against other open-weight models, by MiniMax's own tables"
+      "Finds its way around unfamiliar code well — tracing a request across services was its strongest step in Bito's tests on production code"
     ],
     "weaknesses": [
-      "No downloadable weights at launch — MiniMax has only promised them, so self-hosting isn't yet an option",
-      "Trails Claude Opus 5.5 on the coding and agent tests third parties have run against it, even where it closes the gap on finance and design work",
-      "Days old at the time of writing — Artificial Analysis hasn't scored it yet, and MiniMax's own launch figures use benchmarks this site doesn't track"
+      "Thinking can't be switched off and effort defaults to the maximum — short jobs run slow and burn tokens unless you set a lower level",
+      "Weak at fixing and checking what it finds — Bito's testers logged frequent misleading claims, and MiniMax's own report says its claims about its work need to match the work better",
+      "No downloadable weights at launch — MiniMax has only promised them, so self-hosting isn't yet an option"
     ],
-    "notes": "MiniMax's 2.74T-total / 66B-active MoE flagship, announced on MiniMax's own blog (minimax.io/blog/m4) on 2026-12-03. No tracked benchmark is published for it: MiniMax's own figures are SWE-Marathon v1.2 44.0%, Frontier SWE-v2 38.8%, SWE-bench Multimodal 58.5% and Frontier Finance 64.1%, none of which this site records, and Artificial Analysis had not scored it on the Intelligence Index as of this writing. Pricing ($0.80 input / $3.10 output per MTok, plus $0.05 cached input) is MiniMax's own listed rate, reflected on OpenRouter. maxOutput is null because OpenRouter (524,288) and Vercel AI Gateway (262,144) disagree and no first-party figure was found. openWeights is false and license null because weights are promised but not yet published; apiIds carries only the OpenRouter route since MiniMax's own API model string wasn't confirmed from a primary source. predecessorId is null: coverage treats it as the successor to MiniMax-M3, but no MiniMax source seen explicitly says it replaces it."
+    "notes": "MiniMax's 2.74T-total / 66B-active MoE flagship, announced on MiniMax's own blog (minimax.io/blog/m4) on 2026-12-03. No tracked benchmark is published for it: Table 2 of MiniMax's technical report gives Terminal-Bench 4.1 56.6% (not the 2.1 tracked here), SWE-Marathon v1.2 44.0%, Frontier SWE-v2 38.8%, OSWorld v2.1 80.0% and Frontier Finance 64.1%, and Artificial Analysis lists HLE-Diamond 43.7% rather than HLE. Cost per task ($1.74), speed and the Intelligence Index score of 47 are Artificial Analysis figures at max effort, the default. Pricing is $0.80 input / $3.10 output per MTok, plus $0.05 cached input. Max output is the 262,144-token API cap in MiniMax's docs (131,072 recommended); OpenRouter lists 524,288. openWeights is false and license null because the weights had not been published as of 2026-12-07: MiniMax hopes to release them within weeks, after safety evaluations. MiniMax says it weakened some cybersecurity capabilities in this public version. predecessorId is null: MiniMax's docs file M3 under legacy models but do not say M4 replaces it."
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "company": "alibaba",
+    "releaseDate": "2026-12-04",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": 131072,
+    "pricing": {
+      "inputPerMTok": 0.06,
+      "outputPerMTok": 0.36
+    },
+    "costPerTask": {
+      "usd": 0.5523,
+      "effort": "xhigh"
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 230.7,
+      "timeToFirstTokenSec": 18.92,
+      "effort": "xhigh"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "Alibaba Cloud Model Studio",
+        "id": "qwen4-35b-a3b"
+      },
+      {
+        "provider": "openrouter",
+        "id": "qwen/qwen4-35b-a3b"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 86.9,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Runs on a well-specced laptop — its n-gram table can be offloaded to SSD, and one tester's 4-bit-class build used about the same memory from short prompts to very long ones",
+      "Dependable with tools even when heavily compressed — a 2-bit build running on CPU alone made valid calls, declined a job it had no tool for and fixed its own failed patch",
+      "Thinking adjusts per request from off to xhigh, so quick lookups and long agent runs can share one download"
+    ],
+    "weaknesses": [
+      "Chinese characters leak into German, Polish and other non-English replies — users report it on the full-precision weights too, not only on quantised builds",
+      "Can spend its whole output budget thinking and return nothing — one tester got empty answers on hard questions, so set a generous limit or a thinking cap",
+      "Very wordy at its top effort setting — Artificial Analysis saw far more output than the median open model of its size"
+    ],
+    "notes": "First open-weight Qwen4 model: a 35B-total / 3B-active MoE plus a 20B n-gram embedding table and 2B MTP head (about 57B on disk), taking text, images and video, under Apache 2.0. Release date is the 2026-12-04 launch given by the Hugging Face blog and Artificial Analysis; the repository was created on 2026-12-03 UTC. GPQA 86.9 is Alibaba's own figure from the model card's chart, which labels it only GPQA, but the same chart repeats Alibaba's published GPQA Diamond scores for its other models. The card's Terminal-Bench 21.2 is version 4.1, not the 2.1 tracked here, and Artificial Analysis lists HLE-Diamond 11.1% rather than HLE, so those cells are null. Pricing is Qwen Cloud's ($0.06 input, $0.36 output, $0.003 cached input per MTok); max output there is listed as 128K, or 256K with thinking, matching the card's recommended 131,072 / 262,144. Cost per task ($0.55) and speed are Artificial Analysis figures at xhigh effort; the default is high. predecessorId is null: Alibaba does not say it replaces an earlier model."
+  },
+  {
+    "id": "flint-1-1",
+    "name": "Flint 1.1",
+    "company": "recursive",
+    "releaseDate": "2026-12-02",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 262144,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": "2026-06",
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "openrouter",
+        "id": "recursive/flint-v1.1:free"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": 76.6,
+      "sweBenchPro": null,
+      "terminalBench": 64.5,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Fixes the original Flint's broken tool calls — Recursive reports almost none now fail across six coding-agent harnesses, including Claude Code and Codex",
+      "Loses little when squeezed to 4-bit, by Recursive's simulated tests, so a local build should behave close to the full model",
+      "Patient debugger — a hands-on test had it trace a subtle timestamp bug across several files and fix it with one line, after about half an hour of reasoning"
+    ],
+    "weaknesses": [
+      "Reasoning can eat the whole output budget before any answer appears — Recursive advises a large allowance, and one tester found the usual thinking switches ignored",
+      "Gets stuck repeating the same tool call at low temperature — a tester reproduced it twice, while the official sampling settings finished cleanly",
+      "Less sure outside bug-fixing — a reviewer's SQL translation rested on a wrong claim about Databricks, and a visual coding task never drew its main subject"
+    ],
+    "notes": "A newly post-trained release on the same pretrained base as Flint (39.8B total / about 2.5B active MoE), published 2026-12-02 on Hugging Face (RecursiveSI/flint-v1.1) under Apache 2.0. Scores are Recursive's own model-card figures: SWE-bench Verified 76.6% (mini-swe-agent) and Terminal-Bench 2.1 64.5% (Terminus 2). Its SWE-bench Pro v2 91.5% is not the public split tracked here, so sweBenchPro is null. Context is 262,144 tokens shared between prompt and output, with no separate max output documented. Pricing is null: Recursive publishes no per-token price, and OpenRouter serves it on a free route only. It had no Artificial Analysis page as of 2026-12-07. predecessorId is null: Recursive calls it an updated release of Flint without saying it replaces it."
+  },
+  {
+    "id": "minicpm5-15b-a2-5b",
+    "name": "MiniCPM5-15B-A2.5B",
+    "company": "openbmb",
+    "releaseDate": "2026-12-03",
+    "status": "superseded",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 524288,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 122.7,
+      "timeToFirstTokenSec": 23.64,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "modelbest",
+        "id": "MiniCPM5-15B-A2.5B"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": 83.5,
+      "gpqaDiamond": 84.4,
+      "sweBench": 68.4,
+      "sweBenchPro": null,
+      "terminalBench": 50.2,
+      "aime": 95.8,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Built to run agents on a phone or laptop — OpenBMB streams experts in as needed, so its iPhone build gets by on a few gigabytes of memory",
+      "Finishes agent tasks sooner than similar small models — Artificial Analysis found it used fewer tokens per task than its closest peers",
+      "Thinking can be switched off per request when latency matters more than depth"
+    ],
+    "weaknesses": [
+      "Falls into repetition loops on llama.cpp's default sampling — OpenBMB says to turn min-p off",
+      "The smallest phone builds need OpenBMB's own llama.cpp fork — they fail in stock llama.cpp, Ollama and LM Studio",
+      "Runs out of depth on hard terminal and research work — Artificial Analysis' toughest agent tests defeated it almost entirely"
+    ],
+    "notes": "OpenBMB's (Tsinghua University's NLP lab and ModelBest) 15B-total / 2.5B-active MoE, released 2026-12-03 per the official GitHub README under Apache 2.0; Artificial Analysis counts 2.77B active. Scores are OpenBMB's own thinking-mode runs from the model card: GPQA Diamond 84.4, SWE-bench Verified 68.4, Terminal-Bench 2.1 50.2, MMLU-Pro 83.5 and AIME 2026 95.8 (AIME 2025 97.3). The card's 'SWE-Bench Pro Verified' 52.2 is not the public split tracked here, its HLE figure is HLE-Diamond and its GDPval-AA figure is v2.1, so those cells are null. Speed is Artificial Analysis' measurement on OpenBMB's own API, with no effort levels. Artificial Analysis lists that API as free, so its cost per task comes out at $0 and is left null, as is pricing. The iPhone figures are OpenBMB's claims and have not been independently tested. predecessorId is null: no source says it replaces an earlier MiniCPM."
+  },
+  {
+    "id": "raon-1-mini",
+    "name": "Raon-1 mini",
+    "company": "krafton",
+    "releaseDate": "2026-11-25",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 262144,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "benchmarks": {
+      "mmluPro": 82.7,
+      "gpqaDiamond": 86,
+      "sweBench": 71,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": 96.7,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Built around natural, colloquial Korean — dialogue and instruction following for Korean users come first",
+      "Keeps a KV cache on only seven layers, so Krafton says the 4-bit build fits its full context on a single 24 GB graphics card",
+      "Six thinking levels, from off to max, are set per request, so quick chat and longer agent runs can share one download"
+    ],
+    "weaknesses": [
+      "Serving needs Krafton's own vLLM or llama.cpp forks — stock builds lack its kernels and tool-call parser, and one user hit errors on a community image",
+      "Not suited to hard work with thinking off — Krafton recommends that mode only for chat, instruction following and simple tool calls",
+      "Little outside testing so far — its Korean chat claim rests on an internal benchmark Krafton hasn't released"
+    ],
+    "notes": "The full release of Krafton's 28.8B-total / 4.3B-active MoE, trained from scratch, following the 2026-10-21 preview (listed separately). Press coverage dates the official launch to 2026-11-25; the Hugging Face repository was created on 2026-11-24 UTC and is ungated under Apache 2.0. Scores are Krafton's own model-card figures, judged with gpt-5.6-luna: GPQA Diamond 86.0, SWE-bench Verified 71.0 (mini-SWE-agent), MMLU-Pro 82.7 and AIME 2026 96.7. The card's Terminal-Bench Lite 52.0 is not Terminal-Bench 2.1, and its GDPVal 72.3 is a judge score, not an Elo, so those cells are null. Krafton offers a free API for a limited time with sign-up, so pricing is null; no model string was confirmed. It had no Artificial Analysis page as of 2026-12-07. predecessorId is null: Krafton does not say it replaces the preview."
   }
 ]

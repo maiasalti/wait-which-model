@@ -1,5 +1,122 @@
 [
   {
+    "id": "muse-charm",
+    "name": "Muse Charm",
+    "company": "meta",
+    "launchDate": "2026-12-03",
+    "description": "A $299 pocket device for Meta's Muse agent: press the button, say or show a request, and Muse handles it without the phone.",
+    "strengths": [
+      "5G, Wi-Fi and Bluetooth, with 12 months of wireless service included",
+      "Front (5 MP) and back (9 MP) cameras that capture only on request",
+      "2-inch OLED screen and fingerprint unlock",
+      "Up to 24 h battery"
+    ],
+    "weaknesses": [
+      "US only, ages 18+, with cellular limited to Verizon 5G areas",
+      "Limited first run",
+      "Paid wireless plan needed after 12 months"
+    ],
+    "links": {
+      "official": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "docs": null
+    },
+    "notes": "launchDate is Meta's announcement and the first day in Meta Lab stores (2026-12-03); Meta says it was sold through Muse earlier that week. First shown at Connect 2026. Cases and straps are due early 2027 and sold separately. No model named.",
+    "surface": "hardware",
+    "availability": "region-limited",
+    "plans": [],
+    "modelIds": [],
+    "retiredDate": null
+  },
+  {
+    "id": "google-pillowfort",
+    "name": "Pillowfort",
+    "company": "google",
+    "launchDate": "2026-12-03",
+    "description": "A Google Labs game creation canvas for building, remixing and exporting playable 2D and 3D games from an idea, a sketch or someone else's game.",
+    "strengths": [
+      "Pause a live game and mark up the screen to change it",
+      "Starts from text, an uploaded sketch or a remix",
+      "Uploaded sketches and assets not used for training"
+    ],
+    "weaknesses": [
+      "Seven countries at launch, ages 18+; waitlist elsewhere",
+      "Publishing to Google's Playground not available yet"
+    ],
+    "links": {
+      "official": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "docs": null
+    },
+    "notes": "Announcement dated 2026-12-03. Rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines at labs.google/pillowfort. Google calls it an early experiment built with the Gemini 4 model family and names no version. No plans or prices given.",
+    "surface": "app",
+    "availability": "region-limited",
+    "plans": [],
+    "modelIds": [],
+    "retiredDate": null
+  },
+  {
+    "id": "claude-apple-watch",
+    "name": "Claude for Apple Watch",
+    "company": "anthropic",
+    "launchDate": "2026-12-01",
+    "description": "Claude by voice on Apple Watch: start or resume a conversation from the wrist and approve actions Claude wants to take.",
+    "strengths": [
+      "Works without the iPhone nearby on Wi-Fi or cellular",
+      "Approve or decline tool use from the watch",
+      "Free, Pro, Max, Ultra, Team and Enterprise"
+    ],
+    "weaknesses": [
+      "Can't create or change calendar events or reminders",
+      "Needs watchOS 26 and a paired iPhone",
+      "Off by default on Enterprise; unavailable to HIPAA-enabled organizations"
+    ],
+    "links": {
+      "official": "https://claude.com/changelog/claude-comes-to-apple-watch",
+      "docs": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    },
+    "notes": "Generally available 2026-12-01 per the Claude changelog. The watch needs the iPhone nearby to sign in again about every 14 days. Location isn't available on Team and Enterprise. The model can be changed during a conversation; no specific model named.",
+    "surface": "app",
+    "availability": "ga",
+    "plans": [
+      "Free",
+      "Pro",
+      "Max",
+      "Ultra",
+      "Team",
+      "Enterprise"
+    ],
+    "modelIds": [],
+    "retiredDate": null
+  },
+  {
+    "id": "openai-healthcare-model-configurations",
+    "name": "Healthcare model configurations (OpenAI API)",
+    "company": "openai",
+    "launchDate": "2026-11-24",
+    "description": "Versions of OpenAI models in the Responses API paired with a harness for clinical questions and a web search index of medical sources.",
+    "strengths": [
+      "Open to API organizations without a ChatGPT for Healthcare workspace",
+      "Can search the healthcare index alone, without live web access",
+      "74.4% length-adjusted on HealthBench Professional with GPT-6.2 Astra (OpenAI-reported)"
+    ],
+    "weaknesses": [
+      "Protected health information needs a Business Associate Agreement",
+      "Doesn't replace professional medical judgment, per OpenAI"
+    ],
+    "links": {
+      "official": "https://developers.openai.com/api/docs/changelog",
+      "docs": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api"
+    },
+    "notes": "launchDate is the API changelog entry (2026-11-24). OpenAI's ChatGPT for Healthcare post of 2026-11-16 (https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/) had already announced the configuration as part of the OpenAI API for Healthcare, naming GPT-6.2 Astra and GPT-6.2 Sol. The help article gives gpt-6.2-astra-healthcare as an example model id.",
+    "surface": "api",
+    "availability": "ga",
+    "plans": [],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "gpt-6-2-sol"
+    ],
+    "retiredDate": null
+  },
+  {
     "id": "claude-install-as-app",
     "name": "Install as app",
     "company": "anthropic",
@@ -551,21 +668,24 @@
       "User-defined rules for acting alone vs asking"
     ],
     "weaknesses": [
-      "Pro access excludes the EEA, Switzerland and UK at launch",
-      "Enterprise is an off-by-default beta",
-      "Usage terms after the first month not yet published"
+      "Daily limit on dot work for Plus users",
+      "Not available to workspaces with UAE data or inference residency"
     ],
     "links": {
       "official": "https://openai.com/index/introducing-dots/",
       "docs": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
     },
-    "notes": "Blog: rolling out across Pro, Business Premium and Enterprise in eligible markets. Release notes: Pro and Business Premium users 18+; Enterprise beta off by default. Create a dot on desktop app or desktop web. openai.com blocks direct fetch; page text retrieved via a reader proxy. Texting your dot via iMessage or RCS in beta for US Pro users from 2026-10-28 (third-party provider Linq). ChatGPT Wallet (2026-11-13, separate entry) lets dots make purchases.",
+    "notes": "Blog: rolling out across Pro, Business Premium and Enterprise in eligible markets. Release notes: Pro and Business Premium users 18+; Enterprise beta off by default. Create a dot on desktop app or desktop web. openai.com blocks direct fetch; page text retrieved via a reader proxy. Texting your dot via iMessage or RCS in beta for US Pro users from 2026-10-28 (third-party provider Linq). ChatGPT Wallet (2026-11-13, separate entry) lets dots make purchases. Extended to Plus, and to Pro in the EEA, UK and Switzerland, on 2026-12-02 (release notes); the help article also lists Business Standard and eligible Enterprise, Edu and Healthcare workspaces.",
     "surface": "app",
     "availability": "region-limited",
     "plans": [
+      "Plus",
       "Pro",
+      "Business Standard",
       "Business Premium",
-      "Enterprise"
+      "Enterprise",
+      "Edu",
+      "Healthcare"
     ],
     "modelIds": [
       "gpt-6-astra"
@@ -666,14 +786,14 @@
       "Cannot see passwords or payment methods"
     ],
     "weaknesses": [
-      "US (later US and Canada) only",
+      "Not available in every country",
       "Encrypted Confidential VM not yet shipped"
     ],
     "links": {
       "official": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "docs": "https://ai.meta.com/muse/"
     },
-    "notes": "iOS, Android and muse.ai. Free for most use with subscription plans; the fetched Meta page names no tiers (third-party reports of 'Power' $20 and 'Maximum' $100 were not verified). Connect 2026 (2026-09-24) added more shopping connectors and announced Muse on AI glasses and a Muse Charm device, neither launched yet. Muse Wonder models to power Muse soon (2026-10-12). Available in Singapore from 2026-10-27 and Australia from 2026-11-17 (Meta newsroom). Voice and avatars (2026-11-05) and Spaces (2026-11-06) are separate entries.",
+    "notes": "iOS, Android and muse.ai. Free for most use with subscription plans; the fetched Meta page names no tiers (third-party reports of 'Power' $20 and 'Maximum' $100 were not verified). Connect 2026 (2026-09-24) added more shopping connectors and announced Muse on AI glasses and a Muse Charm device (Charm launched 2026-12-03, separate entry). Muse Wonder models to power Muse soon (2026-10-12). Available in Singapore from 2026-10-27 and Australia from 2026-11-17 (Meta newsroom). Voice and avatars (2026-11-05) and Spaces (2026-11-06) are separate entries. Available in the UK from 2026-11-23 (Meta newsroom).",
     "surface": "app",
     "availability": "region-limited",
     "plans": [],
@@ -1056,7 +1176,7 @@
       "official": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "docs": null
     },
-    "notes": "Expanded to Plus and Android (2026-06-26) and to Free and Go (2026-10-02); credit scores added 2026-09-21. Plans reflect the latest expansion.",
+    "notes": "Expanded to Plus and Android (2026-06-26) and to Free and Go (2026-10-02); credit scores added 2026-09-21. Plans reflect the latest expansion. Tax Checkup added 2026-12-03 for eligible US users: estimates 2026 federal (and possibly state) income tax owed or refunded; doesn't file returns or make payments.",
     "surface": "app",
     "availability": "region-limited",
     "plans": [
@@ -1111,7 +1231,7 @@
       "official": "https://www.anthropic.com/news/claude-design-anthropic-labs",
       "docs": "https://claude.com/product/design"
     },
-    "notes": "Launched as a research preview for Pro, Max, Team and Enterprise, powered by Claude Opus 4.7 (no models.json id, so modelIds is empty). From 2026-09-16 it also works inside conversations; the 2026-10-08 article says Design is out of beta and on every plan including Free, which availability/plans reflect.",
+    "notes": "Launched as a research preview for Pro, Max, Team and Enterprise, powered by Claude Opus 4.7 (no models.json id, so modelIds is empty). From 2026-09-16 it also works inside conversations; the 2026-10-08 article says Design is out of beta and on every plan including Free, which availability/plans reflect. Moved into Claude on 2026-12-01; the standalone claude.ai/design site closes 2026-12-14 (Claude changelog).",
     "surface": "app",
     "availability": "ga",
     "plans": [
@@ -2692,7 +2812,7 @@
       "official": "https://www.anthropic.com/news/projects",
       "docs": null
     },
-    "notes": "Predates 2025; included because Maia named it. Project sharing for Team/Enterprise added 2025-08-01 (release notes). Plans reflect launch.",
+    "notes": "Predates 2025; included because Maia named it. Project sharing for Team/Enterprise added 2025-08-01 (release notes). Plans reflect launch. Redesigned version, where a coordinator runs work as parallel threads, entered beta for select Pro and Max subscribers on 2026-09-17 and for Team and Enterprise on 2026-11-30; older projects continue as 'classic projects'.",
     "surface": "app",
     "availability": "ga",
     "plans": [

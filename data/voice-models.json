@@ -1,5 +1,145 @@
 [
   {
+    "id": "gemini-4-live",
+    "name": "Gemini 4 Live",
+    "company": "google",
+    "releaseDate": "2026-12-02",
+    "notable": true,
+    "description": "Google's real-time voice model for the Live API and the Gemini app. One model covers fast dialogue and deeper reasoning through a thinking level, and replaces Gemini 3.8 Live and its Extended Thinking version.",
+    "strengths": [
+      "0.39s time to first audio (Google)",
+      "Big Bench Audio 98.3% at high thinking (AA)",
+      "Over 2,000 preset voices",
+      "Same token prices as Gemini 3.8 Live"
+    ],
+    "weaknesses": [
+      "Deeper thinking levels don't support blocking function calls",
+      "Voice replication only on Tier 3 projects",
+      "Audio-only sessions limited to 15 minutes without session management"
+    ],
+    "links": {
+      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "docs": "https://aistudio.google.com/docs/models/gemini-4-live"
+    },
+    "notes": "Notable: frontier-lab clause (also #4 on AA's Speech to Speech Index at 84.7 and #9 on Big Bench Audio, listed as 'Gemini 4 Live (High)', checked 2026-12-07). Launched 2026-12-02 per Google's blog and the Gemini API changelog. Status conflict: the blog describes Live API access as preview, while the model page lists gemini-4-live as the stable id; recorded as ga. Proactive Video is a preview. Google reports 79.6% on Tau Voice v2 at high thinking, up from 65.1%. Languages: 99 is the Live API guide's list, not a model-specific figure. Voices stored as 2000 for 'over 2,000'. 131,072 input / 65,536 output tokens. Gemini 4 Live Translate (gemini-4-live-translate), launched the same day, is a translation model and has no entry.",
+    "pricing": {
+      "perMinuteUsd": null,
+      "notes": "Paid tier: input text $0.75 / audio $3.00 (or $0.005/min) / image-video $1.00 (or $0.002/min) per 1M tokens; output text $4.50 / audio $12.00 (or $0.018/min) per 1M tokens, including thinking tokens. Free tier available. Google publishes separate input and output rates, not one per-minute price."
+    },
+    "inputs": [
+      "audio",
+      "text",
+      "image",
+      "video"
+    ],
+    "toolCalling": true,
+    "languages": 99,
+    "voices": 2000,
+    "access": "ga",
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "google",
+        "id": "gemini-4-live"
+      }
+    ],
+    "scores": {
+      "aaBigBenchAudio": 98.3
+    }
+  },
+  {
+    "id": "phonic-1-1",
+    "name": "Phonic-1.1",
+    "company": "phonic",
+    "releaseDate": "2026-11-23",
+    "notable": true,
+    "description": "Phonic's update to Phonic-1, a speech-to-speech model for agentic voice tasks with better turn-taking and more natural speech.",
+    "strengths": [
+      "#1 on AA's Speech to Speech Index (90.1) with Big Bench Audio 99.5%",
+      "Turn-taking defect rate on DIAL down from 59.2% to 46.3% (Phonic-reported)",
+      "87.1% on Sierra τ-Voice 2.0 (Phonic-reported)",
+      "Flat per-minute price with no LLM or token pass-through"
+    ],
+    "weaknesses": [
+      "On-premises or VPC deployment needs Enterprise"
+    ],
+    "links": {
+      "official": "https://phonic.ai/blog/phonic-1-1",
+      "docs": "https://docs.phonic.ai"
+    },
+    "notes": "Notable by clause 1: #1 on AA's Speech to Speech Index (90.1) and #3 on Big Bench Audio (99.5%), listed as 'Phonic 1.1 (High)', checked 2026-12-07. Phonic's launch post quotes the index at 88.92, so AA's figure has moved since. Languages (51) and voices (39 base voices) come from Phonic's platform docs, which don't tie them to a model version. The pricing page doesn't name a model either.",
+    "pricing": {
+      "perMinuteUsd": 0.07,
+      "notes": "Starter $0.07/min (no minimum, $30 monthly free credits); Pro $0.065/min with $200/month minimum; Enterprise custom. Silence longer than 10 seconds is billed at a 95% discount."
+    },
+    "inputs": [
+      "audio"
+    ],
+    "toolCalling": true,
+    "languages": 51,
+    "voices": 39,
+    "access": "ga",
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "phonic",
+        "id": "phonic-1.1"
+      }
+    ],
+    "scores": {
+      "aaBigBenchAudio": 99.5
+    }
+  },
+  {
+    "id": "qwen-audio-3-1-live",
+    "name": "Qwen-Audio-3.1-Live",
+    "company": "alibaba",
+    "releaseDate": "2026-11-23",
+    "notable": false,
+    "description": "Alibaba's full-duplex voice service on Model Studio that keeps talking with the user while a backend model or the developer's own application works on a task.",
+    "strengths": [
+      "Listens and speaks at the same time",
+      "Hands tasks to a Model Studio model or your own application",
+      "Billed per session second ($0.000710/s in Singapore)",
+      "No session duration limit"
+    ],
+    "weaknesses": [
+      "Backend model calls billed separately",
+      "Up to 5 WebSocket connections at once",
+      "No built-in web search"
+    ],
+    "links": {
+      "official": "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-live",
+      "docs": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-audio-live"
+    },
+    "notes": "Not notable: not on AA's speech-to-speech page, checked 2026-12-07. releaseDate is Model Studio's newly-released-models entry (2026-11-23); press coverage followed on 2026-12-02. Function calling conflict: the model page's capability table says not supported, but its own text and the integration guide document function calling, so toolCalling is true. The guide's examples run qwen-audio-4.0-realtime-preview as the foreground model inside the live session.",
+    "pricing": {
+      "perMinuteUsd": null,
+      "notes": "Per session second: $0.000710 in Singapore, $0.000471 in China (Beijing), 3-second minimum. Not converted to a per-minute price. Backend model calls billed separately by tokens."
+    },
+    "inputs": [
+      "audio",
+      "text"
+    ],
+    "toolCalling": true,
+    "languages": null,
+    "voices": null,
+    "access": "ga",
+    "openWeights": false,
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "alibaba",
+        "id": "qwen-audio-3.1-live"
+      }
+    ],
+    "scores": {
+      "aaBigBenchAudio": null
+    }
+  },
+  {
     "id": "gpt-live-1",
     "name": "GPT-Live-1",
     "company": "openai",
@@ -52,35 +192,41 @@
     "company": "openai",
     "releaseDate": "2026-10-15",
     "notable": true,
-    "description": "An update to GPT-Live for ChatGPT, Codex and dots, with better accents, new voices and more natural delegation. API access is announced as coming soon.",
+    "description": "An update to GPT-Live for ChatGPT, Codex, dots and the API, with better accents, new voices and more natural delegation.",
     "strengths": [
       "13 new voices",
       "Better French, German, Hindi, Mexican Spanish, Korean and Japanese",
       "Custom voices from a text prompt or an approved recording"
     ],
     "weaknesses": [
-      "Not in the API yet: OpenAI says only 'coming soon', and the API model list still shows gpt-live-1",
+      "Backend model and tool calls are billed separately on top of the per-minute rate",
       "No benchmark figures published for 1.1"
     ],
     "links": {
       "official": "https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704",
-      "docs": null
+      "docs": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
     },
-    "notes": "Notable: frontier-lab clause. Source is the OpenAI staff announcement on the OpenAI Developer Community (2026-10-15); the ChatGPT release notes (help.openai.com) returned 403. Third-party reports say a lighter 'GPT-Live-1.1 Quip' replaces GPT-Live-1 mini for non-Plus users, but the staff post doesn't mention Quip, so it isn't an entry and the claim is unverified. Not on the AA leaderboard. Consider whether a ChatGPT-only model belongs in the directory; the alternative is folding it into gpt-live-1's notes.",
+    "notes": "Notable: frontier-lab clause. Source is the OpenAI staff announcement on the OpenAI Developer Community (2026-10-15); the ChatGPT release notes (help.openai.com) returned 403. Third-party reports say a lighter 'GPT-Live-1.1 Quip' replaces GPT-Live-1 mini for non-Plus users, but the staff post doesn't mention Quip, so it isn't an entry and the claim is unverified. Not on the AA leaderboard. In the API since 2026-11-19 (OpenAI API changelog); releaseDate stays the ChatGPT rollout.",
     "pricing": {
-      "perMinuteUsd": null,
-      "notes": "No API pricing; available inside ChatGPT, Codex and dots."
+      "perMinuteUsd": 0.05,
+      "notes": "$0.05 per active minute; $0.02 per minute on standby (WebRTC sessions with inference paused). Backend model and tool usage billed separately."
     },
     "inputs": [
-      "audio"
+      "audio",
+      "text"
     ],
-    "toolCalling": null,
+    "toolCalling": true,
     "languages": null,
     "voices": null,
     "access": "ga",
     "openWeights": false,
     "license": null,
-    "apiIds": [],
+    "apiIds": [
+      {
+        "provider": "openai",
+        "id": "gpt-live-1.1"
+      }
+    ],
     "scores": {
       "aaBigBenchAudio": null
     }
@@ -290,7 +436,7 @@
       "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
       "docs": "https://aistudio.google.com/docs/models/gemini-3.8-live"
     },
-    "notes": "Notable: frontier-lab clause (also #9 on AA S2S Index, 74.5). GA 2026-09-15 per the Gemini API changelog. Google's launch post claims second place in AA's Speech Agent Arena. Language count conflicts: the launch post says 97, the Live API guide lists 99, and the Live API overview says 70. Voices: Google Cloud's Live API voice page lists 30 prebuilt voices for the Live API generally, not per model. 131,072 input / 65,536 output tokens. Knowledge cutoff January 2025 (model card).",
+    "notes": "Notable: frontier-lab clause (also #9 on AA S2S Index, 74.5). GA 2026-09-15 per the Gemini API changelog. Google's launch post claims second place in AA's Speech Agent Arena. Language count conflicts: the launch post says 97, the Live API guide lists 99, and the Live API overview says 70. Voices: Google Cloud's Live API voice page lists 30 prebuilt voices for the Live API generally, not per model. 131,072 input / 65,536 output tokens. Knowledge cutoff January 2025 (model card). Google's Gemini 4 Live model page (December 2026) says Gemini 4 Live replaces it.",
     "pricing": {
       "perMinuteUsd": null,
       "notes": "Paid tier, shared with 3.8 Live Extended Thinking and 3.1 Flash Live Preview: input text $0.75 / audio $3.00 (or $0.005/min) / image-video $1.00 (or $0.002/min) per 1M tokens; output text $4.50 / audio $12.00 (or $0.018/min) per 1M tokens, including thinking tokens. Free tier available. Google publishes separate per-minute input and output rates, not one blended per-minute price, so perMinuteUsd is null."
@@ -338,7 +484,7 @@
       "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
       "docs": "https://aistudio.google.com/docs/models/gemini-3.8-live"
     },
-    "notes": "Notable: frontier-lab clause (also top 10 on AA: #4 on S2S Index at 82.6, #7 on Big Bench Audio). Google's launch post claimed #1 on AA's S2S index at 82.6; AA now ranks it 4th behind Phonic 1, Grok Voice 3.0 and GPT-Live-1. Google also reports τ-Voice-banking 35.1%. The AA listing is 'Gemini 3.8 Live Extended Thinking (High)'. Language and voice counts as for Gemini 3.8 Live.",
+    "notes": "Notable: frontier-lab clause (also top 10 on AA: #4 on S2S Index at 82.6, #7 on Big Bench Audio). Google's launch post claimed #1 on AA's S2S index at 82.6; AA now ranks it 4th behind Phonic 1, Grok Voice 3.0 and GPT-Live-1. Google also reports τ-Voice-banking 35.1%. The AA listing is 'Gemini 3.8 Live Extended Thinking (High)'. Language and voice counts as for Gemini 3.8 Live. Google's Gemini 4 Live model page (December 2026) says Gemini 4 Live replaces it.",
     "pricing": {
       "perMinuteUsd": null,
       "notes": "Same table as Gemini 3.8 Live: input text $0.75 / audio $3.00 ($0.005/min) / image-video $1.00 ($0.002/min); output text $4.50 / audio $12.00 ($0.018/min) per 1M tokens, including thinking tokens."
@@ -600,7 +746,7 @@
     "notable": true,
     "description": "Phonic's end-to-end speech-to-speech model for agentic voice tasks, built to call tools while the caller is still speaking. It's served on Phonic's voice-agent platform.",
     "strengths": [
-      "#1 on AA's Speech to Speech Index (87.1) with Big Bench Audio 98.9%",
+      "#2 on AA's Speech to Speech Index (88.9) with Big Bench Audio 98.9%",
       "Calls tools while the caller is still speaking",
       "0.61s time to first audio (AA)",
       "Flat $0.07/min with no LLM or token pass-through"
@@ -613,7 +759,7 @@
       "official": "https://phonic.ai/blog/phonic-1",
       "docs": "https://docs.phonic.ai"
     },
-    "notes": "Notable: top 10 on both AA boards (#1 S2S Index 87.1; #3 Big Bench Audio 98.9%, listed as 'Phonic 1 (High)'). Phonic reports τ³-Voice multilingual full-duplex 83.2 vs GPT-Live-1 79.9 and Gemini 3.8 Live 68.5. Languages: trained on '50+', stored as 50. The pricing page lists Starter $0.07/min, Pro $0.065/min ($200 monthly minimum) and custom Enterprise, without tying them to Phonic-1 by name. phonic.co now redirects to phonic.ai. The old docs at docs.phonic.co listed usage pricing 'starting at $0.15 per minute', which looks outdated.",
+    "notes": "Notable: top 10 on both AA boards (#1 S2S Index 87.1; #3 Big Bench Audio 98.9%, listed as 'Phonic 1 (High)'). Phonic reports τ³-Voice multilingual full-duplex 83.2 vs GPT-Live-1 79.9 and Gemini 3.8 Live 68.5. Languages: trained on '50+', stored as 50. The pricing page lists Starter $0.07/min, Pro $0.065/min ($200 monthly minimum) and custom Enterprise, without tying them to Phonic-1 by name. phonic.co now redirects to phonic.ai. The old docs at docs.phonic.co listed usage pricing 'starting at $0.15 per minute', which looks outdated. Succeeded by Phonic-1.1 (2026-11-23), which now leads the AA index; as of 2026-12-07 Phonic-1 is #2 there and #5 on Big Bench Audio.",
     "pricing": {
       "perMinuteUsd": 0.07,
       "notes": "Starter $0.07/min (no minimum); Pro $0.065/min with $200/month minimum; Enterprise custom. $250/mo free credits for sign-ups by 2026-11-30."

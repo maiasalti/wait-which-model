@@ -122,7 +122,7 @@
     "name": "Atlas",
     "company": "world-labs",
     "releaseDate": "2026-09-01",
-    "notable": false,
+    "notable": true,
     "description": "World Labs' 'omni' world model, trained from scratch on text, images, video and 3D, that generates and reconstructs scenes as video or as point clouds / 3D Gaussian splats with precise camera control.",
     "strengths": [
       "Outputs up to 1 minute of video at 1440p",
@@ -130,8 +130,8 @@
       "Single model covers generation and reconstruction from one to dozens of images"
     ],
     "weaknesses": [
-      "Early access with select partners only",
-      "No real-time generation claimed"
+      "Developer API runs as asynchronous tasks, not real time",
+      "Real-time mode (Frameboy) is a research preview capped at 15 fps"
     ],
     "interactive": null,
     "inputs": [
@@ -143,18 +143,18 @@
     "maxSessionSec": 60,
     "maxResolution": "1440p",
     "fps": null,
-    "access": "waitlist",
+    "access": "ga",
     "openWeights": false,
     "license": null,
     "apiIds": [],
     "pricing": {
-      "notes": "Not published."
+      "notes": "1,000 credits per US dollar; purchased credits don't expire. Frameboy session of up to one minute 500 credits ($0.50), image edit 125 credits, image upscale 10 credits. The docs say the rate card can change."
     },
     "links": {
       "official": "https://www.worldlabs.ai/blog/atlas",
-      "docs": null
+      "docs": "https://docs.atlas.worldlabs.ai/"
     },
-    "notes": "Also accepts 3D inputs and depth maps (not in the inputs enum). maxSessionSec 60 = maximum video output length, not an interactive session. interactive null: the page describes camera control but not real-time interaction. World Labs says Atlas will power future versions of Marble. World Labs announced on 2026-09-28 that it agreed to be acquired by AMD (expected to close by end of 2026); product plans not stated."
+    "notes": "Also accepts 3D inputs and depth maps (not in the inputs enum). maxSessionSec 60 = maximum video output length, not an interactive session. interactive null: the page describes camera control but not real-time interaction. World Labs says Atlas will power future versions of Marble. World Labs announced on 2026-09-28 that it agreed to be acquired by AMD (expected to close by end of 2026); product plans not stated. Notable added 2026-12-07 (publicly usable clause): World Labs released Atlas publicly on 2026-11-12, and the Atlas post now says it is 'available to use today via our web apps and developer API endpoints', so access moved from waitlist to ga. World Labs doesn't use the words beta or GA. releaseDate stays the 2026-09-01 announcement. Frameboy (2026-11-05) streams an optimised Atlas variant to the browser at up to 15 fps."
   },
   {
     "id": "alaya-evoke",
@@ -706,7 +706,7 @@
       "official": "https://www.worldlabs.ai/blog/marble-world-model",
       "docs": "https://docs.worldlabs.ai/api"
     },
-    "notes": "Date conflict: Marble release notes list 1.1 and 1.1 Plus under 2026-04-02; World Labs' X post saying 'rolling out ... today' is timestamped 2026-04-07 (used). Marble itself went GA 2025-11-12; World API launched 2026-01-21. Marble 1.0 / 1.0 Draft remain selectable (marble-1.0, marble-1.0-draft) but not added separately. interactive true = navigation/editing of generated static scene. Max plan price not on the docs page (a stale-indexed pricing page shows $95/mo; unverified). World Labs agreed to be acquired by AMD (announced 2026-09-28). RTFM (real-time frame model research preview, 2025-10-16) not added."
+    "notes": "Date conflict: Marble release notes list 1.1 and 1.1 Plus under 2026-04-02; World Labs' X post saying 'rolling out ... today' is timestamped 2026-04-07 (used). Marble itself went GA 2025-11-12; World API launched 2026-01-21. Marble 1.0 / 1.0 Draft remain selectable (marble-1.0, marble-1.0-draft) but not added separately. interactive true = navigation/editing of generated static scene. Max plan price not on the docs page (a stale-indexed pricing page shows $95/mo; unverified). World Labs agreed to be acquired by AMD (announced 2026-09-28). RTFM (real-time frame model research preview, 2025-10-16) not added. The World API (Marble API) will be discontinued on 2027-01-08, with credit purchases ending 2026-12-08, per World Labs' API pricing docs; Atlas is the newer model."
   },
   {
     "id": "matrix-game-3",

@@ -603,9 +603,10 @@
     "name": "GitHub Copilot",
     "company": "github",
     "releaseDate": "2022-06-21",
-    "notable": false,
+    "notable": true,
     "description": "GitHub's AI coding assistant, with agent mode in VS Code, Visual Studio, JetBrains, Eclipse and Xcode, the Copilot CLI and a cloud agent that opens pull requests.",
     "strengths": [
+      "#1 on Terminal-Bench 4.1 (Copilot Fusion Max, 71.2%)",
       "Agent mode and Copilot CLI on every plan, including Free",
       "Models from Anthropic, OpenAI, Google, xAI, Moonshot and Microsoft",
       "Cloud agent turns assigned issues into pull requests (Pro and up)"
@@ -632,7 +633,7 @@
       "notes": "Free $0; Pro $10; Pro+ $39; Max $100 per month (credits at $0.01); Business/Enterprise for orgs."
     },
     "scores": [],
-    "notes": "releaseDate is Copilot's general availability (2022-06-21); Copilot CLI entered public preview Sept 2025 and went GA 2026-02-25 per GitHub's changelog. supportedModels left [] because the plans page names model families (Claude Haiku/Sonnet/Opus, GPT-5/6, Gemini Flash, Grok, Kimi, MAI-Code-1.1-Flash) without exact versions. GitHub is a Microsoft subsidiary; not a frontier lab under the rule. copilot-cli repo licence is not an OSI licence (GitHub reports NOASSERTION)."
+    "notes": "releaseDate is Copilot's general availability (2022-06-21); Copilot CLI entered public preview Sept 2025 and went GA 2026-02-25 per GitHub's changelog. supportedModels left [] because the plans page names model families (Claude Haiku/Sonnet/Opus, GPT-5/6, Gemini Flash, Grok, Kimi, MAI-Code-1.1-Flash) without exact versions. GitHub is a Microsoft subsidiary; not a frontier lab under the rule. copilot-cli repo licence is not an OSI licence (GitHub reports NOASSERTION). Notable added 2026-12-07 by clause 1: GitHub Copilot with Copilot Fusion (max) is #1 on tbench.ai's Terminal-Bench 4.1 board at 71.2% (±2.9, dated 2026-11-17). Fusion routes across several models and isn't a models.json id, so the figure is here and not in scores."
   },
   {
     "id": "codex",
@@ -727,7 +728,7 @@
     "company": "xai",
     "releaseDate": null,
     "notable": true,
-    "description": "xAI's coding agent: a terminal TUI, headless mode and Agent Client Protocol integration, plus an app-building mode in the Grok web and mobile apps.",
+    "description": "xAI's coding agent: a desktop app and IDE (formerly Cursor), a terminal TUI with headless mode, and an app-building mode in the Grok web and mobile apps.",
     "strengths": [
       "Interactive TUI, headless (`grok -p`) and ACP modes",
       "Accepts any custom model via a base URL in ~/.grok/config.toml",
@@ -743,6 +744,8 @@
     },
     "interface": [
       "cli",
+      "ide",
+      "desktop",
       "web"
     ],
     "openSource": false,
@@ -773,7 +776,7 @@
         "version": "4.0"
       }
     ],
-    "notes": "Notable: appears on the official Terminal-Bench leaderboard (tbench.ai, Terminal-Bench 4.0 — the only version tbench.ai currently shows), best rank #21; only five distinct agents are listed there, so every one is top-10. Scores are TB 4.0 resolution rates (best per model across reasoning efforts), fetched 2026-10-14 — not comparable with older Terminal-Bench 2.x figures. releaseDate null: x.ai's 2026-08-19 post says Grok Build was introduced 'in July' as an Early Beta without giving a day. x.ai/build itself returned 403. 'web' covers the in-chat app builder on web/iOS/Android described in the same post."
+    "notes": "Notable: appears on the official Terminal-Bench leaderboard (tbench.ai, Terminal-Bench 4.0 — the only version tbench.ai currently shows), best rank #21; only five distinct agents are listed there, so every one is top-10. Scores are TB 4.0 resolution rates (best per model across reasoning efforts), fetched 2026-10-14 — not comparable with older Terminal-Bench 2.x figures. releaseDate null: x.ai's 2026-08-19 post says Grok Build was introduced 'in July' as an Early Beta without giving a day. x.ai/build itself returned 403. 'web' covers the in-chat app builder on web/iOS/Android described in the same post. Merged with Cursor on 2026-11-30 (https://grok.com/news/cursor-is-now-grok-build): the Cursor app became the Grok Build desktop app, and the unified CLI keeps the Grok terminal interface on an improved version of Cursor's agent harness, with third-party models. The announcement gives no pricing."
   },
   {
     "id": "cursor",
@@ -781,7 +784,7 @@
     "company": "anysphere",
     "releaseDate": null,
     "notable": false,
-    "description": "An AI code editor with a CLI and cloud agents, offering models from OpenAI, Anthropic, Google, SpaceXAI and its own Composer models.",
+    "description": "An AI code editor with a CLI and cloud agents, offering models from OpenAI, Anthropic, Google, SpaceXAI and its own Composer models. Renamed Grok Build on 2026-11-30.",
     "strengths": [
       "Broad model menu: Grok, Claude, Gemini, GPT, GLM, Kimi, Muse and Composer",
       "Desktop editor, CLI, cloud agents, Slack and GitHub PR review",
@@ -843,7 +846,7 @@
       "notes": "Free $0; Plus $8 (Grok only); Premium $30 (adds third-party models at API list price); Super $100; Ultra $200; Teams $30+/user; Enterprise custom."
     },
     "scores": [],
-    "notes": "Notable by the frontier-lab rule only if SpaceX ownership counts: Cursor says it was acquired by SpaceX (post dated 2026-08-14) after an April partnership with SpaceXAI, and its footer still reads Anysphere, Inc. — kept a separate company id; reviewer should decide whether notable applies. releaseDate null: no launch date found on a Cursor page. Models list omits GPT-6-family models; not mapped: Composer 2.5, Kimi K2.7 Code, GPT-5.x Codex variants and others absent from models.json. Not Notable: Anysphere is not one of the five frontier labs, whatever its ownership, and Cursor is not on the Terminal-Bench leaderboard."
+    "notes": "Notable by the frontier-lab rule only if SpaceX ownership counts: Cursor says it was acquired by SpaceX (post dated 2026-08-14) after an April partnership with SpaceXAI, and its footer still reads Anysphere, Inc. — kept a separate company id; reviewer should decide whether notable applies. releaseDate null: no launch date found on a Cursor page. Models list omits GPT-6-family models; not mapped: Composer 2.5, Kimi K2.7 Code, GPT-5.x Codex variants and others absent from models.json. Not Notable: Anysphere is not one of the five frontier labs, whatever its ownership, and Cursor is not on the Terminal-Bench leaderboard. Renamed 2026-11-30: 'Cursor is now Grok Build' (https://grok.com/news/cursor-is-now-grok-build). The Cursor desktop app becomes the Grok Build desktop app, the Cursor CLI merges into the Grok Build terminal app, and @Cursor in Slack, GitHub, Linear and Jira becomes @Build from 2026-12-07. Record kept for the Cursor name; see grok-build for the current product. Plans and model list here predate the rename."
   },
   {
     "id": "zed",

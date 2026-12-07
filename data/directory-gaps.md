@@ -28,6 +28,11 @@ sensenova-u1-6 · maxResolution · 2026-11-26 · Hugging Face model card (no sta
 sensenova-u1-6 · apiIds · 2026-11-26 · sensenova.cn/u1-6-lite page, sensetime.com post, web search for "sensenova-u1.6-lite": no API model id published
 sensenova-u1-6 · scores.aaImageArenaElo · 2026-11-26 · artificialanalysis.ai text-to-image page: not listed (arena table did not render)
 sensenova-u1-6 · scores.lmarenaImageElo · 2026-11-26 · arena.ai text-to-image board (Nov 21 update, 87 models): not listed
+gpt-image-2-6-sunburst · pricing.perImageUsd · 2026-12-07 · OpenAI model pages, image-generation guide, Images 2.6 post: token rates only, no per-image table (same for -flare)
+flux-3-1-image · scores.lmarenaImageElo · 2026-12-07 · arena.ai text-to-image board (Nov 29 update): not listed
+nemotron-labs-image-30b-a3b · pricing.perImageUsd, maxResolution, links.docs · 2026-12-07 · Hugging Face model card: no hosted price, no stated maximum (multiples of 16 within the token budget), no separate docs linked
+nemotron-labs-image-30b-a3b · scores.aaImageArenaElo, scores.lmarenaImageElo · 2026-12-07 · Artificial Analysis text-to-image top 25 and arena.ai board (Nov 29 update): not listed
+kling-image-4-0 · scores.lmarenaImageElo · 2026-12-07 · arena.ai text-to-image board (Nov 29 update): not seen
 
 ## video-models
 
@@ -53,6 +58,11 @@ flux-3-max · releaseDate · 2026-10-27 · fal.ai/flux-3-max, fal model pages, b
 flux-3-max · scores.lmarenaVideoElo · 2026-10-27 · LMArena text-to-video board (Sep 21) and changelog: not listed
 gemini-omni-flash-1-2 · scores.aaVideoArenaElo · 2026-11-09 · AA text-to-video and image-to-video boards: not listed yet (newest Omni entry is 1.1 Flash)
 gemini-omni-flash-1-2 · scores.lmarenaVideoElo · 2026-11-09 · LMArena video board: not listed yet
+gemini-omni-flash-1-2 · scores.aaVideoArenaElo, scores.lmarenaVideoElo · 2026-12-07 · resolved: AA text-to-video 1150, arena.ai text-to-video 1541 (Dec 1 update) → filled
+skyreels-v4 · scores.lmarenaVideoElo · 2026-12-07 · resolved: arena.ai text-to-video 1458 (Dec 1 update) → filled
+sana-video-2-5 · pricing.perSecondUsd · 2026-12-07 · Hugging Face card, project page, GitHub: open weights, no hosted price
+sana-video-2-5 · scores.aaVideoArenaElo, scores.lmarenaVideoElo · 2026-12-07 · AA text-to-video top 25 and the 15 models shown on arena.ai (Dec 1 update): not listed
+magi-2 · scores.lmarenaVideoElo · 2026-12-07 · arena.ai text-to-video board (Dec 1 update): not among the 15 models shown
 
 ## world-models
 
@@ -77,6 +87,7 @@ happy-oyster · fps · 2026-10-28 · fal.ai/happy-oyster, fal learn page, happyo
 world-labs-atlas · interactive · 2026-10-28 · worldlabs.ai/blog/atlas: camera-controlled generation/reconstruction, no real-time interaction claim (World Labs' real-time model is RTFM)
 world-labs-atlas · fps · 2026-10-28 · worldlabs.ai/blog/atlas: no frame rate stated
 spaitial-echo-2 · maxResolution · 2026-10-28 · spaitial.ai Echo-2 blog + docs.spaitial.ai (models, llm-skills): Standard vs HQ "higher-resolution worlds", no resolution or splat count
+world-labs-atlas · apiIds · 2026-12-07 · docs.atlas.worldlabs.ai: task endpoints (e.g. images2PosedRGBD), no model id
 
 ## harnesses
 
@@ -92,6 +103,7 @@ minimax-mavis · links.docs · 2026-10-28 · agent.minimax.io, minimax.io, platf
 minimax-mavis · pricing.plan · 2026-10-28 · agent.minimax.io/pricing, platform.minimax.io Token Plan: $22/$55/$132 vs $20/$50/$120 conflict persists; older terms page lists Basic/Pro/Ultra
 qwen-task-assistant · links.docs · 2026-10-28 · qwen.ai, alibabagroup.com, alibabacloud.com: press release only, no help page
 lovable · pricing.plan · 2026-10-28 · lovable.dev FAQ/billing: credits (Pro 100/mo) but no dollar price in excerpts; $25 only on third-party guides
+stitch-loop · pricing.plan, links.docs · 2026-12-07 · blog.google Stitch Loop post: waitlist only, no price or docs page linked
 
 ## features
 
@@ -109,6 +121,10 @@ meta-muse · plans · 2026-11-19 · meta.com Muse subscriptions help page (reade
 claude-ship · modelIds · 2026-11-24 · claude.com introducing-claude-ship article, claude.com product page, code.claude.com claude-ship, approvals and ship-command docs: no model named
 gemini-computer-use-mac · modelIds · 2026-11-24 · blog.google computer-use-mac post, gemini.google release notes (newest entry 2026-11-17): no model named
 gemini-computer-use-mac · links.docs · 2026-11-24 · support.google.com/gemini 17011627 (Mac app, no computer-use section) and search for a help article: none found
+muse-charm · links.docs, plans, modelIds · 2026-12-07 · about.fb.com launch post: no help page, plan or model named
+google-pillowfort · links.docs, plans, modelIds · 2026-12-07 · blog.google post: "Gemini 4 model family", no version, plans or docs
+claude-apple-watch · modelIds · 2026-12-07 · claude.com changelog entry, support.claude.com 18637277: no model named
+openai-healthcare-model-configurations · plans · 2026-12-07 · API changelog, help article 20001656: API organizations, no plan names
 
 ## voice-models
 
@@ -138,3 +154,6 @@ lfm3-audio-2b · pricing.perMinuteUsd · 2026-11-06 · API console linked, no pr
 mai-realtime-1 · languages, voices · 2026-11-19 · microsoft.ai blog, model page, MAI Labs: not stated; 17 languages / 2 voices only in TestingCatalog leak
 mai-realtime-1 · apiIds, links.docs · 2026-11-19 · blog + model page give no model id or docs; no learn.microsoft.com page found
 mai-realtime-1 · scores.aaBigBenchAudio · 2026-11-19 · not on AA speech-to-speech; model page tile shows 0% placeholder
+gpt-live-1-1 · toolCalling, apiIds · 2026-12-07 · resolved: developers.openai.com gpt-live-1.1 model page → filled; languages and voices still not listed there
+qwen-audio-3-1-live · languages, voices · 2026-12-07 · Model Studio model page and Qwen-Audio-Live guide: default voice yunshu, no language or voice count
+qwen-audio-3-1-live · scores.aaBigBenchAudio · 2026-12-07 · AA speech-to-speech page: not listed

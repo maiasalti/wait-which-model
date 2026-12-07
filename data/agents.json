@@ -1,5 +1,36 @@
 [
   {
+    "id": "stitch-loop",
+    "name": "Stitch Loop",
+    "company": "google",
+    "releaseDate": "2026-11-18",
+    "notable": true,
+    "description": "A Google Labs experiment: a long-running product agent that connects to a codebase and live metrics, suggests improvements to shipped software, writes the code in a cloud sandbox and opens GitHub pull requests.",
+    "strengths": [
+      "Default loops for security, latency and accessibility, plus custom loops",
+      "Security loop pairs Gemini 4 Carbon with Google DeepMind's CodeMender",
+      "Nothing merges without the user's review"
+    ],
+    "weaknesses": [
+      "Waitlist only",
+      "No pricing or usage limits published"
+    ],
+    "links": {
+      "official": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
+      "docs": null
+    },
+    "domain": "coding",
+    "underlyingModels": [
+      "gemini-4-carbon"
+    ],
+    "access": "waitlist",
+    "pricing": {
+      "plan": null,
+      "notes": "No price published. Waitlist open globally, with priority for eligible Google AI Ultra users."
+    },
+    "notes": "Notable: frontier-lab developer (Google). Announcement dated 2026-11-18. Google names Gemini 4 Carbon for the security loop only; the models behind the other loops aren't stated."
+  },
+  {
     "id": "claude-duet",
     "name": "Claude Duet",
     "company": "anthropic",
@@ -102,8 +133,8 @@
       "Keeps working after the user logs off; message it from ChatGPT mobile, desktop or browser"
     ],
     "weaknesses": [
-      "Pro tiers only (from $100/mo) for individuals; excluded from EEA, UK and Switzerland on Pro",
-      "Gradual rollout; Enterprise off by default until an admin enables it"
+      "Daily limit on dot work for Plus users",
+      "Not available to workspaces with UAE data or inference residency"
     ],
     "links": {
       "official": "https://openai.com/index/introducing-dots/",
@@ -115,10 +146,10 @@
     ],
     "access": "ga",
     "pricing": {
-      "plan": "Pro from $100/mo",
-      "notes": "Available on Pro 100/200/500 (18+, outside EEA/UK/CH), Business Premium, and Enterprise (admin-enabled). Rolling out gradually to eligible accounts."
+      "plan": "Included with ChatGPT Plus and up",
+      "notes": "Plus and Pro (18+, supported regions, including the EEA, UK and Switzerland since 2026-12-02), Business Standard and Premium, and eligible Enterprise, Edu and Healthcare workspaces. Plus is rolling out gradually. Enterprise usage has no fee through 2027-01-13."
     },
-    "notes": "Notable: frontier-lab developer (OpenAI). Announced at DevDay 2026 on 2026-09-29 (date from openai.com search snippet; openai.com returned 403 to direct fetch, details confirmed on learn.chatgpt.com/docs/dots). OpenAI newsroom also lists 'Introducing dots' under Oct 7, 2026 — purpose of the second listing not determined. Access set to 'ga' because Pro rollout is not labelled beta; Enterprise is described as beta in search snippets."
+    "notes": "Notable: frontier-lab developer (OpenAI). Announced at DevDay 2026 on 2026-09-29 (date from openai.com search snippet; openai.com returned 403 to direct fetch, details confirmed on learn.chatgpt.com/docs/dots). OpenAI newsroom also lists 'Introducing dots' under Oct 7, 2026 — purpose of the second listing not determined. Access set to 'ga' because Pro rollout is not labelled beta; Enterprise is described as beta in search snippets. Extended to Plus, and to Pro in the EEA, UK and Switzerland, on 2026-12-02 (ChatGPT release notes)."
   },
   {
     "id": "manus",
@@ -163,7 +194,7 @@
       "Free for most use, per Meta"
     ],
     "weaknesses": [
-      "Limited regions: US, Canada, Japan and Singapore",
+      "Not available in every country",
       "Meta states the architecture does not prevent Meta from accessing data when necessary to operate the service"
     ],
     "links": {
@@ -177,7 +208,7 @@
       "plan": "Free; Power $20/mo",
       "notes": "Free with a usage limit; Power $20/mo (500M Muse tokens/week) and Maximum $100/mo (3B Muse tokens/week), per Meta's 'About Muse subscriptions' help page, which says Muse and its subscriptions are in limited testing and not available in all locations."
     },
-    "notes": "Notable: frontier-lab developer (Meta). Meta says Muse runs on 'Muse Spark' without a version number, so it is not mapped to a specific muse-spark-1-x id. Meta's 2026-10-12 Muse Wonder post says Muse Wonder 'will soon power experiences in Muse', rolling out first to subscribers — once confirmed live, muse-wonder could be added. Announcement updated 2026-09-30. Separate from the July 2026 Meta AI app task features (Muse Spark 1.1). Launched in the US and Canada; Japan 2026-10-23 (first market outside North America, with Mercari, Money Forward ME and Ticket Pia connectors) and Singapore 2026-10-28 (Shopee, Grab, Singapore Airlines and others)."
+    "notes": "Notable: frontier-lab developer (Meta). Meta says Muse runs on 'Muse Spark' without a version number, so it is not mapped to a specific muse-spark-1-x id. Meta's 2026-10-12 Muse Wonder post says Muse Wonder 'will soon power experiences in Muse', rolling out first to subscribers — once confirmed live, muse-wonder could be added. Announcement updated 2026-09-30. Separate from the July 2026 Meta AI app task features (Muse Spark 1.1). Launched in the US and Canada; Japan 2026-10-23 (first market outside North America, with Mercari, Money Forward ME and Ticket Pia connectors) and Singapore 2026-10-28 (Shopee, Grab, Singapore Airlines and others). Australia 2026-11-17 and the UK 2026-11-23 (Meta newsroom)."
   },
   {
     "id": "grok-bot",
