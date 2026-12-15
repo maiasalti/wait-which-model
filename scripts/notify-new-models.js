@@ -7,26 +7,23 @@
  *    BEFORE_SHA=2c55e20 AFTER_SHA=b6f2a4e node scripts/notify-new-models.js --dry-run
  *
  *  Announce specific models by hand (e.g. re-announce after a failed run);
- *  this bypasses the digest queue and cooldown:
+ *  this bypasses the digest queue and the weekly limit:
  *    MODEL_IDS=claude-fable-5-1,gemini-3-8-flash AFTER_SHA=origin/main node scripts/notify-new-models.js --dry-run
  *
- *  Cooldown: a merge inside NOTIFY_COOLDOWN_HOURS (default 20) of the last
- *  email (per Resend's broadcast history) sends nothing; the daily scheduled
- *  run then announces everything added since that email as one digest.
+ *  Weekly limit: at most one email per calendar week (Monday–Sunday, UTC, per
+ *  Resend's broadcast history). A merge in a week that already had an email
+ *  sends nothing; the first daily scheduled run of the next week announces
+ *  everything added since that email as one digest.
  *  Backfills merged with "[skip notify]" in the merge commit are never announced.
  */
 const { execFileSync } = require("child_process");
-const { newModelIds, isUsableSha, parseModelIds, buildEmail, cooldownActive, lastBroadcastSentAt } = require("./lib/notify.js");
+const { newModelIds, isUsableSha, parseModelIds, buildEmail, sentThisWeek, lastBroadcastSentAt } = require("./lib/notify.js");
 
 const DRY_RUN = process.argv.includes("--dry-run");
 const SITE_URL = (process.env.SITE_URL || "https://www.waitwhichmodel.fyi").replace(/\/$/, "");
 const FROM = process.env.NOTIFY_FROM || "Wait Which Model? <notify@waitwhichmodel.fyi>";
 const POLL_TIMEOUT_MS = Number(process.env.POLL_TIMEOUT_MS || 10 * 60_000);
 const POLL_INTERVAL_MS = Number(process.env.POLL_INTERVAL_MS || 20_000);
-// Merges that land within this window of the last email are not sent; the
-// daily scheduled run then announces everything added since that email as one
-// digest. Keeps a burst of separate PR merges from turning into a burst of emails.
-const COOLDOWN_MS = Number(process.env.NOTIFY_COOLDOWN_HOURS || 20) * 3600_000;
 
 const log = (...a) => console.log("[notify]", ...a);
 
@@ -139,7 +136,7 @@ async function main() {
   let ids;
   let lastSentAt;
   if (manual) {
-    // A human asked for exactly this email: no cooldown, no digest.
+    // A human asked for exactly this email: no weekly limit, no digest.
     for (const id of manualIds) {
       if (!after.some((m) => m.id === id)) throw new Error(`MODEL_IDS: unknown model id ${id}`);
     }
@@ -162,7 +159,7 @@ async function main() {
       });
     }
   } else {
-    // No Resend key (local dry run): plain push diff, no cooldown.
+    // No Resend key (local dry run): plain push diff, no weekly limit.
     if (!isUsableSha(BEFORE_SHA) || !shaExists(BEFORE_SHA)) {
       log(`no usable before-commit (${BEFORE_SHA || "unset"}) and no RESEND_API_KEY; nothing to diff`);
       return;
@@ -176,8 +173,8 @@ async function main() {
   }
   log("to announce:", ids.join(", "));
 
-  if (!manual && cooldownActive(lastSentAt, Date.now(), COOLDOWN_MS)) {
-    log(`last email went out at ${lastSentAt}, inside the ${COOLDOWN_MS / 3600_000}h cooldown; the daily scheduled run will send these as one digest`);
+  if (!manual && sentThisWeek(lastSentAt, Date.now())) {
+    log(`last email went out at ${lastSentAt}, already this week (Mon–Sun UTC); next week's first scheduled run will send these as one digest`);
     return;
   }
 

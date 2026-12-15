@@ -1,5 +1,802 @@
 [
   {
+    "id": "2026-12-15-openai-federal-ai-agency",
+    "date": "2026-12-15",
+    "title": "OpenAI pitches Washington on a new federal AI agency with a companion international body",
+    "summary": "Sam Altman and Greg Brockman were in Washington to put the proposal to Congress and the Trump administration, Axios reported. As described by OpenAI's Chris Lehane, the agency could set capability limits, inspect how the most powerful systems are built and require companies to deal with risks before advancing, with a mandate to protect people from serious AI harms while letting people everywhere benefit from AI. OpenAI has not published the proposal as a document and said it will work with California and other states while federal action is pending.",
+    "category": "policy",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "Axios",
+    "sourceUrl": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+  },
+  {
+    "id": "2026-12-15-nvidia-pauses-china-chips",
+    "date": "2026-12-15",
+    "title": "Nvidia reportedly halts China sales of four AI chips that US export rules still allow",
+    "summary": "Reuters reported, citing unnamed sources, that Nvidia will suspend sales in China of four chips used to run AI models and train smaller ones, including the L20, RTX Pro 5000 and RTX Pro 6000D, even though current US export controls permit them. It also cancelled plans to ship small numbers of the new RTX Pro 5500 in December, whose computing power would have exceeded export limits; ByteDance, Alibaba and Tencent had together set aside more than $35 billion for those cards. The move comes amid investigations into alleged diversion of advanced Nvidia chips to China. Nvidia did not immediately comment.",
+    "category": "policy",
+    "companies": [
+      "nvidia",
+      "bytedance",
+      "alibaba",
+      "tencent"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+  },
+  {
+    "id": "2026-12-15-cma-whatsapp-ai-agents",
+    "date": "2026-12-15",
+    "title": "UK competition regulator orders Meta to let rival AI agents back onto WhatsApp",
+    "summary": "The Competition and Markets Authority ordered Meta, as an interim measure while its competition investigation continues, to allow third-party AI agents on WhatsApp. A day earlier Meta had started enforcing a policy that bars companies from serving general-purpose chatbots through the WhatsApp Business API, cutting off assistants such as Instinct, Luzia, Zapia and Twin; Meta's own Muse assistant is not affected because it doesn't use that API. CMA chief executive Sarah Cardell said Meta 'may be preventing consumers from accessing competing AI agents through WhatsApp'. Meta said there was 'no reason' for the intervention.",
+    "category": "policy",
+    "companies": [
+      "meta",
+      "UK Competition and Markets Authority"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+  },
+  {
+    "id": "2026-12-14-alpoge-41-proofs-verified",
+    "date": "2026-12-14",
+    "title": "MIT mathematician says he has verified all 41 Lean proofs from Anthropic's Levent Alpöge",
+    "summary": "Alpöge, a mathematician at Anthropic, had claimed earlier in December that he and an unnamed colleague used an internal version of Claude to settle a list of major open problems in number theory, at first sharing only the statements in Lean. After OpenAI posted overlapping results with full Lean proofs on December 12, Alpöge sent his proof files to MIT's Andrew Sutherland, who posted them with his checks and said 'I have now verified all 41.' The verification covers the Lean files; human review of what the results mean is still ahead, and Harvard's Lauren Williams likened the labs' race to 'two teenage boys trying to one-up each other'.",
+    "category": "research",
+    "companies": [
+      "anthropic",
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "Scientific American",
+    "sourceUrl": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/"
+  },
+  {
+    "id": "2026-12-14-perplexity-35b-valuation",
+    "date": "2026-12-14",
+    "title": "Perplexity raises money at a $35 billion valuation with Nvidia participating",
+    "summary": "CEO Aravind Srinivas announced the round on LinkedIn without giving its size, saying it had substantial backing from Nvidia. The valuation is up from $20 billion at Perplexity's previous $200 million round in September 2025. Srinivas said enterprise now makes up 48% of revenue, 52 of the Fortune 100 are customers, Perplexity has processed more than 1 quadrillion tokens so far this year, and 74% of tokens go to agent tasks.",
+    "category": "company",
+    "companies": [
+      "perplexity",
+      "nvidia"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+    "id": "2026-12-14-claude-design-built-in",
+    "date": "2026-12-14",
+    "title": "Anthropic folds Claude Design into Claude and closes its standalone site",
+    "summary": "Designs can now be started from any Claude chat, from Claude Code or from the Artifacts page, and open on a full canvas, on every plan from Free to Enterprise. The separate claude.ai/design site closed the same day and now redirects to Claude; existing projects can be moved or downloaded before deletion, but chats and comments from the old site don't transfer.",
+    "category": "release",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "claude-design"
+      }
+    ],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://claude.com/changelog/claude-design-built-into-claude"
+  },
+  {
+    "id": "2026-12-14-claude-home-screen-widgets",
+    "date": "2026-12-14",
+    "title": "Claude can now build personal home-screen widgets on iPhone, iPad and Android",
+    "summary": "In beta for Pro, Max and Ultra subscribers, users can ask Claude in a chat to make a home-screen widget, a small app that runs on the device without going through an app store. With permission, a widget can use a connected app or websites to ask Claude questions even when the Claude app is closed; each question counts toward usage limits. It needs iOS or iPadOS 26.4 or later, or Android 12 or later.",
+    "category": "release",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://claude.com/changelog/home-screen-widgets-from-claude"
+  },
+  {
+    "id": "2026-12-14-claude-auto-router",
+    "date": "2026-12-14",
+    "title": "Anthropic opens Auto, a model router for Claude Enterprise, in beta",
+    "summary": "Admins at eligible Claude Enterprise organisations can turn on Auto, which reads the first message of each new chat and picks Claude Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus an effort level. It can be made the default for the whole organisation or for chosen roles, overriding existing model and effort limits on those three models, and members can still switch models at any time. Each chat is billed at the standard rate of the model Auto picks, with no router charge; Anthropic says the cost effect varies by organisation. Not every Enterprise organisation qualifies.",
+    "category": "release",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5",
+      "claude-opus-5-5"
+    ],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://claude.com/changelog/auto-model-router-beta"
+  },
+  {
+    "id": "2026-12-14-new-gemini-agent",
+    "date": "2026-12-14",
+    "title": "Google relaunches its consumer Gemini agent in a new Agent tab, free in four countries",
+    "summary": "The redesigned agent, Google's third consumer agent overhaul in seven months after Spark and Tasks, runs as one ongoing conversation in a new Agent tab. It sends a morning summary of priorities and conflicts, flags unpaid invoices and double bookings, drafts Gmail replies, signs into sites through Google Password Manager, watches for deals and checks out with Google Pay (US only), and calls businesses for quotes (US, Canada, Australia and New Zealand). It is free in the US, Canada, Australia and South Korea, with more countries early next year. Gemini Live also gained agentic features on the Gemini 4 Live model, globally except the UK and EEA. Google's Josh Woodward told CNBC the agent builds on Gemini 4 Hydrogen and Neon.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-4-hydrogen",
+      "gemini-4-neon"
+    ],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "gemini-spark"
+      }
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "id": "2026-12-14-openai-skydive",
+    "date": "2026-12-14",
+    "title": "OpenAI launches Skydive, real-time voice and text control of a Mac from ChatGPT",
+    "summary": "Skydive is a new mode in the ChatGPT desktop app for macOS that sees the screen, clicks, types and moves between apps while the user watches and redirects it by voice or text, and can draw overlays to guide the user. OpenAI says it is over 10 times faster than ChatGPT's existing computer use: responses are 17 times faster on the Default tier and 26 times faster on the Fastest tier than GPT-6.1 Terra on its Fast tier, and OSWorld 2.1 tasks take about 2 minutes instead of 11 at similar accuracy. It is available to all Pro users outside the EEA, UK and Switzerland and to Business Premium users globally; Windows support is coming. OpenAI credits the GPT-6 model family but does not name the model behind it.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/meet-skydive"
+  },
+  {
+    "id": "2026-12-14-deepseek-v4-1-flash-1214",
+    "date": "2026-12-14",
+    "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an agent-focused update with parallel tool calls",
+    "summary": "DeepSeek's December checkpoint of V4.1-Flash adds parallel tool calls and background computer use, replaces the October checkpoint behind the deepseek-flash API name at unchanged prices, and ships MIT weights on Hugging Face. DeepSeek reports Terminal-Bench 4.1 rising to 61.1 from 39.2, and Artificial Analysis scores it 41 on its Intelligence Index.",
+    "category": "release",
+    "companies": [
+      "deepseek"
+    ],
+    "modelIds": [
+      "deepseek-v4-1-flash-1214"
+    ],
+    "sourceName": "DeepSeek",
+    "sourceUrl": "https://api-docs.deepseek.com/news/news261214"
+  },
+  {
+    "id": "2026-12-13-amodei-60-minutes",
+    "date": "2026-12-13",
+    "title": "On 60 Minutes, Dario Amodei says some chip and software leaders don't grasp how unpredictable AI is",
+    "summary": "In a taped CBS interview aired on December 13, Anthropic's CEO said AI is 'a more complex and unpredictable technology' than earlier software and that leaders such as Nvidia's Jensen Huang and Meta's Mark Zuckerberg need a deep commitment to safety. He pointed to the five principles for AI legislation in his November 30 essay, including risk assessments for every commercially released model and outside evaluators, and said of President Trump's remark that superintelligence will be 'really super': 'I think it's a little too super.'",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "CNBC",
+    "sourceUrl": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+  },
+  {
+    "id": "2026-12-12-andon-mmm-bench",
+    "date": "2026-12-12",
+    "title": "Andon Labs' MMM-Bench: Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon all lose money running real businesses",
+    "summary": "Andon Labs gave each model five real businesses, one each in software, goods, marketplace, services and filings, with $1,000 apiece and about 77 hours (November 30 to December 3) with no human help beyond an operations desk. None of the 15 made a profit. Claude Fable 5.2 made 11 sales and $698 revenue but lost an average of $203 per business, partly on ad spend; GPT-6.2 Astra made no sales and lost $89 on average; Gemini 4 Neon made one $128 sale and lost $256 on average.",
+    "category": "benchmark",
+    "companies": [
+      "Andon Labs",
+      "anthropic",
+      "openai",
+      "google"
+    ],
+    "modelIds": [
+      "claude-fable-5-2",
+      "gpt-6-2-astra",
+      "gemini-4-neon"
+    ],
+    "sourceName": "Andon Labs",
+    "sourceUrl": "https://andonlabs.com/evals/mmm-bench"
+  },
+  {
+    "id": "2026-12-12-encode-former-safety-staff",
+    "date": "2026-12-12",
+    "title": "Former OpenAI and Anthropic safety staff join Encode to lobby for limits on their old employers",
+    "summary": "Gavin Weinberg, who resigned from Anthropic, and Jasmine Wang, a former OpenAI safety employee, joined the advocacy nonprofit Encode, while former OpenAI staffer Joshua Achiam is backing the AI Whistleblower Protection Act. Encode co-sponsors California's SB 27, which would let the state limit compute for frontier AI research including recursive self-improvement and impose a waiting period after changing a frontier model's weights before using it to advance frontier AI. TechCrunch reports that Claude's share of Anthropic's R&D work rose from about 1% when Weinberg joined in February to about 26% by August.",
+    "category": "policy",
+    "companies": [
+      "openai",
+      "anthropic",
+      "Encode"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+    "id": "2026-12-12-openai-november-targets-missed",
+    "date": "2026-12-12",
+    "title": "OpenAI missed most of its November revenue targets, enterprise by 42%, WSJ reports",
+    "summary": "According to the Wall Street Journal, enterprise product sales came in 42% below target in November and consumer subscriptions also fell short, with corporate sales growing about 1% month on month and consumer about 6%. Spending from key customers including GitHub, Jane Street and OpenRouter fell sharply. The report points to earlier price cuts and a weak reception for GPT-6.2; Sam Altman acknowledged 'there was stuff people didn't like about 6.2', and the company is counting on GPT-6.3 Astra to turn things around.",
+    "category": "company",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-6-2-astra",
+      "gpt-6-3-astra"
+    ],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+  },
+  {
+    "id": "2026-12-11-cowork-dispatch-retired",
+    "date": "2026-12-11",
+    "title": "Anthropic retires Dispatch in Claude Cowork",
+    "summary": "Dispatch messages can no longer be sent and scheduled tasks created in Dispatch no longer run on the user's computer. Anthropic points users to Cowork running in the cloud, which can be started and checked from web, desktop or mobile, or to Projects. Dispatch memory, chats and task lists don't move automatically but can be downloaded or copied into a private project for at least 30 days.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "claude-dispatch-computer-use"
+      }
+    ],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://claude.com/changelog/dispatch-is-now-retired"
+  },
+  {
+    "id": "2026-12-11-tom-brown-share-pledge",
+    "date": "2026-12-11",
+    "title": "Anthropic co-founder Tom Brown pledges a share each to nearly 20 million American children",
+    "summary": "Brown, Anthropic's chief compute officer, and his wife Michelle Valentine said they will give personal Anthropic shares to children born from 2022 through 2026 through Trump Accounts, the government-backed savings accounts. The nearly 20 million shares were worth about $2.4 billion at that day's price. Brown said it was 'just the start of our giving'; Anthropic's co-founders have pledged to give away 80% of their equity, which the IPO filing called voluntary and revocable.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "The San Francisco Standard",
+    "sourceUrl": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/"
+  },
+  {
+    "id": "2026-12-11-nspm-19-ai-cyber-defense",
+    "date": "2026-12-11",
+    "title": "Trump orders federal agencies to use AI to find and fix weaknesses in their own networks",
+    "summary": "National Security Presidential Memorandum 19 directs civilian agencies to use AI, where 'authorized, appropriate, and effective', to scan and assess their systems. Agencies have 30 days to list internet-facing systems, 90 days to assess their risks and 180 days to cover remaining systems, and a year to remove or replace outdated technology subject to funding. It also orders a 30-day review of how the government coordinates responses to major cyberattacks, updated for AI-enabled attacks, and asks regulators to offer civil-penalty relief to companies that promptly disclose and fix flaws.",
+    "category": "policy",
+    "companies": [
+      "The White House"
+    ],
+    "modelIds": [],
+    "sourceName": "Nextgov/FCW",
+    "sourceUrl": "https://nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749"
+  },
+  {
+    "id": "2026-12-11-clef-2",
+    "date": "2026-12-11",
+    "title": "Cloudflare releases Clef 2, its second-generation open-weight decision model",
+    "summary": "Clef 2 returns probabilities for allowed answers rather than generating text, is built on Qwen4-35B-A3B, and takes up to 32 images per request against Clef's four. It is on Workers AI at $0.24 per million input tokens with no output charge, with Apache 2.0 weights on Hugging Face; Cloudflare's own tests put it ahead of Clef on most of its decision benchmarks.",
+    "category": "release",
+    "companies": [
+      "cloudflare"
+    ],
+    "modelIds": [
+      "clef-2"
+    ],
+    "sourceName": "Cloudflare",
+    "sourceUrl": "https://developers.cloudflare.com/changelog/product/workers-ai/"
+  },
+  {
+    "id": "2026-12-10-anthropic-half-million-interviews",
+    "date": "2026-12-10",
+    "title": "Anthropic interviews 490,074 Claude users in 180 countries; safer AI is the top request",
+    "summary": "The Anthropic Institute ran the interviews with its Claude-based interviewer between September 29 and October 7 and released 187,098 transcripts. People in richer countries most often asked for safer AI and those in poorer countries for cheaper access, with 32% overall naming safer development as Anthropic's top priority and 27% better access. About 6% in high-income countries asked to slow or pause AI development. 76% of stories about AI's effect on respondents' own finances were positive, but 82% about its effect on people around them were negative; 74% of students said AI helped their learning against 14% of teachers. Respondents were self-selected Claude users.",
+    "category": "research",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+  },
+  {
+    "id": "2026-12-10-aisi-technical-best-practices",
+    "date": "2026-12-10",
+    "title": "UK AI Security Institute publishes its first technical best practices for frontier developers",
+    "summary": "AISI released three discussion drafts covering monitoring of frontier AI systems, transparency on AI R&D automation, and risk documentation for high-stakes activities such as large training runs. They ask developers to make testable safety claims backed by independently checked evidence, show harmful AI activity would be caught and stopped in time even if a system tried to evade detection, share measures of how fast capabilities and AI R&D automation are advancing, and name a senior person accountable before a high-stakes activity. Anthropic, Google DeepMind, Meta, OpenAI and METR commented on drafts, which AISI says does not imply endorsement.",
+    "category": "policy",
+    "companies": [
+      "UK AI Security Institute",
+      "anthropic",
+      "google",
+      "meta",
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "UK AI Security Institute",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+  },
+  {
+    "id": "2026-12-10-anthropic-risk-report-update",
+    "date": "2026-12-10",
+    "title": "Anthropic raises its misalignment risk rating and says AI R&D risk can no longer be called low",
+    "summary": "Updating its August Risk Report, Anthropic moved its rating of catastrophic risk from misalignment from 'very low' to 'low', citing not an incident but the much greater capability of Model 7, its current best internal model, which makes confidence harder. It changed the risk from automated AI research from 'low' to 'uncertain', saying models have made production-ready improvements end to end though AI R&D is not fully automated. Pretraining of its next frontier model is delayed to January and may slip further, the most capable models must now be trained and run on highly restricted clusters, and it is trialling a 14-day wait before using new frontier models for capabilities research.",
+    "category": "research",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+    "id": "2026-12-12-openai-math-manuscripts-erh",
+    "date": "2026-12-12",
+    "title": "OpenAI publishes 12 more AI-generated math manuscripts, including a proposed proof of the extended Riemann hypothesis",
+    "summary": "The roughly 150-page proposed proof leans on two other AI-generated papers of more than 200 and 100 pages. MIT's Andrew Sutherland checked OpenAI's Lean files with Claude Code and the extended Riemann hypothesis proof passed every test he ran, as did several versions of the abc conjecture; he notes this checks only the statements as written in Lean, not that they match the manuscripts' claims. Mathematician Abhishek Saha called the proof 'a psychedelic dream conjured up by a superhuman AI'. None of the papers is peer reviewed.",
+    "category": "research",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+  },
+  {
+    "id": "2026-12-12-codex-persistent-mode",
+    "date": "2026-12-12",
+    "title": "OpenAI details Codex's Persistent Mode, which keeps GPT-6.3 Astra working toward a goal without new prompts",
+    "summary": "The mode is off by default and is switched on in the ChatGPT desktop app's settings, or with /persistent or /goal. Codex keeps iterating on its own and can pause between checks without using tokens, but OpenAI warns some tasks use significantly more tokens and can hit usage limits sooner. In OpenAI's comparison clip the same task took about 25 minutes in Persistent Mode against seven in Ultra Mode.",
+    "category": "company",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-6-3-astra"
+    ],
+    "refs": [
+      {
+        "type": "feature",
+        "id": "codex-persistent-mode"
+      }
+    ],
+    "sourceName": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+  },
+  {
+    "id": "2026-12-11-gpt-6-3-astra",
+    "date": "2026-12-11",
+    "title": "OpenAI releases GPT-6.3 Astra, with audio and video understanding and a persistent mode",
+    "summary": "OpenAI's new flagship takes audio and video directly and adds a persistent mode that can work on one request for more than a day, in ChatGPT, Codex and the API at an unchanged $8/$40 per million tokens. OpenAI reports 67.3% on Terminal-Bench 4.1, and Artificial Analysis scores it 64 on its Intelligence Index, behind only Claude Fable 5.2. Sam Altman said it responds to complaints that GPT-6.2 Astra was hard to work with.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-6-3-astra"
+    ],
+    "sourceName": "OpenAI Developer Community",
+    "sourceUrl": "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732"
+  },
+  {
+    "id": "2026-12-10-gemini-transcribe-1",
+    "date": "2026-12-10",
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text models",
+    "summary": "The two transcription models are in the Gemini API and Google AI Studio. Gemini Transcribe 1 handles recordings of up to eight hours in 93 languages, and Gemini Transcribe Live 1 streams text in 88 languages for phone calls and voice agents. Google says both are more accurate than the Gemini 3.5 transcription models they follow, and they are also rolling out to the Gemini app and to YouTube's automatic captions.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+    "id": "2026-12-10-claude-duet-ga",
+    "date": "2026-12-10",
+    "title": "Anthropic opens Claude Duet to all Pro, Max, Ultra and Team subscribers, with no waitlist",
+    "summary": "Claude Duet, Anthropic's proactive agent app, left its research preview. It is available in more than 150 countries on iOS, Android, Mac and the web, but not yet in the European Economic Area, the UK or Switzerland; Enterprise customers can ask for a private beta. Duet now draws on more than 15,000 integrations, lets users watch and take over its cloud browser, and shares usage limits with Claude and Claude Code.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [
+      "claude-opus-5-5"
+    ],
+    "refs": [
+      {
+        "type": "agent",
+        "id": "claude-duet"
+      },
+      {
+        "type": "feature",
+        "id": "claude-duet"
+      }
+    ],
+    "sourceName": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+  },
+  {
+    "id": "2026-12-10-deepseek-ipo-250b",
+    "date": "2026-12-10",
+    "title": "DeepSeek reportedly targets a $250 billion valuation in a Shanghai IPO",
+    "summary": "DeepSeek has discussed a valuation of about $250 billion and aims to file listing documents around February 6, Reuters reported, citing two people familiar with the matter. That would be nearly three times the valuation of more than $90 billion in its October funding round. A debut on Shanghai's STAR Market could follow around mid-2027. The valuation and timetable could still change, and DeepSeek has not disclosed its financials.",
+    "category": "company",
+    "companies": [
+      "deepseek"
+    ],
+    "modelIds": [],
+    "sourceName": "Yahoo Finance (citing Reuters)",
+    "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/deepseek-reportedly-targets-250b-valuation-120213782.html"
+  },
+  {
+    "id": "2026-12-10-getty-stability-appeal",
+    "date": "2026-12-10",
+    "title": "UK Court of Appeal rules that Stability AI's model weights are not an infringing copy",
+    "summary": "The court unanimously rejected Getty Images' argument that importing Stable Diffusion's weights into the UK amounted to importing an infringing copy. It said those provisions generally cover physical objects, and that something which neither is nor contains a copy of a work cannot be an infringing copy. Getty had accepted an earlier finding that the model stores no copies of its photos. The judges said a case about a model that does store copyrighted works could turn out differently.",
+    "category": "policy",
+    "companies": [
+      "Stability AI",
+      "Getty Images"
+    ],
+    "modelIds": [],
+    "sourceName": "The Decoder",
+    "sourceUrl": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+  },
+  {
+    "id": "2026-12-10-alphafold-kinome",
+    "date": "2026-12-10",
+    "title": "Google DeepMind introduces AlphaFold Kinome, which predicts how cells' signalling enzymes act",
+    "summary": "Built on AlphaFold 3, the model predicts which kinases, the enzymes that switch proteins on and off, act on which sites. Google DeepMind and EMBL-EBI are releasing more than 150 million predictions across humans and five other species in the AlphaFold Database. In DeepMind's tests a known kinase typically appeared in the model's top 12 candidates for a site, against the top 33 for laboratory peptide screens.",
+    "category": "research",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+  },
+  {
+    "id": "2026-12-09-nanbeige4-3-3b",
+    "date": "2026-12-09",
+    "title": "Nanbeige releases a 3B open model that tops Artificial Analysis' index for its size",
+    "summary": "Nanbeige4.3-3B has a 524,288-token context window and Apache 2.0 weights, and was distilled from the lab's 33B model. Artificial Analysis scores it 15 on its Intelligence Index, the highest of any open-weights model under 20B total parameters, but notes it is very verbose, at 121K output tokens per task against a median of 66K. Nanbeige reports 68.57 on Terminal-Bench 2.1 and 67.85 on SWE-bench Pro.",
+    "category": "release",
+    "companies": [
+      "nanbeige"
+    ],
+    "modelIds": [
+      "nanbeige4-3-3b"
+    ],
+    "sourceName": "Artificial Analysis",
+    "sourceUrl": "https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters"
+  },
+  {
+    "id": "2026-12-09-ideogram-4-6-dev",
+    "date": "2026-12-09",
+    "title": "Ideogram releases open weights for Ideogram 4.6 Dev, a 9.3B image generation and editing model",
+    "summary": "The model generates and edits images at up to 4096x4096 in 12 steps, and compressed versions fit on a 24 GB GPU. The licence allows free commercial use for those with under $1 million in annual revenue; offering it as a hosted service needs a separate agreement. Ideogram says results differ from its hosted 4.6 model, whose Precise Edit feature uses systems that aren't part of the release.",
+    "category": "release",
+    "companies": [
+      "ideogram"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "ideogram-4-6-dev"
+      },
+      {
+        "type": "image-model",
+        "id": "ideogram-4-6"
+      }
+    ],
+    "sourceName": "Ideogram",
+    "sourceUrl": "https://ideogram.ai/models/4.6-dev/"
+  },
+  {
+    "id": "2026-12-09-flux-3-1-video",
+    "date": "2026-12-09",
+    "title": "Black Forest Labs launches FLUX 3.1 Video with up to eight references and built-in sound",
+    "summary": "The model makes 5 to 20 second clips at up to 4K from text, a start frame or up to eight image, video and audio references, and can edit existing video. List prices start at $0.10 per second in fast mode and $0.12 in quality mode, halved until December 23. It lacks the clip extension and keyframes of FLUX 3 Video.",
+    "category": "release",
+    "companies": [
+      "black-forest-labs"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "flux-3-1-video"
+      }
+    ],
+    "sourceName": "Black Forest Labs",
+    "sourceUrl": "https://bfl.ai/blog/flux-3-1-video"
+  },
+  {
+    "id": "2026-12-09-agnes-video-3-0-preview",
+    "date": "2026-12-09",
+    "title": "Agnes Video 3.0 Preview takes first place on Artificial Analysis' text-to-video board",
+    "summary": "Sapiens AI's preview model scores 1176, narrowly ahead of Utopai X at 1173 and Wan 3.0 at 1171, a gap within the margin of error. It is text-to-video only, at 1080p, and lists at $0.08 per second.",
+    "category": "release",
+    "companies": [
+      "sapiens-ai"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "agnes-video-3-0-preview"
+      }
+    ],
+    "sourceName": "Artificial Analysis",
+    "sourceUrl": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+  },
+  {
+    "id": "2026-12-09-reflection-robotics-rm-1",
+    "date": "2026-12-09",
+    "title": "Reflection Robotics unveils RM-1, a model that controls robot arms for electronics assembly",
+    "summary": "The startup says RM-1 reaches sub-millimetre precision with the help of a custom camera, and that it is working with several large manufacturers. Its founders are Arsalan Mousavian, Clemens Eppner and Christopher Xie, and it raised a $12 million seed round in July co-led by Cota Capital and Fusion Fund. It is unrelated to the AI lab Reflection AI.",
+    "category": "release",
+    "companies": [
+      "Reflection Robotics"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+  },
+  {
+    "id": "2026-12-09-bytedance-seed-liang-rubo",
+    "date": "2026-12-09",
+    "title": "ByteDance CEO Liang Rubo takes direct charge of the Seed AI model unit",
+    "summary": "Senior AI researchers including Wu Yonghui, Xiang Liang, Shi Guang and Zhu Wenjia will report to Liang under a restructuring that also pools product strategy, engineering and recommendation algorithms across Douyin, TikTok, Toutiao and other platforms. In an internal email, Liang said ByteDance needs stronger shared technical capabilities as AI development accelerates.",
+    "category": "company",
+    "companies": [
+      "bytedance"
+    ],
+    "modelIds": [],
+    "sourceName": "TechNode",
+    "sourceUrl": "https://technode.com/2026/12/09/bytedance-ceo-liang-rubo-takes-charge-of-ai-models-in-major-restructuring/"
+  },
+  {
+    "id": "2026-12-09-google-gemini-minis",
+    "date": "2026-12-09",
+    "title": "Google adds Gemini Minis, character-style assistants that work alongside people in Workspace",
+    "summary": "Minis are subagents that take on tasks across Google's apps and come in personal and team versions. Google says they can have their own email address and Drive account, and that personal ones use only the data a user grants. The same update lets users pick which AI model handles each step of a job, or leave the choice to Gemini.",
+    "category": "company",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+  },
+  {
+    "id": "2026-12-09-hawley-data-center-moratorium",
+    "date": "2026-12-09",
+    "title": "Senator Josh Hawley introduces a bill to pause AI data center construction for a year",
+    "summary": "The Moratorium on AI Data Centers Act would halt construction and upgrades unless a project meets five requirements, including covering all its utility costs, disclosing financial incentives and taking community input. TechCrunch calls it the first such bill from a Republican.",
+    "category": "policy",
+    "companies": [
+      "US Senate"
+    ],
+    "modelIds": [],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+  },
+  {
+    "id": "2026-12-09-openai-water-electricity",
+    "date": "2026-12-09",
+    "title": "OpenAI publishes its estimate of the water and electricity behind a ChatGPT or Codex query",
+    "summary": "Using requests and data center records from July 2026, OpenAI puts the median query at 0.33 watt-hours, about as much as a TV uses in 15 seconds. It says averages are much higher because a small share of long, demanding jobs uses far more power. OpenAI believes it is the first industry study to count both the water used at data centers and the water used to generate their electricity.",
+    "category": "research",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+    "id": "2026-12-08-muse-ember-1-1",
+    "date": "2026-12-08",
+    "title": "Meta releases Muse Ember 1.1, a cheaper and stronger version of its small model",
+    "summary": "Muse Ember 1.1 costs $0.07 per million input tokens and $0.35 per million output, 30% less than the first Muse Ember four weeks earlier, and is free through December 15. Artificial Analysis scores it 41 on its Intelligence Index, up from 36, at about $0.08 per task. It also found a higher hallucination rate, 24.2% against 17.4%.",
+    "category": "release",
+    "companies": [
+      "meta"
+    ],
+    "modelIds": [
+      "muse-ember-1-1",
+      "muse-ember"
+    ],
+    "sourceName": "Meta",
+    "sourceUrl": "https://research.meta.ai/blog/muse-ember-1.1"
+  },
+  {
+    "id": "2026-12-08-nano-banana-3",
+    "date": "2026-12-08",
+    "title": "Google releases Nano Banana 3, an image model with 8K output and editable layers",
+    "summary": "The model generates and edits images at up to 8192x8192, supports transparent backgrounds, and can split an image into separate layers. It costs $0.0336 per 1K image and $0.3402 at 8K through the Gemini API. It ranks fifth on Artificial Analysis' text-to-image leaderboard.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "image-model",
+        "id": "gemini-nano-banana-3"
+      }
+    ],
+    "sourceName": "Google DeepMind",
+    "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+    "id": "2026-12-08-aisi-kimi-k3-1-pro-cyber",
+    "date": "2026-12-08",
+    "title": "UK AI Security Institute finds open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyberattack tests",
+    "summary": "Kimi K3.1 Pro is the first open-weight model to reach that level on the institute's new simulated networks. It completed one full attack in 3 of 10 attempts against 2 of 10 for Mythos 5, and neither finished the hardest network. Kimi refused none of the tasks; Mythos 5 was tested with its system-level safeguards switched off. The institute says the gap between open and closed models has broadly held at 4 to 7 months.",
+    "category": "benchmark",
+    "companies": [
+      "moonshot",
+      "anthropic",
+      "UK AI Security Institute"
+    ],
+    "modelIds": [
+      "kimi-k3-1-pro",
+      "claude-mythos-5"
+    ],
+    "sourceName": "AI Security Institute",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+  },
+  {
+    "id": "2026-12-08-anthropic-cryptography-safeguards",
+    "date": "2026-12-08",
+    "title": "Anthropic blocks Claude from research into breaking widely used encryption",
+    "summary": "The safeguards apply to all users of Mythos 5.2, Opus 5.5 and Fable 5.2, including vetted professionals in its Cyber Verification Program. They cover attacks on today's standard algorithms, their post-quantum replacements and secure communication protocols. Anthropic says some harmless mathematical work may be blocked too and that it is working to reduce this.",
+    "category": "policy",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [
+      "claude-mythos-5-2",
+      "claude-opus-5-5",
+      "claude-fable-5-2"
+    ],
+    "sourceName": "TechCrunch",
+    "sourceUrl": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  {
+    "id": "2026-12-08-microsoft-safe-frontier-law",
+    "date": "2026-12-08",
+    "title": "Microsoft calls for governments to set legal limits on frontier AI development in 2027",
+    "summary": "Microsoft AI published a report asking governments to define a 'safe frontier' in law, with auditable measures of how fast models advance. It backs a cap on perplexity, a measure of how well a pretrained model predicts text, and wants higher-risk autonomous AI development paused when safeguards or monitoring are insufficient.",
+    "category": "policy",
+    "companies": [
+      "microsoft"
+    ],
+    "modelIds": [],
+    "sourceName": "Microsoft AI",
+    "sourceUrl": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
+  },
+  {
+    "id": "2026-12-07-happywan",
+    "date": "2026-12-07",
+    "title": "Alibaba launches HappyWan, a video model that makes 45-second clips in one pass",
+    "summary": "HappyWan generates 2 to 45 seconds of video with sound at up to 1080p, takes up to 70 references, and can edit or extend existing clips. It costs $0.05 to $0.20 per second on Alibaba Cloud in Singapore, and a faster Prime version costs up to $0.28. The weights are not public.",
+    "category": "release",
+    "companies": [
+      "alibaba"
+    ],
+    "modelIds": [],
+    "refs": [
+      {
+        "type": "video-model",
+        "id": "happywan"
+      },
+      {
+        "type": "video-model",
+        "id": "happywan-prime"
+      }
+    ],
+    "sourceName": "Alibaba Cloud",
+    "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/happywan"
+  },
+  {
+    "id": "2026-12-07-subq-snap-1-3",
+    "date": "2026-12-07",
+    "title": "Subquadratic's SubQ Snap 1.3 takes first place on Artificial Analysis' Decision Index",
+    "summary": "Decision models return yes/no, choice and score answers with probabilities instead of text. Snap 1.3 scores 77, one point ahead of Liquid's d1.3-ultra and Bison 31B. It accepts up to 384K tokens, 2,500 options and 256 questions per call, at $0.04 per million text input tokens, and is free through December 13.",
+    "category": "release",
+    "companies": [
+      "subquadratic"
+    ],
+    "modelIds": [
+      "subq-snap-1-3"
+    ],
+    "sourceName": "Subquadratic",
+    "sourceUrl": "https://subq.ai/subq-snap-1-3"
+  },
+  {
+    "id": "2026-12-07-github-copilot-fusion-ga",
+    "date": "2026-12-07",
+    "title": "GitHub makes Copilot Fusion, which picks the model for each coding step, generally available",
+    "summary": "Copilot Fusion chooses the models, workflow and reasoning effort for every turn of a coding task, and is on all Copilot plans. GitHub says its Max level ranks first on Artificial Analysis' Coding Agent Index at about a third of the cost per task of Claude Code with Claude Opus 5.5.",
+    "category": "company",
+    "companies": [
+      "microsoft",
+      "GitHub"
+    ],
+    "modelIds": [
+      "claude-opus-5-5"
+    ],
+    "sourceName": "GitHub",
+    "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
+    "id": "2026-12-07-nyt-sues-spacexsi-grok",
+    "date": "2026-12-07",
+    "title": "The New York Times sues SpaceX's AI unit over Grok's training data",
+    "summary": "The suit, filed in federal court in Northern California, alleges that SpaceXSI trained Grok on millions of Times articles without permission and that Grok can reproduce passages from them. The Times seeks billions of dollars in damages and the destruction of Grok models and datasets that contain its work.",
+    "category": "policy",
+    "companies": [
+      "xai",
+      "The New York Times"
+    ],
+    "modelIds": [],
+    "sourceName": "Techstrong.ai",
+    "sourceUrl": "https://techstrong.ai/articles/new-york-times-sues-musks-spacexsi-for-copyright-infringement-over-grok/"
+  },
+  {
+    "id": "2026-12-07-california-assure-act",
+    "date": "2026-12-07",
+    "title": "California lawmakers open the session with bills to put outside evaluators inside frontier AI labs",
+    "summary": "Assemblymember Rebecca Bauer-Kahan's AB 1, the ASSURE Act, would require state-assigned evaluators inside companies building frontier models, testing for catastrophic risks before release, and reports of critical incidents within 24 hours instead of 15 days. A separate bill from Senator Josh Becker would let a state agency limit the computing power spent on AI research and development. Attorney General Rob Bonta supports AB 1.",
+    "category": "policy",
+    "companies": [
+      "State of California"
+    ],
+    "modelIds": [],
+    "sourceName": "FOX40",
+    "sourceUrl": "https://fox40.com/california/ai-regulations-rsi-pacing-california-bills/amp/"
+  },
+  {
+    "id": "2026-12-07-anthropic-stock-pause-comments",
+    "date": "2026-12-07",
+    "title": "Anthropic shares fall about 8% after Dario Amodei backs a conditional global pause in AI development",
+    "summary": "The drop ended a seven-day winning streak. Anthropic's CEO supported a coordinated pause only if China joined a verifiable international agreement, and rejected a unilateral stop by Anthropic or the US industry. Around 300 million restricted shares are expected to become tradable on December 15.",
+    "category": "company",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [],
+    "sourceName": "TradingView",
+    "sourceUrl": "https://www.tradingview.com/news/tradingview:5349f698c094b:0-ant-anthropic-stock-slides-8-as-ceo-calls-for-global-pause-in-ai-development/"
+  },
+  {
+    "id": "2026-12-02-subq-savant",
+    "date": "2026-12-02",
+    "title": "Subquadratic opens a public preview of SubQ Savant, a model with a 4-million-token context window",
+    "summary": "Savant is a reasoning model built to read whole codebases or document collections in one request, at $0.10 per million input tokens and $0.50 per million output regardless of length. Subquadratic reports 92.6% on the RULER retrieval test at 4 million tokens and 92.4 on GPQA Diamond; these are its own figures.",
+    "category": "release",
+    "companies": [
+      "subquadratic"
+    ],
+    "modelIds": [
+      "subq-savant-1-4"
+    ],
+    "sourceName": "Subquadratic",
+    "sourceUrl": "https://subq.ai/introducing-subq-savant"
+  },
+  {
     "id": "2026-12-07-sana-video-2-5",
     "date": "2026-12-07",
     "title": "NVIDIA releases SANA-Video 2.5, an open-weight 16B model that generates video with sound",
@@ -262,7 +1059,9 @@
     "companies": [
       "ai2"
     ],
-    "modelIds": [],
+    "modelIds": [
+      "molmo-3-8b"
+    ],
     "sourceName": "Ai2",
     "sourceUrl": "https://allenai.org/blog/molmo3"
   },

@@ -23,7 +23,16 @@
  *         into frontier or superseded; it needs a stats-filler pass before it
  *         can be judged at all, AND
  *      3. Composite score is within CAPABILITY_THRESHOLD of the best
- *         composite score among rankable candidates in its tier.
+ *         composite score among rankable candidates in its tier, AND
+ *      4. Independent sanity check: if the model has an Artificial Analysis
+ *         Intelligence Index (`aaIndex`), it must be at least AA_FLOOR of the
+ *         best aaIndex among in-window models in its tier. A model below that
+ *         floor is "superseded" and cannot set the tier's top composite. It
+ *         stays in the cohort that scales each benchmark: dropping it there
+ *         narrows the scale and pushes unrelated models below the bar.
+ *         Models with no aaIndex skip this check. (Added 2026-12-14: Nanbeige
+ *         4.3-3B cleared the composite bar on three self-reported scores while
+ *         AA put it at 15 against 37 for Claude Haiku 5.5.)
  *
  * Everything outside the recency window becomes "superseded" — age alone is
  * disqualifying regardless of data completeness. Models already "deprecated"
@@ -46,6 +55,7 @@ const {
 
 const RECENCY_MONTHS = 9;
 const CAPABILITY_THRESHOLD = 0.85; // must be within 15% of the tier's top composite score
+const AA_FLOOR = 0.5; // aaIndex must be at least half the tier's best aaIndex
 const MAJOR_LABS = ["openai", "anthropic", "google", "meta"];
 const MAJOR_LAB_RECENCY_MONTHS = 3;
 // Tiers the override applies to. Scoped to flagship because the reputational
@@ -111,23 +121,37 @@ function main() {
   for (const [tier, fullGroup] of byTier) {
     const group = fullGroup.filter((m) => !overridden.has(m.id));
     const candidates = group.filter((m) => monthsAgo(m.releaseDate, now) <= RECENCY_MONTHS);
+    // Best independent score among every in-window model in the tier,
+    // including ones the major-lab override already decided.
+    const aaScores = fullGroup
+      .filter((m) => m.aaIndex && monthsAgo(m.releaseDate, now) <= RECENCY_MONTHS)
+      .map((m) => m.aaIndex.score);
+    const aaBest = aaScores.length ? Math.max(...aaScores) : null;
+    const failsAa = (m) => aaBest != null && m.aaIndex != null && m.aaIndex.score < aaBest * AA_FLOOR;
     const rankable = candidates.filter((m) => isRankable(m));
 
     const composite = compositeScores(rankable);
 
-    const topScore = rankable.length ? Math.max(...rankable.map((m) => composite.get(m.id))) : 0;
+    // A model failing the AA check still sits in the cohort (so the benchmark
+    // scale is the same with or without the check) but cannot set the bar.
+    const barSetters = rankable.filter((m) => !failsAa(m));
+    const topScore = barSetters.length ? Math.max(...barSetters.map((m) => composite.get(m.id))) : 0;
 
     for (const m of group) {
       if (m.status === "deprecated") continue; // manual-only, never auto-touched
 
       const inWindow = monthsAgo(m.releaseDate, now) <= RECENCY_MONTHS;
       const isRankable = rankable.includes(m);
+      const aaFail = inWindow && failsAa(m) && countBenchmarks(m) >= MIN_BENCHMARKS;
 
       let decided;
       let reason;
       if (!inWindow) {
         decided = "superseded";
         reason = `released ${monthsAgo(m.releaseDate, now)}mo ago (> ${RECENCY_MONTHS}mo recency window)`;
+      } else if (aaFail) {
+        decided = "superseded";
+        reason = `Artificial Analysis index ${m.aaIndex.score} vs tier best ${aaBest} (need >= ${(aaBest * AA_FLOOR).toFixed(1)})`;
       } else if (!isRankable) {
         decided = "unknown";
         reason = `only ${countBenchmarks(m)}/${MIN_BENCHMARKS} required benchmarks — needs stats-filler pass before it can be ranked`;

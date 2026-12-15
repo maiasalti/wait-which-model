@@ -46,6 +46,13 @@ function checkData({ models, news, companies, reigns, directory = {} }) {
     // pages read these as objects; an unknown value is a null field inside, never a null object
     for (const k of ["pricing", "costPerTask", "speed", "benchmarks"])
       if (m[k] == null || typeof m[k] !== "object") err(`${k} must be an object on ${m.id}`);
+    // frontier-status.js compares aaIndex scores, so a bad shape would silently skip the check
+    if (!("aaIndex" in m)) err(`missing aaIndex on ${m.id}`);
+    else if (m.aaIndex !== null) {
+      const a = m.aaIndex;
+      if (typeof a.score !== "number" || !/^v\d/.test(a.version) || !/^\d{4}-\d{2}-\d{2}$/.test(a.checked))
+        err(`bad aaIndex on ${m.id}`);
+    }
   }
   const byId = new Map(models.map((m) => [m.id, m]));
   // Same walk as the old one-liner: follow predecessors until one repeats.

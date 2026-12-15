@@ -40,13 +40,21 @@ function lastBroadcastSentAt(broadcasts, segmentId) {
   return latest;
 }
 
-/** True while a broadcast went out less than `cooldownMs` ago. An unparsable
- *  or missing timestamp never blocks a send. */
-function cooldownActive(lastSentAt, nowMs, cooldownMs) {
+/** Start (ms) of the calendar week containing `ms`: Monday 00:00 UTC. */
+function weekStart(ms) {
+  const d = new Date(ms);
+  const sinceMonday = (d.getUTCDay() + 6) % 7; // Mon=0 … Sun=6
+  return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - sinceMonday);
+}
+
+/** True when a broadcast already went out in the current calendar week
+ *  (Monday–Sunday, UTC): subscribers get at most one email a week. An
+ *  unparsable or missing timestamp never blocks a send. */
+function sentThisWeek(lastSentAt, nowMs) {
   if (!lastSentAt) return false;
   const t = Date.parse(lastSentAt);
   if (Number.isNaN(t)) return false;
-  return nowMs - t < cooldownMs;
+  return t >= weekStart(nowMs);
 }
 
 const TIER_LABELS = { flagship: "Flagship", balanced: "Balanced", fast: "Fast" };
@@ -116,4 +124,4 @@ function buildEmail(models, companies, siteUrl) {
   return { subject, html, text };
 }
 
-module.exports = { newModelIds, isUsableSha, parseModelIds, buildEmail, escapeHtml, TIER_LABELS, cooldownActive, lastBroadcastSentAt };
+module.exports = { newModelIds, isUsableSha, parseModelIds, buildEmail, escapeHtml, TIER_LABELS, sentThisWeek, weekStart, lastBroadcastSentAt };

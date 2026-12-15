@@ -3,8 +3,10 @@
 # Daily automated sweep — see protocols/DAILY_SWEEP_PROTOCOL.md and
 # docs/superpowers/specs/2026-08-06-daily-sweep-design.md
 #
-# Researches new models, fills missing stats, checks data health, and opens a
-# PULL REQUEST. It never writes to main and never deploys.
+# Researches new models and news, fills missing stats, checks data health,
+# validates (integrity, tests, build), then PUSHES STRAIGHT TO MAIN. Pushing to
+# main deploys the site; subscriber emails are capped at one a week by the
+# notify workflow. Anything that fails validation stays on its branch.
 #
 # Run by launchd weekdays at 10:30 (com.waitwhichmodel.daily-sweep).
 # Run by hand any time with:  scripts/daily-sweep.sh --dry-run
@@ -155,7 +157,7 @@ ABSOLUTE RULES:
 
 When done, write a concise report to /tmp/sweep-report-$TODAY.md with: what changed per file, what
 you could NOT verify and what you searched, and any status or reign changes. That file becomes the
-pull request body, so write it for a human reviewer."
+body of the commit pushed to main, so write it for a human reading the history later."
 
 # ── Research, with a watchdog ────────────────────────────────────────────────
 "$CLAUDE" -p "$PROMPT" \
@@ -191,36 +193,40 @@ fi
 # It also means artefacts from the build below can never land in the commit.
 CHANGED="$(git status --porcelain | wc -l | tr -d ' ')"
 git add -A
-git commit -q -m "Daily sweep $TODAY ($JOBS)
+REPORT="/tmp/sweep-report-$TODAY.md"
+[ -f "$REPORT" ] || echo "Automated sweep. Jobs: $JOBS. (The run produced no report file.)" > "$REPORT"
+cp "$REPORT" "$REPO/logs/sweep-report-$TODAY.md" 2>/dev/null
+{ echo "Daily sweep $TODAY ($JOBS)"; echo; cat "$REPORT"; } > /tmp/sweep-commit-msg-$TODAY.txt
+git commit -q -F "/tmp/sweep-commit-msg-$TODAY.txt" || { log "FAIL  commit failed"; restore; exit 1; }
 
-Automated run — see the pull request body for what was found and what could
-not be verified. Every figure is researched from primary sources; unverifiable
-cells are left null and logged to the gap ledgers.
-" || { log "FAIL  commit failed"; restore; exit 1; }
-
-# ── Validate before asking for review ────────────────────────────────────────
+# ── Validate before publishing ───────────────────────────────────────────────
 FAILED=""
 node scripts/integrity.js > /tmp/sweep-integrity.log 2>&1 || FAILED="$FAILED integrity"
 npm test  > /tmp/sweep-test.log  2>&1 || FAILED="$FAILED tests"
 npm run build > /tmp/sweep-build.log 2>&1 || FAILED="$FAILED build"
 
 if [ -n "$FAILED" ]; then
-  log "FAIL  validation failed:$FAILED — no PR opened; work committed on $BRANCH for inspection"
+  log "FAIL  validation failed:$FAILED — nothing pushed; work committed on $BRANCH for inspection"
   restore
   exit 1
 fi
 
-# ── Push and open the PR ─────────────────────────────────────────────────────
-git push -q -u origin "$BRANCH" || { log "FAIL  push failed"; restore; exit 1; }
+# ── Push straight to main ────────────────────────────────────────────────────
+# The branch was cut from origin/main, so this is a fast-forward. If main moved
+# during the run, the push is rejected (never forced) and the work stays on the
+# branch for a by-hand merge.
+if ! git push -q origin "$BRANCH:main"; then
+  log "FAIL  push to main rejected (main moved during the run?) — work committed on $BRANCH"
+  restore
+  exit 1
+fi
 
-BODY="/tmp/sweep-report-$TODAY.md"
-[ -f "$BODY" ] || echo "Automated sweep. Jobs: $JOBS. (The run produced no report file.)" > "$BODY"
-{ echo; echo "---"; echo "Validation: integrity OK · tests OK · build OK"; echo "Jobs run: $JOBS"; } >> "$BODY"
-
-PR_URL="$(gh pr create --base main --head "$BRANCH" \
-  --title "Daily sweep $TODAY — $CHANGED file(s) changed" \
-  --body-file "$BODY" 2>&1 | tail -1)"
-
-log "ok    $CHANGED file(s) changed ($JOBS) — $PR_URL"
 restore
+# Bring the local main up to what was just pushed. --ff-only never rewrites
+# local commits; if it can't fast-forward, say so and leave it.
+git fetch --quiet origin main 2>/dev/null
+git merge --quiet --ff-only origin/main 2>/dev/null || log "warn  local $START_BRANCH could not fast-forward to origin/main"
+git branch -q -D "$BRANCH" 2>/dev/null
+
+log "ok    $CHANGED file(s) changed ($JOBS) — pushed to main $(git rev-parse --short origin/main)"
 exit 0

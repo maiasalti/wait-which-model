@@ -1,7 +1,7 @@
 // scripts/lib/notify.test.js
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { newModelIds, isUsableSha, parseModelIds, cooldownActive, lastBroadcastSentAt } = require("./notify.js");
+const { newModelIds, isUsableSha, parseModelIds, sentThisWeek, weekStart, lastBroadcastSentAt } = require("./notify.js");
 
 const mk = (...ids) => ids.map((id) => ({ id }));
 
@@ -128,11 +128,21 @@ test("lastBroadcastSentAt picks the newest sent broadcast and ignores drafts, ot
   assert.equal(lastBroadcastSentAt(undefined, "seg"), undefined);
 });
 
-test("cooldownActive is true only inside the window and never for a missing or bad timestamp", () => {
-  const h = 3600_000;
-  const now = Date.parse("2026-09-22T12:00:00Z");
-  assert.equal(cooldownActive("2026-09-22T00:00:00Z", now, 20 * h), true);
-  assert.equal(cooldownActive("2026-09-21T12:00:00Z", now, 20 * h), false);
-  assert.equal(cooldownActive(undefined, now, 20 * h), false);
-  assert.equal(cooldownActive("not a date", now, 20 * h), false);
+test("sentThisWeek blocks a second email in the same Monday–Sunday UTC week only", () => {
+  const wed = Date.parse("2026-12-16T12:00:00Z"); // a Wednesday
+  assert.equal(sentThisWeek("2026-12-14T00:00:00Z", wed), true); // Monday 00:00, same week
+  assert.equal(sentThisWeek("2026-12-15T09:00:00Z", wed), true);
+  assert.equal(sentThisWeek("2026-12-13T23:59:59Z", wed), false); // previous Sunday
+  const mon = Date.parse("2026-12-21T09:00:00Z"); // following Monday's digest run
+  assert.equal(sentThisWeek("2026-12-15T09:00:00Z", mon), false);
+  const sun = Date.parse("2026-12-20T23:00:00Z");
+  assert.equal(sentThisWeek("2026-12-14T09:00:00Z", sun), true);
+  assert.equal(sentThisWeek(undefined, wed), false);
+  assert.equal(sentThisWeek("not a date", wed), false);
 });
+
+test("weekStart is Monday 00:00 UTC, including on a Sunday", () => {
+  assert.equal(new Date(weekStart(Date.parse("2026-12-20T23:00:00Z"))).toISOString(), "2026-12-14T00:00:00.000Z");
+  assert.equal(new Date(weekStart(Date.parse("2026-12-14T00:00:00Z"))).toISOString(), "2026-12-14T00:00:00.000Z");
+});
+

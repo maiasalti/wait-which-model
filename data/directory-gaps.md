@@ -33,6 +33,8 @@ flux-3-1-image · scores.lmarenaImageElo · 2026-12-07 · arena.ai text-to-image
 nemotron-labs-image-30b-a3b · pricing.perImageUsd, maxResolution, links.docs · 2026-12-07 · Hugging Face model card: no hosted price, no stated maximum (multiples of 16 within the token budget), no separate docs linked
 nemotron-labs-image-30b-a3b · scores.aaImageArenaElo, scores.lmarenaImageElo · 2026-12-07 · Artificial Analysis text-to-image top 25 and arena.ai board (Nov 29 update): not listed
 kling-image-4-0 · scores.lmarenaImageElo · 2026-12-07 · arena.ai text-to-image board (Nov 29 update): not seen
+gemini-nano-banana-3, ideogram-4-6 · scores.lmarenaImageElo · 2026-12-11 · arena.ai board blocked by a bot check
+ideogram-4-6-dev · pricing.perImageUsd, scores.aaImageArenaElo, scores.lmarenaImageElo · 2026-12-11 · open weights with no hosted price; not on Artificial Analysis; arena.ai board blocked by a bot check
 
 ## video-models
 
@@ -63,6 +65,8 @@ skyreels-v4 · scores.lmarenaVideoElo · 2026-12-07 · resolved: arena.ai text-t
 sana-video-2-5 · pricing.perSecondUsd · 2026-12-07 · Hugging Face card, project page, GitHub: open weights, no hosted price
 sana-video-2-5 · scores.aaVideoArenaElo, scores.lmarenaVideoElo · 2026-12-07 · AA text-to-video top 25 and the 15 models shown on arena.ai (Dec 1 update): not listed
 magi-2 · scores.lmarenaVideoElo · 2026-12-07 · arena.ai text-to-video board (Dec 1 update): not among the 15 models shown
+agnes-video-3-0-preview · maxDurationSec, scores.lmarenaVideoElo · 2026-12-11 · docs state no maximum length; arena.ai board blocked by a bot check
+flux-3-1-video, happywan, happywan-prime · scores.aaVideoArenaElo, scores.lmarenaVideoElo · 2026-12-11 · not on Artificial Analysis text-to-video; arena.ai board blocked by a bot check
 
 ## world-models
 

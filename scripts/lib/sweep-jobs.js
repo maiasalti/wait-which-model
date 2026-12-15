@@ -5,7 +5,7 @@
  */
 
 // Each directory is scanned once a week (spec 2026-10-09). World models joined
-// later and share Wednesday, the one weekday with no stats or news job; voice
+// later and share Wednesday, the one weekday with no stats job; voice
 // models joined after that and share Friday with features.
 const ROTATION = {
   1: ["image-models"],
@@ -20,9 +20,9 @@ const ENABLED_DIRECTORY_JOBS = ["image-models", "video-models", "world-models", 
 
 function jobsFor(dow, enabled) {
   if (dow < 1 || dow > 5) return [];
-  const jobs = ["health", "models"];
+  // News runs alongside every model scan (Maia, 2026-12-16).
+  const jobs = ["health", "models", "news"];
   if (dow === 2 || dow === 4) jobs.push("stats");
-  if (dow === 1) jobs.push("news");
   for (const dir of ROTATION[dow]) if (enabled.includes(dir)) jobs.push(dir);
   return jobs;
 }

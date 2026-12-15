@@ -2,12 +2,12 @@ const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { jobsFor, branchGuard, ROTATION, ENABLED_DIRECTORY_JOBS } = require("./sweep-jobs.js");
 
-test("base cadence is unchanged when no directory job is enabled", () => {
+test("base cadence: news every weekday, stats Tue/Thu", () => {
   assert.deepEqual(jobsFor(1, []), ["health", "models", "news"]);
-  assert.deepEqual(jobsFor(2, []), ["health", "models", "stats"]);
-  assert.deepEqual(jobsFor(3, []), ["health", "models"]);
-  assert.deepEqual(jobsFor(4, []), ["health", "models", "stats"]);
-  assert.deepEqual(jobsFor(5, []), ["health", "models"]);
+  assert.deepEqual(jobsFor(2, []), ["health", "models", "news", "stats"]);
+  assert.deepEqual(jobsFor(3, []), ["health", "models", "news"]);
+  assert.deepEqual(jobsFor(4, []), ["health", "models", "news", "stats"]);
+  assert.deepEqual(jobsFor(5, []), ["health", "models", "news"]);
 });
 
 test("each directory job runs on its weekday once enabled", () => {
@@ -18,9 +18,9 @@ test("each directory job runs on its weekday once enabled", () => {
     4: ["harnesses"],
     5: ["features", "voice-models"],
   });
-  assert.deepEqual(jobsFor(3, ["world-models"]), ["health", "models", "world-models"]);
-  assert.deepEqual(jobsFor(3, ENABLED_DIRECTORY_JOBS), ["health", "models", "agents", "world-models"]);
-  assert.deepEqual(jobsFor(5, ["features"]), ["health", "models", "features"]);
+  assert.deepEqual(jobsFor(3, ["world-models"]), ["health", "models", "news", "world-models"]);
+  assert.deepEqual(jobsFor(3, ENABLED_DIRECTORY_JOBS), ["health", "models", "news", "agents", "world-models"]);
+  assert.deepEqual(jobsFor(5, ["features"]), ["health", "models", "news", "features"]);
   assert.deepEqual(jobsFor(1, ["features"]), ["health", "models", "news"]);
   assert.deepEqual(jobsFor(1, ["image-models", "features"]), ["health", "models", "news", "image-models"]);
 });

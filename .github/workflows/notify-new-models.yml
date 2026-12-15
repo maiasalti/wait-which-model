@@ -6,11 +6,12 @@ on:
   push:
     branches: [main]
     paths: [data/models.json]
-  # Announces anything the cooldown held back (see scripts/notify-new-models.js)
-  # as one digest, once a day.
+  # Announces anything the weekly limit held back (see scripts/notify-new-models.js)
+  # as one digest. Runs daily; it only sends when no email has gone out yet this
+  # Monday–Sunday UTC week, so held-back models go out on the next Monday.
   schedule:
     - cron: "0 9 * * *"
-  # Manual flush, or a hand-picked announcement via model_ids (bypasses the cooldown).
+  # Manual flush, or a hand-picked announcement via model_ids (bypasses the weekly limit).
   workflow_dispatch:
     inputs:
       model_ids:

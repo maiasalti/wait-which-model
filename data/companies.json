@@ -415,8 +415,8 @@
     "country": "Singapore",
     "founded": null,
     "website": "https://agnes-ai.com",
-    "color": null,
-    "notable": false,
+    "color": "#0E9F8E",
+    "notable": true,
     "order": 42
   },
   {
@@ -968,5 +968,25 @@
     "color": "#AD5AB5",
     "notable": true,
     "order": 97
+  },
+  {
+    "id": "subquadratic",
+    "name": "Subquadratic",
+    "country": "United States",
+    "founded": null,
+    "website": "https://subq.ai",
+    "color": "#4F86F7",
+    "notable": false,
+    "order": 98
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "country": "Canada",
+    "founded": null,
+    "website": "https://ideogram.ai",
+    "color": null,
+    "notable": false,
+    "order": 99
   }
 ]

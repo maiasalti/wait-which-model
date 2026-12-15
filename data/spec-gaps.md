@@ -476,3 +476,15 @@ raon-1-mini · speed · 2026-12-07 · No Artificial Analysis page (404). Left nu
 raon-1-mini · apiIds · 2026-12-07 · Krafton console offers a free sign-up API, but no hosted model string was seen; "Raon-1-mini" on the card is a local served-model name. Left [].
 raon-1-mini · predecessorId · 2026-12-07 · Card does not say it replaces the preview. Left null.
 raon-1-mini · retirementDate · 2026-12-07 · New open-weights release; no lifecycle notice seen. Left null.
+nanbeige4-3-3b · speed, apiIds · 2026-12-11 · Artificial Analysis lists no API provider; not on OpenRouter. Left null / [].
+nanbeige4-3-3b · predecessorId · 2026-12-11 · Card compares with Nanbeige4.2-3B, which is not tracked here. Left null.
+muse-ember-1-1 · predecessorId · 2026-12-11 · Meta's post says it builds on its predecessor, not that it replaces it; Artificial Analysis says it replaces Muse Ember, but that is not a primary source. Left null.
+subq-snap-1-3 · speed, predecessorId · 2026-12-11 · 136 ms per task is a decision latency, not tokens/s. Release notes retire Snap 1.2, which is not tracked here. Left null.
+subq-savant-1-4 · speed · 2026-12-11 · No Artificial Analysis entry; launch post gives first-token times by prompt length (10.28 s at 1M, 45 s at 4M), not comparable. Left null.
+gpt-6-3-astra · predecessorId · 2026-12-16 · Re-checked: the launch post (openai.com, now fetchable) and model docs compare it with GPT-6.2 Astra but never say it replaces 6.2; the latest-model guide gives migration steps from gpt-6.2-astra (change the model ID; no Pro or Ultrafast mode) without calling it a replacement; the deprecations page has no 6.2 Astra notice. Left null — Maia's call whether a migration guide counts.
+gpt-6-3-astra · apiIds (aws-bedrock) · 2026-12-14 · OpenAI's model docs list only Google Cloud as a cloud provider. Left out.
+gpt-6-3-astra · retirementDate · 2026-12-14 · No lifecycle notice. Left null.
+deepseek-v4-1-flash-1214 · retirementDate · 2026-12-16 · New checkpoint; no lifecycle notice. Left null.
+clef-2 · predecessorId · 2026-12-16 · Workers AI changelog calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces or deprecates Clef; HF card presents it as a separate model. Left null.
+clef-2 · speed · 2026-12-16 · Decision model with no token output; Cloudflare gives ~100 ms typical latency, not tokens/s, and AA has no page. Left null.
+clef-2 · retirementDate · 2026-12-16 · New release; no lifecycle notice. Left null.

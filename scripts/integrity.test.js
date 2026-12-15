@@ -8,7 +8,7 @@ const base = () => ({
     { id: "anthropic", color: "#D97757", notable: true },
     { id: "tiny-lab", color: null, notable: false },
   ],
-  models: [{ id: "m1", company: "anthropic", releaseDate: "2026-01-01", openWeights: false, license: null, predecessorId: null, retirementDate: null, pricing: {}, costPerTask: {}, speed: {}, benchmarks: {} }],
+  models: [{ id: "m1", company: "anthropic", releaseDate: "2026-01-01", openWeights: false, license: null, predecessorId: null, retirementDate: null, pricing: {}, costPerTask: {}, speed: {}, aaIndex: null, benchmarks: {} }],
   news: [{ id: "n1", modelIds: ["m1"] }],
   reigns: [],
   directory: {},
@@ -138,4 +138,14 @@ test("harness scores must name their model", () => {
   const errs = checkData(d).join("\n");
   assert.match(errs, /h1: score without modelId/);
   assert.match(errs, /h1: score without leaderboard version/);
+});
+
+test("aaIndex must be present and well formed", () => {
+  const d = base();
+  delete d.models[0].aaIndex;
+  assert.deepEqual(checkData(d), ["missing aaIndex on m1"]);
+  d.models[0].aaIndex = { score: 40, effort: "max", version: "v5.0.2", checked: "2026-12-14" };
+  assert.deepEqual(checkData(d), []);
+  d.models[0].aaIndex = { score: "40", effort: "max", version: "v5.0.2", checked: "2026-12-14" };
+  assert.deepEqual(checkData(d), ["bad aaIndex on m1"]);
 });

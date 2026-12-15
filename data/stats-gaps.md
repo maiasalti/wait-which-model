@@ -1328,7 +1328,6 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | gpt-6-2-astra | gpqaDiamond / sweBench / sweBenchPro / hle / mmluPro / aime | 2026-11-18 | not in OpenAI's launch post (relayed via the developer-forum announcement and coverage; openai.com returned 403) or model docs; deploymentsafety.openai.com/gpt-6-2-astra returns 404; AA's model page shows no GPQA/HLE figure; vals.ai page has none |
 | gpt-6-2-astra | terminalBench | 2026-11-18 | only Terminal-Bench 4.0 (Vals AI 63.13%, max) and Terminal-Bench-Science exist; Vals has archived its 2.1 board and no longer runs new models on it |
 | gpt-6-2-astra | lmarenaElo | 2026-11-18 | not on arena.ai's leaderboard changelog one day after release; re-check |
-| gpt-6-2-astra | gdpvalAA | 2026-11-18 | OpenAI reports GDPval-v2 only as "+6.2 points over GPT-6 Astra", no absolute; AA's page shows no GDPval-AA value |
 | gpt-6-2-sol | gpqaDiamond / sweBench / sweBenchPro / hle / gdpvalAA / mmluPro / aime | 2026-11-18 | not in OpenAI's launch material or model docs; deploymentsafety.openai.com/gpt-6-2-sol returns 404; AA's model page shows no figures for these |
 | gpt-6-2-sol | terminalBench | 2026-11-18 | only Terminal-Bench 4.0 rankings reported (Vals AI 7th); no 2.1 run, Vals' 2.1 board archived |
 | gpt-6-2-sol | lmarenaElo | 2026-11-18 | not on arena.ai's leaderboard changelog one day after release; re-check |
@@ -2449,3 +2448,17 @@ New-model-release sweep on 2026-10-27 (daily sweep, unattended), scoped to `nanb
 | minicpm5-15b-a2-5b | pricing / costPerTask / maxOutput / knowledgeCutoff | 2026-12-07 | Artificial Analysis lists OpenBMB's API as free, so cost per task is $0; no max output or cutoff on the card |
 | raon-1-mini | sweBenchPro / terminalBench / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-07 | HF card chart has Terminal-Bench Lite and a GDPVal judge score, not the tracked versions; none of the others |
 | raon-1-mini | pricing / costPerTask / maxOutput / knowledgeCutoff | 2026-12-07 | free limited-time API only; no Artificial Analysis page; not stated on the HF card |
+| nanbeige4-3-3b | hle / lmarenaElo / gdpvalAA / arcAgi2 / sweBench | 2026-12-11 | card has HLE with search only and a GDPval score that is not the AA Elo; arena.ai text board could not be opened |
+| nanbeige4-3-3b | pricing / costPerTask / maxOutput / knowledgeCutoff | 2026-12-11 | no hosted API; card gives recommended max new tokens, not a cap |
+| muse-ember-1-1 | all benchmarks | 2026-12-11 | Meta's post reports none of the tracked versions (Terminal-Bench is 4.1-AA); arena.ai text board could not be opened |
+| muse-ember-1-1 | maxOutput / knowledgeCutoff | 2026-12-11 | not stated by Meta; 524,288 completion limit appears only on OpenRouter |
+| subq-savant-1-4 | sweBenchPro / terminalBench / aime / hle / lmarenaElo / gdpvalAA / arcAgi2 | 2026-12-11 | launch post gives GPQA Diamond only among the tracked keys |
+| subq-savant-1-4 | costPerTask / maxOutput / knowledgeCutoff | 2026-12-11 | no Artificial Analysis page (404 or empty); docs state no output cap or cutoff |
+| gpt-6-3-astra | gpqaDiamond / sweBench / sweBenchPro / hle / mmluPro / aime | 2026-12-16 | re-checked: not in OpenAI's launch post (openai.com/index/introducing-gpt-6-3-astra, now fetchable), model docs or latest-model guide; AA lists HLE-Diamond 74.6% (a subset, not the tracked HLE) and no GPQA; not on Scale's SWE-bench Pro public board |
+| gpt-6-3-astra | terminalBench | 2026-12-14 | OpenAI reports Terminal-Bench 4.1 only (67.3%), not the tracked 2.1 |
+| gpt-6-3-astra | lmarenaElo | 2026-12-16 | not on arena.ai's text leaderboard (board dated 2026-11-22); it is listed only on Code Arena WebDev (1951) and the Agent Arena, which are different boards; re-check |
+| gpt-6-3-astra | gdpvalAA | 2026-12-16 | not on AA's GDPval-AA leaderboard, which now shows v2.1 (a different scale from the tracked v2) |
+| gpt-6-3-astra | arcAgi2 | 2026-12-16 | not on arcprize.org's leaderboard; arcprize.org/results/openai-gpt-6-3-astra returns 404; re-check |
+| deepseek-v4-1-flash-1214 | all tracked benchmarks | 2026-12-16 | HF card has Terminal-Bench 4.1, Terminal-Bench Science, OSWorld V2.1, SWE-sweep and THU-ResearchMath only; AA lists HLE-Diamond 33.1 and Terminal-Bench 4.1 only; no arcprize.org results page (404); not on arena.ai's text board (2026-11-22) |
+| deepseek-v4-1-flash-1214 | knowledgeCutoff | 2026-12-16 | not on the HF card, DeepSeek's news post or pricing page |
+| clef-2 | maxOutput / costPerTask / knowledgeCutoff | 2026-12-16 | decision model with no text output; no Artificial Analysis page; cutoff not on the HF card or Workers AI page |

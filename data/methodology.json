@@ -6,9 +6,10 @@
       "Everyone else — recency: it must have been released within the last 9 months. Older models automatically lose frontier status even if nothing has replaced them yet.",
       "Everyone else — tier: models are grouped into Flagship, Balanced, and Fast tiers (see below) so a small, cheap model is judged against other small, cheap models — not against a lab's biggest release.",
       "Everyone else — capability bar: within its tier, a model's benchmark scores must land within about 15% of the best score any recent model in that tier has posted. Being newest isn't enough on its own — a fresh release with weaker benchmarks than the current leader doesn't qualify.",
+      "Everyone else — independent check: where Artificial Analysis, an independent testing organisation, has scored the model on its Intelligence Index, that score must be at least half the best in the tier. Labs publish most benchmark scores themselves, and a model can look strong on the few tests its maker chose to report; this check stops that alone from earning the Frontier label.",
       "Everyone else — verified data required: a model needs scores on at least 3 of the tracked benchmarks to be evaluated at all. A freshly announced model without enough published benchmark data yet is labeled \"Not yet rated\" rather than guessed into Frontier or Superseded."
     ],
-    "lastReviewed": "2026-11-25"
+    "lastReviewed": "2026-12-14"
   },
   "tiers": [
     {

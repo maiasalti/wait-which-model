@@ -80,6 +80,13 @@ export const MODEL_TYPE_LABEL: Record<ModelType, string> = {
   "world-model": "World Model",
 };
 
+export interface AaIndex {
+  score: number;
+  effort: string | null;
+  version: string;
+  checked: string;
+}
+
 export interface Model {
   id: string;
   name: string;
@@ -122,6 +129,13 @@ export interface Model {
    *  are derived by inverting the map. Also represents fan-out correctly — two
    *  models may both name the same predecessor. */
   predecessorId: string | null;
+  /** Artificial Analysis Intelligence Index, an independent overall score.
+   *  Recorded only when AA scored the model at its highest effort setting;
+   *  `score` is the best of the settings AA lists, `effort` that setting
+   *  (null when the model has no effort levels), `checked` the date it was
+   *  read. Index versions are not comparable, so re-read rather than mix.
+   *  Used only by scripts/frontier-status.js as a sanity check. */
+  aaIndex: AaIndex | null;
   benchmarks: Partial<Record<BenchmarkKey, number | null>>;
   strengths: string[];
   weaknesses: string[];

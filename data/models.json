@@ -35,6 +35,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 35.7,
@@ -90,6 +91,7 @@
     "apiIds": [],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 63.7,
       "gpqaDiamond": 48,
@@ -150,6 +152,7 @@
     ],
     "retirementDate": "2027-01-14",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 74.7,
       "gpqaDiamond": 53.6,
@@ -214,6 +217,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 78,
@@ -274,6 +278,7 @@
     ],
     "retirementDate": "2027-01-14",
     "predecessorId": "gpt-4-5",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80.5,
       "gpqaDiamond": 66.3,
@@ -329,6 +334,7 @@
     "apiIds": [],
     "retirementDate": "2026-12-11",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85.6,
       "gpqaDiamond": 83.3,
@@ -389,6 +395,7 @@
     ],
     "retirementDate": "2026-12-11",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87,
       "gpqaDiamond": 85.7,
@@ -453,6 +460,7 @@
     ],
     "retirementDate": "2027-04-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 88.1,
@@ -512,6 +520,7 @@
     ],
     "retirementDate": "2026-01-05",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 68.5,
       "gpqaDiamond": 50.4,
@@ -576,6 +585,7 @@
     ],
     "retirementDate": "2025-10-28",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 76.1,
       "gpqaDiamond": 59.4,
@@ -644,6 +654,7 @@
     ],
     "retirementDate": "2026-02-19",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80.7,
       "gpqaDiamond": 84.8,
@@ -711,6 +722,7 @@
     ],
     "retirementDate": "2026-06-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87.4,
       "gpqaDiamond": 83.3,
@@ -778,6 +790,7 @@
     ],
     "retirementDate": "2026-06-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 83.8,
       "gpqaDiamond": 75.4,
@@ -845,6 +858,7 @@
     ],
     "retirementDate": "2026-08-05",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 80.9,
@@ -912,6 +926,7 @@
     ],
     "retirementDate": "2026-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 83.4,
@@ -983,6 +998,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 73,
@@ -1050,6 +1066,7 @@
     ],
     "retirementDate": "2027-01-22",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 87,
@@ -1104,6 +1121,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 69,
       "gpqaDiamond": 46.2,
@@ -1168,6 +1186,7 @@
     ],
     "retirementDate": "2026-06-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 77.6,
       "gpqaDiamond": 62.1,
@@ -1227,6 +1246,7 @@
     ],
     "retirementDate": "2026-12-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 86.2,
       "gpqaDiamond": 84,
@@ -1287,6 +1307,7 @@
     ],
     "retirementDate": "2026-03-09",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 89.8,
       "gpqaDiamond": 91.9,
@@ -1353,6 +1374,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 73.3,
       "gpqaDiamond": 51.1,
@@ -1419,6 +1441,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80.5,
       "gpqaDiamond": 69.8,
@@ -1479,6 +1502,7 @@
     ],
     "retirementDate": "2026-05-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 79.9,
       "gpqaDiamond": 84.6,
@@ -1539,6 +1563,7 @@
     ],
     "retirementDate": "2026-05-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 86.6,
       "gpqaDiamond": 87.5,
@@ -1594,6 +1619,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 88,
@@ -1659,6 +1685,7 @@
     ],
     "retirementDate": "2025-03-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 69.4,
       "gpqaDiamond": 48.6,
@@ -1718,6 +1745,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 77.2,
       "gpqaDiamond": 57.7,
@@ -1778,6 +1806,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 75.9,
       "gpqaDiamond": 59.1,
@@ -1844,6 +1873,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84,
       "gpqaDiamond": 71.5,
@@ -1905,6 +1935,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85,
       "gpqaDiamond": 79.9,
@@ -1970,6 +2001,7 @@
     ],
     "retirementDate": "2026-10-10",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 82.8,
       "gpqaDiamond": 71.1,
@@ -2029,6 +2061,7 @@
     ],
     "retirementDate": "2026-10-10",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85.4,
       "gpqaDiamond": 85.4,
@@ -2094,6 +2127,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.1,
       "gpqaDiamond": 75.1,
@@ -2163,6 +2197,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.6,
       "gpqaDiamond": 84.5,
@@ -2228,6 +2263,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.5,
@@ -2294,6 +2330,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 67.2,
@@ -2353,6 +2390,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94.3,
@@ -2419,6 +2457,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87.8,
       "gpqaDiamond": 88.4,
@@ -2484,6 +2523,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 78,
       "gpqaDiamond": 71.2,
@@ -2538,6 +2578,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.5,
@@ -2605,6 +2646,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.5,
@@ -2666,6 +2708,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87.5,
       "gpqaDiamond": 90.1,
@@ -2730,6 +2773,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.1,
@@ -2789,6 +2833,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -2849,6 +2894,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 34,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.7,
@@ -2908,6 +2959,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 89.6,
       "gpqaDiamond": 92.4,
@@ -2976,6 +3028,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.6,
@@ -3040,6 +3093,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.6,
@@ -3107,6 +3161,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85.2,
       "gpqaDiamond": 84.3,
@@ -3169,6 +3224,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80.6,
       "gpqaDiamond": 91.2,
@@ -3233,6 +3289,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 89.1,
       "gpqaDiamond": 94.6,
@@ -3297,6 +3354,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 32,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -3360,6 +3423,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 24,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.3,
@@ -3415,6 +3484,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 51.4,
       "gpqaDiamond": 43.4,
@@ -3476,6 +3546,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.8,
@@ -3535,6 +3606,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 12,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 83.8,
@@ -3598,6 +3675,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-sonnet-4-6",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 91.1,
@@ -3658,6 +3736,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.1,
@@ -3718,6 +3797,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.8,
@@ -3781,6 +3861,12 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-opus-4-8",
+    "aaIndex": {
+      "score": 44,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.7,
@@ -3848,6 +3934,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 13,
+      "effort": "xhigh",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 87.2,
@@ -3909,6 +4001,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -3976,6 +4069,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 83.73,
       "gpqaDiamond": null,
@@ -4041,6 +4135,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -4108,6 +4203,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.4,
@@ -4175,6 +4271,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 88.9,
@@ -4231,6 +4328,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 86.9,
@@ -4293,6 +4391,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -4360,6 +4459,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 13,
+      "effort": "reasoning",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.5,
@@ -4421,6 +4526,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -4487,6 +4593,7 @@
     ],
     "retirementDate": "2026-09-10",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.8,
@@ -4556,6 +4663,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-sonnet-4-5",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.9,
@@ -4617,6 +4725,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -4683,6 +4792,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 75.2,
@@ -4753,6 +4863,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80.8,
       "gpqaDiamond": 80.1,
@@ -4823,6 +4934,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 73.6,
       "gpqaDiamond": 71.5,
@@ -4889,6 +5001,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 82,
       "gpqaDiamond": 78,
@@ -4955,6 +5068,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 85.2,
@@ -5021,6 +5135,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 19,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5081,6 +5201,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87,
       "gpqaDiamond": 88.9,
@@ -5141,6 +5262,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5201,6 +5323,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 83.8,
       "gpqaDiamond": 86.36,
@@ -5261,6 +5384,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5321,6 +5445,7 @@
     ],
     "retirementDate": "2026-09-14",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 73.3,
       "gpqaDiamond": 56.9,
@@ -5376,6 +5501,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.6,
       "gpqaDiamond": 81.4,
@@ -5442,6 +5568,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5508,6 +5635,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "command-a",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5569,6 +5697,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "muse-spark-1-1",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5629,6 +5758,12 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 6,
+      "effort": "high",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 83.5,
@@ -5694,6 +5829,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5760,6 +5896,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 6,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": 81.62,
       "gpqaDiamond": 75.57,
@@ -5825,6 +5967,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 31,
+      "effort": "xhigh",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -5891,6 +6039,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.6,
@@ -5951,6 +6100,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "gemini-3-6-flash",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94.5,
@@ -6011,6 +6161,12 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 20,
+      "effort": "xhigh",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.2,
@@ -6081,6 +6237,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -6142,6 +6299,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.8,
@@ -6208,6 +6366,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 28,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -6274,6 +6438,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.3,
@@ -6340,6 +6505,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "deepseek-v4",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93,
@@ -6402,6 +6568,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 83.4,
@@ -6471,6 +6638,12 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-fable-5",
+    "aaIndex": {
+      "score": 50,
+      "effort": "xhigh",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": 92.4,
       "gpqaDiamond": null,
@@ -6501,7 +6674,7 @@
     "name": "Qwen3.8-Flash-Next",
     "company": "alibaba",
     "releaseDate": "2026-08-26",
-    "status": "frontier",
+    "status": "superseded",
     "tier": "fast",
     "modality": "multimodal",
     "type": "llm",
@@ -6533,6 +6706,12 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 28,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 91.7,
@@ -6594,6 +6773,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 31,
+      "effort": "high",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 95.3,
@@ -6649,6 +6834,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -6715,6 +6901,7 @@
     ],
     "retirementDate": "2026-09-10",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -6776,6 +6963,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -6841,6 +7029,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 57,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 96,
@@ -6907,6 +7101,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 37,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94,
@@ -6974,6 +7174,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "deepseek-v4-flash-0731",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.9,
@@ -7040,6 +7241,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 95.5,
@@ -7105,6 +7307,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 95.5,
@@ -7166,6 +7369,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 91,
@@ -7230,6 +7434,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7298,6 +7503,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7359,6 +7565,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7425,6 +7632,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93.5,
@@ -7490,6 +7698,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7559,6 +7768,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 59,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7628,6 +7843,12 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-sonnet-5",
+    "aaIndex": {
+      "score": 55,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7697,6 +7918,12 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-haiku-4-5",
+    "aaIndex": {
+      "score": 37,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -7767,6 +7994,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 14,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.52,
@@ -7828,6 +8061,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 88.83,
@@ -7894,6 +8128,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 25,
+      "effort": "xhigh",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89,
@@ -7958,6 +8198,12 @@
     ],
     "retirementDate": null,
     "predecessorId": "gpt-5-6-sol",
+    "aaIndex": {
+      "score": 44,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8023,6 +8269,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 28,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8094,6 +8346,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8166,6 +8419,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 30,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8238,6 +8497,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8304,6 +8564,7 @@
     ],
     "retirementDate": "2026-12-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8368,6 +8629,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8433,6 +8695,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8494,6 +8757,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 80,
       "gpqaDiamond": 84.3,
@@ -8561,6 +8825,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.6,
@@ -8622,6 +8887,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8684,6 +8950,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8750,6 +9017,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8817,6 +9085,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8877,6 +9146,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -8947,6 +9217,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9011,6 +9282,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9067,6 +9339,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9128,6 +9401,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9194,6 +9468,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "deepseek-v4-1-flash",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9254,6 +9529,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9315,6 +9591,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 76.5,
       "gpqaDiamond": 84.3,
@@ -9375,6 +9652,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.23,
@@ -9435,6 +9713,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9495,6 +9774,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9561,6 +9841,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 47,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94.2,
@@ -9622,6 +9908,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "gpt-5-6-terra",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9684,6 +9971,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": "d1-3b",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9746,6 +10034,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9807,6 +10096,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9869,6 +10159,12 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 20,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 89.5,
@@ -9932,6 +10228,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -9993,6 +10290,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10053,6 +10351,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 31,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 93,
@@ -10122,6 +10426,12 @@
         "id": "claude-fable-5-2"
       }
     ],
+    "aaIndex": {
+      "score": 65,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10191,6 +10501,7 @@
         "id": "claude-mythos-5-2"
       }
     ],
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10255,6 +10566,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10316,6 +10628,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10382,6 +10695,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 6,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 63.37,
@@ -10448,6 +10767,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.2,
       "gpqaDiamond": 85.2,
@@ -10512,6 +10832,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10542,7 +10863,7 @@
     "name": "GPT-6.2 Astra",
     "company": "openai",
     "releaseDate": "2026-11-17",
-    "status": "frontier",
+    "status": "unknown",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -10573,6 +10894,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 62,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10582,7 +10909,7 @@
       "aime": null,
       "hle": null,
       "lmarenaElo": null,
-      "gdpvalAA": null,
+      "gdpvalAA": 1566,
       "arcAgi2": 95.8
     },
     "strengths": [
@@ -10595,7 +10922,7 @@
       "Flags blockers such as a missing file or an unavailable tool less often than GPT-6 Astra did, so an agent can keep going on a broken premise",
       "Coding is flat against GPT-6 Astra in independent agent tests, and research write-ups lean cautious, skipping key estimates rather than committing to one"
     ],
-    "notes": "Announced 2026-11-17 for demanding science, legal, engineering and finance work, in ChatGPT Work and Codex (Plus, Pro, Enterprise, Edu) and the API as gpt-6.2-astra; it is not in ChatGPT's regular Chat mode. Context 1,050,000 tokens (922K max input), 128K output, knowledge cutoff 2026-05-18, text and image input, and $8/$40 per MTok ($0.40 cached input, $10 30-minute / $20 12-hour cache writes) are from OpenAI's model docs (developers.openai.com/api/docs/models/gpt-6.2-astra); prompts over 272K input tokens bill at 2x input/cache and 1.5x output, batch is half price, fast mode 2x, and Ultrafast 3x through 2027-02-28 then 6x. OpenAI says the price is 20% below GPT-6 Astra but never says 6.2 replaces it, so predecessorId is null. OpenAI's launch post uses only untracked or relative figures (Agents' Last Exam +5.2 over GPT-6 Astra, Terminal-Bench-Science +9, GDPval-v2 +6.2 points); it rates Astra Critical in cybersecurity and, as OpenAI's first external release, High for AI self-improvement under the Preparedness Framework. ARC-AGI-2 95.8% is ARC Prize-verified at max effort (xhigh 95.8%, high 94.6%, medium 93.3%, low 91.7%; arcprize.org/results/openai-gpt-6-2-astra, 2026-11-17). Cost per task and speed are Artificial Analysis' max-effort variant, the only one it prices: Intelligence Index 62 (xhigh 62, high 60, medium 57), $4.00 per task, 53 tok/s and 170.99 s to the first answer token (medium: 3.21 s). AA's AA-Omniscience hallucination rate of 59% at max effort is reported via The Decoder; AA's own page shows no value. Vals AI (third-party, max) puts it at 63.13% on Terminal-Bench 4.0, not the tracked 2.1, and Vals has archived its 2.1 board."
+    "notes": "Announced 2026-11-17 for demanding science, legal, engineering and finance work, in ChatGPT Work and Codex (Plus, Pro, Enterprise, Edu) and the API as gpt-6.2-astra; it is not in ChatGPT's regular Chat mode. Context 1,050,000 tokens (922K max input), 128K output, knowledge cutoff 2026-05-18, text and image input, and $8/$40 per MTok ($0.40 cached input, $10 30-minute / $20 12-hour cache writes) are from OpenAI's model docs (developers.openai.com/api/docs/models/gpt-6.2-astra); prompts over 272K input tokens bill at 2x input/cache and 1.5x output, batch is half price, fast mode 2x, and Ultrafast 3x through 2027-02-28 then 6x. OpenAI says the price is 20% below GPT-6 Astra but never says 6.2 replaces it, so predecessorId is null. OpenAI's launch post uses only untracked or relative figures (Agents' Last Exam +5.2 over GPT-6 Astra, Terminal-Bench-Science +9, GDPval-v2 +6.2 points); it rates Astra Critical in cybersecurity and, as OpenAI's first external release, High for AI self-improvement under the Preparedness Framework. ARC-AGI-2 95.8% is ARC Prize-verified at max effort (xhigh 95.8%, high 94.6%, medium 93.3%, low 91.7%; arcprize.org/results/openai-gpt-6-2-astra, 2026-11-17). Cost per task and speed are Artificial Analysis' max-effort variant, the only one it prices: Intelligence Index 62 (xhigh 62, high 60, medium 57), $4.00 per task, 53 tok/s and 170.99 s to the first answer token (medium: 3.21 s). AA's AA-Omniscience hallucination rate of 59% at max effort is reported via The Decoder; AA's own page shows no value. Vals AI (third-party, max) puts it at 63.13% on Terminal-Bench 4.0, not the tracked 2.1, and Vals has archived its 2.1 board. GDPval-AA 1566 Elo (max effort, ±24) is from Artificial Analysis' GDPval-AA leaderboard, read 2026-12-14."
   },
   {
     "id": "gpt-6-2-sol",
@@ -10633,6 +10960,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10688,6 +11016,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10743,6 +11072,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10807,6 +11137,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10872,6 +11203,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10936,6 +11268,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -10992,6 +11325,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11060,6 +11394,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11127,6 +11462,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11191,6 +11527,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11261,6 +11598,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11322,6 +11660,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": "kolibri-1",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 87.1,
@@ -11384,6 +11723,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 48.6,
@@ -11451,6 +11791,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11506,6 +11847,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11566,6 +11908,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11626,6 +11969,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11686,6 +12030,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11745,6 +12090,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11802,6 +12148,7 @@
     ],
     "retirementDate": "2024-01-04",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11861,6 +12208,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11920,6 +12268,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -11974,6 +12323,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12033,6 +12383,7 @@
     ],
     "retirementDate": "2024-11-06",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12092,6 +12443,7 @@
     ],
     "retirementDate": "2024-11-06",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12151,6 +12503,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12205,6 +12558,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12263,6 +12617,7 @@
     ],
     "retirementDate": "2025-04-21",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12323,6 +12678,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12376,6 +12732,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12433,6 +12790,7 @@
     ],
     "retirementDate": "2025-07-21",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12493,6 +12851,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12554,6 +12913,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12613,6 +12973,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12673,6 +13034,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12733,6 +13095,7 @@
     "apiIds": [],
     "retirementDate": "2025-03-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12787,6 +13150,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12845,6 +13209,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12904,6 +13269,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -12964,6 +13330,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13022,6 +13389,7 @@
     ],
     "retirementDate": "2025-07-21",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13076,6 +13444,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13135,6 +13504,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13194,6 +13564,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13248,6 +13619,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13305,6 +13677,7 @@
     ],
     "retirementDate": "2025-04-21",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13360,6 +13733,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13424,6 +13798,7 @@
     ],
     "retirementDate": "2025-03-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13482,6 +13857,7 @@
     ],
     "retirementDate": "2025-06-16",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13540,6 +13916,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13594,6 +13971,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13653,6 +14031,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 52.6,
       "gpqaDiamond": null,
@@ -13712,6 +14091,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 33.7,
       "gpqaDiamond": null,
@@ -13770,6 +14150,7 @@
     ],
     "retirementDate": "2025-06-16",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13828,6 +14209,7 @@
     ],
     "retirementDate": "2025-07-21",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 56.8,
       "gpqaDiamond": 40.4,
@@ -13882,6 +14264,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -13940,6 +14323,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 37.9,
       "gpqaDiamond": null,
@@ -13999,6 +14383,7 @@
     ],
     "retirementDate": "2026-04-20",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 33.3,
@@ -14059,6 +14444,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14112,6 +14498,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14171,6 +14558,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14230,6 +14618,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14284,6 +14673,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14348,6 +14738,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14408,6 +14799,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 41,
       "gpqaDiamond": null,
@@ -14468,6 +14860,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 56.2,
       "gpqaDiamond": null,
@@ -14529,6 +14922,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 45.7,
       "gpqaDiamond": null,
@@ -14589,6 +14983,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14648,6 +15043,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 54.8,
       "gpqaDiamond": null,
@@ -14701,6 +15097,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 58.1,
       "gpqaDiamond": null,
@@ -14754,6 +15151,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 59.1,
       "gpqaDiamond": null,
@@ -14813,6 +15211,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 55.7,
       "gpqaDiamond": null,
@@ -14877,6 +15276,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -14937,6 +15337,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 64.4,
       "gpqaDiamond": null,
@@ -14997,6 +15398,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15056,6 +15458,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15116,6 +15519,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15175,6 +15579,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15237,6 +15642,7 @@
     ],
     "retirementDate": "2027-01-14",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 40.2,
@@ -15301,6 +15707,7 @@
     ],
     "retirementDate": "2026-07-31",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15360,6 +15767,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 66.4,
       "gpqaDiamond": 48,
@@ -15420,6 +15828,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 48.3,
       "gpqaDiamond": 31.8,
@@ -15478,6 +15887,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 75.5,
       "gpqaDiamond": null,
@@ -15531,6 +15941,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 72,
       "gpqaDiamond": null,
@@ -15589,6 +16000,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 53.5,
       "gpqaDiamond": null,
@@ -15647,6 +16059,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15711,6 +16124,7 @@
     ],
     "retirementDate": "2025-12-31",
     "predecessorId": "mistral-nemo",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15773,6 +16187,7 @@
     ],
     "retirementDate": "2025-07-28",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 73.3,
@@ -15837,6 +16252,7 @@
     ],
     "retirementDate": "2025-10-27",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 60,
@@ -15901,6 +16317,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -15959,6 +16376,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 71.1,
       "gpqaDiamond": null,
@@ -16019,6 +16437,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16078,6 +16497,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16135,6 +16555,7 @@
     ],
     "retirementDate": "2025-09-29",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16193,6 +16614,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16256,6 +16678,7 @@
     ],
     "retirementDate": "2025-12-31",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16314,6 +16737,7 @@
     ],
     "retirementDate": "2026-02-19",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 65,
       "gpqaDiamond": 41.6,
@@ -16373,6 +16797,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 42.4,
@@ -16432,6 +16857,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16495,6 +16921,7 @@
     ],
     "retirementDate": "2026-05-31",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16554,6 +16981,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16613,6 +17041,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16671,6 +17100,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16728,6 +17158,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16787,6 +17218,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 68.9,
       "gpqaDiamond": 50.5,
@@ -16846,6 +17278,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 70.4,
       "gpqaDiamond": 56.1,
@@ -16910,6 +17343,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -16968,6 +17402,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 75.7,
       "gpqaDiamond": 54.4,
@@ -17021,6 +17456,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17074,6 +17510,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17132,6 +17569,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17196,6 +17634,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 66.3,
       "gpqaDiamond": null,
@@ -17259,6 +17698,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 79.7,
@@ -17318,6 +17758,7 @@
     ],
     "retirementDate": "2026-06-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 71.6,
       "gpqaDiamond": 51.5,
@@ -17371,6 +17812,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 79.1,
       "gpqaDiamond": 64.7,
@@ -17429,6 +17871,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17482,6 +17925,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17540,6 +17984,7 @@
     ],
     "retirementDate": "2025-07-14",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 71.4,
@@ -17604,6 +18049,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 65.6,
@@ -17663,6 +18109,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 67.5,
       "gpqaDiamond": 42.4,
@@ -17723,6 +18170,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17776,6 +18224,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -17840,6 +18289,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 66.8,
       "gpqaDiamond": 46,
@@ -17892,6 +18342,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87.2,
       "gpqaDiamond": 69.3,
@@ -17951,6 +18402,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": "deepseek-v3",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.2,
       "gpqaDiamond": 68.4,
@@ -18011,6 +18463,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 74.3,
       "gpqaDiamond": 57.2,
@@ -18071,6 +18524,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 76,
@@ -18124,6 +18578,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87,
       "gpqaDiamond": 77.3,
@@ -18183,6 +18638,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -18245,6 +18701,7 @@
     ],
     "retirementDate": "2027-01-14",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 65,
@@ -18307,6 +18764,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 50.3,
@@ -18369,6 +18827,7 @@
     ],
     "retirementDate": "2026-10-23",
     "predecessorId": "o3-mini",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 81.4,
@@ -18427,6 +18886,7 @@
     ],
     "retirementDate": "2026-12-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 78.3,
@@ -18486,6 +18946,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 65.8,
@@ -18545,6 +19006,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 58.6,
       "gpqaDiamond": 54.4,
@@ -18604,6 +19066,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 74.3,
       "gpqaDiamond": 65.8,
@@ -18668,6 +19131,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -18727,6 +19191,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": "deepseek-r1",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85,
       "gpqaDiamond": 81,
@@ -18786,6 +19251,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 70.8,
@@ -18850,6 +19316,7 @@
     ],
     "retirementDate": "2025-11-30",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 68.2,
@@ -18912,6 +19379,7 @@
     ],
     "retirementDate": "2026-12-11",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -18971,6 +19439,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.1,
       "gpqaDiamond": 70,
@@ -19030,6 +19499,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 66.7,
@@ -19089,6 +19559,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 71.2,
@@ -19148,6 +19619,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19212,6 +19684,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19272,6 +19745,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19336,6 +19810,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.6,
       "gpqaDiamond": 79.1,
@@ -19401,6 +19876,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.4,
       "gpqaDiamond": 75,
@@ -19463,6 +19939,7 @@
     ],
     "retirementDate": "2026-12-11",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 82.3,
@@ -19525,6 +20002,7 @@
     ],
     "retirementDate": "2026-12-11",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 71.2,
@@ -19593,6 +20071,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.8,
       "gpqaDiamond": 80.1,
@@ -19658,6 +20137,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19717,6 +20197,7 @@
     ],
     "retirementDate": "2026-05-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19771,6 +20252,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19830,6 +20312,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 82.68,
       "gpqaDiamond": 73.23,
@@ -19884,6 +20367,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -19943,6 +20427,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 82.7,
       "gpqaDiamond": 77.2,
@@ -20003,6 +20488,7 @@
     ],
     "retirementDate": "2026-07-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20066,6 +20552,7 @@
     ],
     "retirementDate": "2026-05-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 85.7,
@@ -20130,6 +20617,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20190,6 +20678,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20243,6 +20732,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20296,6 +20786,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20354,6 +20845,7 @@
     ],
     "retirementDate": "2026-07-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20417,6 +20909,7 @@
     ],
     "retirementDate": "2026-05-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20477,6 +20970,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 58.1,
@@ -20537,6 +21031,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 85.7,
@@ -20600,6 +21095,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20654,6 +21150,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20718,6 +21215,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -20781,6 +21279,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.4,
@@ -20841,6 +21340,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 78.3,
       "gpqaDiamond": 73,
@@ -20905,6 +21405,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.9,
       "gpqaDiamond": 83.7,
@@ -20963,6 +21464,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.4,
@@ -21017,6 +21519,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.9,
       "gpqaDiamond": 83.8,
@@ -21076,6 +21579,7 @@
     ],
     "retirementDate": "2026-07-23",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -21141,6 +21645,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.3,
       "gpqaDiamond": 85.7,
@@ -21206,6 +21711,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 88,
       "gpqaDiamond": 83,
@@ -21266,6 +21772,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 75.2,
@@ -21323,6 +21830,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.8,
@@ -21384,6 +21892,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 87.1,
       "gpqaDiamond": 87.6,
@@ -21450,6 +21959,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 75.2,
       "gpqaDiamond": 63.3,
@@ -21509,6 +22019,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 84.4,
       "gpqaDiamond": 83.5,
@@ -21575,6 +22086,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "claude-opus-4-5",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 91.3,
@@ -21635,6 +22147,7 @@
     ],
     "retirementDate": "2027-04-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -21701,6 +22214,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 86,
@@ -21755,6 +22269,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -21818,6 +22333,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -21871,6 +22387,7 @@
     "apiIds": [],
     "retirementDate": "2026-11-15",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 73.6,
@@ -21929,6 +22446,7 @@
     ],
     "retirementDate": "2027-05-07",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 86.9,
@@ -21986,6 +22504,7 @@
     ],
     "retirementDate": "2026-08-10",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22049,6 +22568,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 92.8,
@@ -22114,6 +22634,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.7,
       "gpqaDiamond": 78.7,
@@ -22177,6 +22698,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 88,
@@ -22239,6 +22761,7 @@
     ],
     "retirementDate": "2027-04-01",
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 82.8,
@@ -22303,6 +22826,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 81.8,
       "gpqaDiamond": 89.8,
@@ -22361,6 +22885,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22419,6 +22944,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22484,6 +23010,7 @@
     ],
     "retirementDate": null,
     "predecessorId": "glm-5",
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 86.2,
@@ -22537,6 +23064,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94.6,
@@ -22603,6 +23131,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 94.2,
@@ -22664,6 +23193,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 90.5,
@@ -22727,6 +23257,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22786,6 +23317,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22850,6 +23382,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22909,6 +23442,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -22966,6 +23500,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23019,6 +23554,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23086,6 +23622,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23149,6 +23686,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23208,6 +23746,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 95.5,
@@ -23267,6 +23806,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23332,6 +23872,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 85.2,
       "gpqaDiamond": 89.34,
@@ -23403,6 +23944,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23468,6 +24010,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23538,6 +24081,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 20,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23598,6 +24147,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23663,6 +24213,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23727,6 +24278,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23797,6 +24349,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": 86.9,
@@ -23863,6 +24416,7 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": null,
       "gpqaDiamond": null,
@@ -23929,6 +24483,12 @@
     ],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": {
+      "score": 11,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
     "benchmarks": {
       "mmluPro": 83.5,
       "gpqaDiamond": 84.4,
@@ -23990,6 +24550,7 @@
     "apiIds": [],
     "retirementDate": null,
     "predecessorId": null,
+    "aaIndex": null,
     "benchmarks": {
       "mmluPro": 82.7,
       "gpqaDiamond": 86,
@@ -24013,5 +24574,540 @@
       "Little outside testing so far — its Korean chat claim rests on an internal benchmark Krafton hasn't released"
     ],
     "notes": "The full release of Krafton's 28.8B-total / 4.3B-active MoE, trained from scratch, following the 2026-10-21 preview (listed separately). Press coverage dates the official launch to 2026-11-25; the Hugging Face repository was created on 2026-11-24 UTC and is ungated under Apache 2.0. Scores are Krafton's own model-card figures, judged with gpt-5.6-luna: GPQA Diamond 86.0, SWE-bench Verified 71.0 (mini-SWE-agent), MMLU-Pro 82.7 and AIME 2026 96.7. The card's Terminal-Bench Lite 52.0 is not Terminal-Bench 2.1, and its GDPVal 72.3 is a judge score, not an Elo, so those cells are null. Krafton offers a free API for a limited time with sign-up, so pricing is null; no model string was confirmed. It had no Artificial Analysis page as of 2026-12-07. predecessorId is null: Krafton does not say it replaces the preview."
+  },
+  {
+    "id": "nanbeige4-3-3b",
+    "name": "Nanbeige4.3-3B",
+    "company": "nanbeige",
+    "releaseDate": "2026-12-09",
+    "status": "superseded",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 524288,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "self-host",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 15,
+      "effort": null,
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 89.4,
+      "sweBench": null,
+      "sweBenchPro": 67.85,
+      "terminalBench": 68.57,
+      "aime": 95.08,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Small enough for a laptop or a single consumer GPU, with quantised builds published on day one — local agent work without a server",
+      "Holds together on multi-step coding and terminal tasks where other models this size mostly score near zero in Nanbeige's own tests",
+      "Has a non-thinking mode alongside the reasoning one, so quick replies don't have to pay for a long chain of thought",
+      "Apache 2.0, so it can be fine-tuned and shipped commercially without licence friction"
+    ],
+    "weaknesses": [
+      "Very wordy — Artificial Analysis counted 121K output tokens per index task against a median of 66K, which eats into the speed a small model should give",
+      "Gets about as much wrong as right on factual recall in Artificial Analysis' test — pair it with search or documents",
+      "No hosted API, and loading it needs custom model code (trust_remote_code)"
+    ],
+    "notes": "Released 2026-12-09 by BOSS Zhipin's Nanbeige LLM Lab (the Hugging Face repo was created 12-08). A looped Transformer: 22 layers run twice, about 3B parameters without embeddings and roughly 4.17B in total, distilled from Nanbeige4.3-33B on top of the Nanbeige4.2-3B base. Scores are self-reported on the model card with thinking preserved across turns: Terminal-Bench 2.1 68.57, SWE-bench Pro 67.85 (higher than the 60.3 the lab reported for its own 33B model), GPQA Diamond 89.40 and AIME 2026 95.08. The card also gives Terminal-Bench 4.1 12.15, DeepSWE 21.24, HLE with search 44.41 (tools allowed, so the hle cell stays null) and a GDPval score of 71.37 that is not Artificial Analysis' Elo. Independently, Artificial Analysis scores it 15 on its Intelligence Index and calls it the highest-scoring open-weights model under 20B total parameters (article of 2026-12-09). The card recommends 65,536 max new tokens for agentic work and 131,072 for reasoning, which are settings rather than a documented cap, so maxOutput is null."
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "company": "meta",
+    "releaseDate": "2026-12-08",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.07,
+      "outputPerMTok": 0.35
+    },
+    "costPerTask": {
+      "usd": 0.0773,
+      "effort": "max"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 281,
+      "timeToFirstTokenSec": 11.52,
+      "effort": "max"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "meta",
+        "id": "muse-ember-1.1"
+      },
+      {
+        "provider": "openrouter",
+        "id": "meta/muse-ember-1.1:free"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 41,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Beats Meta's much larger Muse Wonder as a coding agent on Artificial Analysis' index when both run in Muse Code",
+      "Built to be the worker in a multi-agent setup — Meta pairs it with Muse Wonder doing the planning",
+      "Takes text, image, audio and video input",
+      "Charges the same rate at any prompt length, where the first Muse Ember tripled its prices on long prompts"
+    ],
+    "weaknesses": [
+      "Knowledge is its weak spot, and it makes things up more often than the first Muse Ember because it attempts more questions",
+      "Slower to start and slower to write than the first Muse Ember on Artificial Analysis' measurements",
+      "Closed weights, and Meta publishes none of the long-running benchmarks this site tracks"
+    ],
+    "notes": "Announced 2026-12-08 (research.meta.ai/blog/muse-ember-1.1), four weeks after the first Muse Ember. Pricing from dev.meta.ai/models/muse-ember: $0.07 input, $0.002 cached, $0.35 output per MTok with no long-context premium, and free through 2026-12-15. Context is Meta's 1M figure; OpenRouter lists 1,048,576 with a 524,288 completion limit that Meta doesn't state, so maxOutput is null. Also offered through Google Cloud, Oracle, Cloudflare, Vercel and others. Meta reports none of the tracked benchmarks. It gives Terminal-Bench 4.1-AA 54.0 (not the tracked 2.1), AutomationBench-AA 42.2, Agents' Last Exam 66.4, FrontierCode 2.0.1-AA 29.7, GDP.pdf-AA 27.4 and OSWorld 2.1 75.7 partial / 39.1 binary. Artificial Analysis scores it 41 on its Intelligence Index at max effort (the first Muse Ember scored 36) at $0.0773 per task, 281 tok/s and 11.52 s to first answer token, and 46 on its Coding Agent Index v2.1. Its hallucination rate rose from 17.4% to 24.2% on the AA-Omniscience test. predecessorId is null: Meta's post says it builds on its predecessor but not that it replaces it."
+  },
+  {
+    "id": "subq-snap-1-3",
+    "name": "SubQ Snap 1.3",
+    "company": "subquadratic",
+    "releaseDate": "2026-12-07",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "system-one",
+    "contextWindow": 384000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.04,
+      "outputPerMTok": 0
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "subquadratic",
+        "id": "subq-snap-1.3"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Reads far more at once than most decision models, so a whole contract, codebase or agent history can sit behind one decision",
+      "Scores every option in one pass, up to 2,500 options and 256 questions per call — no shortlisting step that could drop the right answer",
+      "Takes up to 16 images per call alongside text",
+      "Probabilities are trained to be taken at face value, including for second-choice answers, which suits review queues and ranking"
+    ],
+    "weaknesses": [
+      "Can't write text or explain itself — it only returns yes/no, choice and score answers",
+      "Thresholds tuned on the previous version need retesting — SubQ warns that decisions and probabilities may differ, and 1.2 was switched off the same day",
+      "Calibration, long-context and speed results come from SubQ itself"
+    ],
+    "notes": "Not an LLM: Subquadratic's typed-decision model answers yes/no, choice and score questions with probabilities instead of text, so none of this site's benchmarks apply and every cell is null by design; filed under the fast tier with the other decision models. Released 2026-12-07 per SubQ's release notes, which retire Snap 1.2 and route its requests here (1.2 isn't on this site). 384K-token context; text and image input. $0.04 per M text input tokens, $0.08 per M image input tokens, output free; free to use through 2026-12-13. Ranked first on Artificial Analysis' Decision Index v2.1 at 77, against 76 for both Liquid's d1.3-ultra and Bison 31B, as of 2026-12-07. Artificial Analysis says the gain over Snap 1.2 (73) comes largely from abstaining on questions it can't answer. SubQ gives 136 ms per task, citing the same index."
+  },
+  {
+    "id": "subq-savant-1-4",
+    "name": "SubQ Savant 1.4",
+    "company": "subquadratic",
+    "releaseDate": "2026-12-02",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 4000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.5
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "subquadratic",
+        "id": "subq-savant-1.4"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 92.4,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Reads up to 4 million tokens in one request, so whole repositories or years of filings fit without a retrieval step",
+      "Stays accurate at finding and combining details across that full length in SubQ's own tests",
+      "Charges the same rate at any prompt length, where rivals often add a long-context premium",
+      "Works with OpenAI-style chat and responses calls, function calling and structured outputs"
+    ],
+    "weaknesses": [
+      "Reasoning can't be switched off and temperature is fixed, so simple or deterministic calls pay for thinking they don't need",
+      "Still a preview, and every score comes from SubQ's own tests",
+      "Trails Claude Sonnet 5.5 on coding agents and financial document work in SubQ's own table",
+      "SubQ says tuning it to escape reasoning loops raised hallucinations, which it then had to train back down"
+    ],
+    "notes": "Subquadratic's long-context reasoning model, built on sparse attention so cost per token doesn't grow with prompt length. The date is the public preview, 2026-12-02, when SubQ announced it and opened it to anyone with an API key; early access began in November under the name SubQ Preview. 4M-token context, text and image input. Pricing from the launch post: $0.10 input, $0.01 cached, $0.50 output per MTok; free at the time of checking (2026-12-11). Self-reported: GPQA Diamond 92.4, DeepSWE 66.4, AA-LCR 84.5, RULER at 4M tokens 92.6, LongBench V2 68, Fin-RATE 52.2. SubQ reports 10.28 s to first token at 1M tokens and 45 s at 4M. No Artificial Analysis cost or speed entry was found."
+  },
+  {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "company": "openai",
+    "releaseDate": "2026-12-11",
+    "status": "frontier",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1050000,
+    "maxOutput": 128000,
+    "pricing": {
+      "inputPerMTok": 8,
+      "outputPerMTok": 40
+    },
+    "costPerTask": {
+      "usd": 6.13,
+      "effort": "max"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": "2026-05",
+    "speed": {
+      "outputTokensPerSec": 62,
+      "timeToFirstTokenSec": 129.29,
+      "effort": "max"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "openai",
+        "id": "gpt-6.3-astra"
+      },
+      {
+        "provider": "google-vertex",
+        "id": "gpt-6.3-astra"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 64,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-14"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Takes audio and video directly rather than through a transcript or still frames, so it can relate speech, background sound and on-screen movement",
+      "Leads OpenAI's launch comparison on Terminal-Bench 4.1 at 67.3%, ahead of Claude Opus 5.5 and Claude Fable 5.2 at 65.8%",
+      "Second only to Claude Fable 5.2 on Artificial Analysis' Intelligence Index (64), at the same per-token price as GPT-6.2 Astra and with 3x the ChatGPT usage allowance"
+    ],
+    "weaknesses": [
+      "Answers hard factual questions it should decline: Artificial Analysis' hallucination test has it abstaining or answering correctly only about a third of the time when it doesn't know",
+      "Costs more per task than GPT-6.2 Astra at top effort in Artificial Analysis' testing ($6.13 against $4.00), and takes over two minutes to start answering",
+      "OpenAI published no scores on the common public tests such as GPQA Diamond, SWE-bench or Humanity's Last Exam, so most comparisons rest on its own or partner-run benchmarks"
+    ],
+    "notes": "Announced 2026-12-11 as OpenAI's new flagship, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise and in the API as gpt-6.3-astra (openai.com/index/introducing-gpt-6-3-astra). Context 1,050,000 tokens (922K max input), 128K output, knowledge cutoff 2026-05-18, text, image and audio input (video through the Responses API's video understanding tool), and $8/$40 per MTok ($0.40 cached input, $10 30-minute / $20 12-hour cache writes) are from OpenAI's model docs (developers.openai.com/api/docs/models/gpt-6.3-astra); above 272K input tokens the whole request bills at $16/$60, batch is half price, fast mode 2x, and Ultrafast mode is not supported. Google Cloud model id from the same page. New persistent mode (Codex and the Responses API) lets it work on one goal for more than a day. OpenAI says API serving is 25% faster than GPT-6.2 Astra and the price is unchanged; its latest-model guide tells developers to change gpt-6.2-astra to gpt-6.3-astra (noting 6.3 has no Pro or Ultrafast mode), but neither that guide, the launch post nor the deprecations page says 6.3 replaces 6.2, so predecessorId is null. OpenAI's launch table uses only untracked benchmarks: Terminal-Bench 4.1 67.3%, Vals Code Migration v1.1 89.6%, Vals Index v2.3 71.7%, Terminal-Bench-Science 0.1 78.9%, FrontierCode-AA 2.0 48.4%, Harvey Legal Agent Benchmark-AA v1.1 17.5%, Julius DeepFinance 64.7%, an internal data-science eval 51.0% and AA Intelligence Index 64.0. Artificial Analysis (third-party) prices only the max-effort variant: Intelligence Index 64 (persistent 63, xhigh 62, high 61, medium 57, low 43), $6.13 per task, 62 tok/s and 129.29 s to the first answer token (medium: 60 tok/s, 3.15 s; re-checked 2026-12-16), HLE-Diamond 74.6% and Terminal-Bench 4.1 63.6%, neither a tracked version; AA-Omniscience v1.1 non-hallucination rate 33.66%, accuracy 66.23%. Altman told reporters it addresses feedback that GPT-6.2 was hard to work with and wrote unclearly (Fortune, CNBC). As of 2026-12-16 every tracked benchmark is still unpublished: it is not on arena.ai's text leaderboard (it leads Code Arena WebDev at 1951, a different board), ARC Prize has no results page, Scale's SWE-bench Pro public board does not list it, and Artificial Analysis' GDPval-AA board (now v2.1, a different scale from the tracked v2) does not include it."
+  },
+  {
+    "id": "molmo-3-8b",
+    "name": "Molmo 3 8B",
+    "company": "ai2",
+    "releaseDate": "2026-12-03",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 16384,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "self-host",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/allenai/Molmo3-8B",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Judges 3D space from ordinary images: distance to a point in meters, which way a surface faces, and the same point across camera views",
+      "Points, outlines objects and draws 3D boxes from plain-language descriptions, with dedicated output heads rather than coordinates written as text",
+      "Fully open: weights under Apache 2.0, with the training code and data released alongside"
+    ],
+    "weaknesses": [
+      "A specialist vision model, not a general assistant; it publishes no scores on the reasoning and coding tests the site tracks",
+      "Every comparison against Gemini and GPT models is Ai2's own, with prompts and thinking settings Ai2 tuned for the rivals",
+      "No hosted API: it runs on your own GPU (Ai2 suggests at least 24 GB for the 8B) or in Ai2's demo playground"
+    ],
+    "notes": "Announced 2026-12-03 as the last of Ai2's 'Beyond the Model' week of open releases (allenai.org/blog/molmo3); released in 4B and 8B sizes, built on Qwen3-4B-Instruct-2507 and Qwen3-8B respectively with a SigLIP 2 image encoder (Hugging Face model cards). This entry is the 8B; the 4B is the backbone Ai2 used for a robot-control policy. Context is the 16,384-token limit in the model config. Ai2 reports Molmo 3 beating Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal prediction, and Molmo 3 4B scoring 79.9 F1 on RefDepth-Eval against 64.1 for Gemini 4 Argon; these are Ai2's own benchmarks. The model card says it was trained partly on new datasets Ai2 'will release'. Not on Artificial Analysis. Ai2 Playground offers a demo; no paid API."
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "company": "deepseek",
+    "releaseDate": "2026-12-14",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 384000,
+    "pricing": {
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.6
+    },
+    "costPerTask": {
+      "usd": 0.86,
+      "effort": "max"
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 242,
+      "timeToFirstTokenSec": 26.99,
+      "effort": "max"
+    },
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "kind": "permissive",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "deepseek",
+        "id": "deepseek-flash"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": "deepseek-v4-1-flash-1017",
+    "aaIndex": {
+      "score": 41,
+      "effort": "max",
+      "version": "v5.0.2",
+      "checked": "2026-12-16"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Calls tools in parallel rather than one at a time, so an agent gathers results from independent subtasks in fewer rounds and finishes sooner at a similar output length",
+      "Can operate a computer in the background by reading the screen, given a suitable agent framework and permissions — DeepSeek ships a setup guide for it",
+      "Day-one MIT weights on Hugging Face and ModelScope, and dozens of third-party hosts served it within days, so it is easy to run outside DeepSeek's own API"
+    ],
+    "weaknesses": [
+      "Swapped in under the existing deepseek-flash alias with no opt-out, so anyone calling that name moved to the new checkpoint without choosing to",
+      "Slow to start and long-winded at its only measured setting — Artificial Analysis waits close to half a minute for the first answer token and over 14 minutes per index task despite fast streaming",
+      "Too new to characterise — every gain so far is DeepSeek's own harness output, and DeepSeek itself says it still trails the leading proprietary models"
+    ],
+    "notes": "Released 2026-12-14 on DeepSeek's web app, mobile app and API (api-docs.deepseek.com/news/news261214, \"DeepSeek V4.1 Flash has been updated to version V4.1-Flash-1214\"), with MIT weights at huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 and on ModelScope. DeepSeek's pricing page now points deepseek-flash (and the legacy deepseek-v4-flash names) at this checkpoint with a 1M context and 384K maximum output; pricing is the off-peak rate, and the peak rate (01:00–04:00 and 06:00–10:00 UTC on weekdays) is $0.30/$1.20 per MTok. predecessorId is 1017 because the announcement describes an in-place update that \"addresses key limitations of its predecessor\", the alias that served 1017 now serves 1214 with API calls unchanged, and the Hugging Face card benchmarks it directly against 1017. The card reports no tracked benchmark: Terminal-Bench 4.1 61.1 (1017: 39.2), Terminal-Bench Science 0.1 46.5, OSWorld V2.1 83.3 (offline subset), SWE-sweep 13.1 and THU-ResearchMath 65.7, with coding-agent runs in the Claude Code harness. The card's safetensors metadata gives 763B parameters, more than the 552B reported for V4.1-Flash, and it is not explained. Artificial Analysis (third-party, max effort, the only variant it lists) gives Intelligence Index 41 (v5.0.2), $0.86 per task, 242 tok/s and 26.99 s to the first answer token on DeepSeek's API, plus HLE-Diamond 33.1% and Terminal-Bench 4.1 53.0%, neither of them tracked versions."
+  },
+  {
+    "id": "clef-2",
+    "name": "Clef 2",
+    "company": "cloudflare",
+    "releaseDate": "2026-12-11",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "system-one",
+    "contextWindow": 65536,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.24,
+      "outputPerMTok": 0
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "cloudflare",
+        "id": "@cf/cloudflare/clef-2"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Takes up to 32 images in one request where Clef took four, so a whole batch of screenshots or product photos can feed a single decision",
+      "Answers a typical request in about a tenth of a second and pulls further ahead of Clef as inputs get longer, per Cloudflare's own timings",
+      "Same Jev-compatible interface and question types as Clef — moving over means changing the model ID and selector, nothing else"
+    ],
+    "weaknesses": [
+      "Not uniformly better than Clef: in Cloudflare's own tables it slips on tool retrieval and hallucination detection, and Jev 1.14 still wins its customer-service workflow",
+      "No audio or video input — those still need the separate Clef-omni model",
+      "Every accuracy and latency claim is Cloudflare's own, with no independent evaluation yet"
+    ],
+    "notes": "Not an LLM: the second-generation Clef decision model, returning a probability for every allowed option of typed noul, choice and score questions instead of generating text, so none of this site's benchmarks apply and every cell is null by design (Cloudflare's GPQA Diamond 71.9 and MMLU-Pro 91.0 are decision-format runs, not comparable). Announced 2026-12-11 in the Workers AI changelog as @cf/cloudflare/clef-2, with Apache 2.0 weights at huggingface.co/Cloudflare/clef-2; the card says it is post-trained from Qwen4-35B-A3B with its vision encoder kept, and the safetensors metadata gives 57B parameters. The Workers AI model page gives a 65,536-token context (images and questions count against it), up to 32 images per request (16 MiB total, 1,024 tokens each) and up to 64 questions; $0.24 per million input tokens is unchanged from Clef, and Cloudflare states output tokens are not billed, hence 0. Cloudflare calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces Clef, so predecessorId is null. No Artificial Analysis coverage; knowledge cutoff unpublished."
   }
 ]
