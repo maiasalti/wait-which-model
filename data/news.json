@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-17-mistral-5-nano-flash",
+    "date": "2026-12-17",
+    "title": "Mistral AI previews Mistral 5 Nano and Flash, two open-weight models with 1M-token context",
+    "summary": "Mistral released preview weights and API access for Mistral 5 Nano and Mistral 5 Flash, priced at $0.105/$0.30 and $0.21/$0.60 per million input/output tokens respectively, both with a 1-million-token context window under an MIT-derived open-weight licence. Mistral says Nano is small enough to run on a single GPU and Flash beats the outgoing Mistral Large 4 on its own pull-request test; independent benchmark coverage is thin and conflicting so far.",
+    "category": "release",
+    "companies": [
+      "mistral"
+    ],
+    "modelIds": [
+      "mistral-5-nano",
+      "mistral-5-flash"
+    ],
+    "sourceName": "Mistral AI",
+    "sourceUrl": "https://mistral.ai/news/mistral-5/"
+  },
+  {
     "id": "2026-12-15-openai-federal-ai-agency",
     "date": "2026-12-15",
     "title": "OpenAI pitches Washington on a new federal AI agency with a companion international body",

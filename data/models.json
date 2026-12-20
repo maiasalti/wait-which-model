@@ -25109,5 +25109,93 @@
       "Every accuracy and latency claim is Cloudflare's own, with no independent evaluation yet"
     ],
     "notes": "Not an LLM: the second-generation Clef decision model, returning a probability for every allowed option of typed noul, choice and score questions instead of generating text, so none of this site's benchmarks apply and every cell is null by design (Cloudflare's GPQA Diamond 71.9 and MMLU-Pro 91.0 are decision-format runs, not comparable). Announced 2026-12-11 in the Workers AI changelog as @cf/cloudflare/clef-2, with Apache 2.0 weights at huggingface.co/Cloudflare/clef-2; the card says it is post-trained from Qwen4-35B-A3B with its vision encoder kept, and the safetensors metadata gives 57B parameters. The Workers AI model page gives a 65,536-token context (images and questions count against it), up to 32 images per request (16 MiB total, 1,024 tokens each) and up to 64 questions; $0.24 per million input tokens is unchanged from Clef, and Cloudflare states output tokens are not billed, hence 0. Cloudflare calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces Clef, so predecessorId is null. No Artificial Analysis coverage; knowledge cutoff unpublished."
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "company": "mistral",
+    "releaseDate": "2026-12-17",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 256000,
+    "pricing": { "inputPerMTok": 0.105, "outputPerMTok": 0.30 },
+    "costPerTask": { "usd": null, "effort": null },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": { "outputTokensPerSec": null, "timeToFirstTokenSec": null, "effort": null },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Small enough to serve on a single GPU, unusual for an open-weight model reported at this capability level",
+      "Holds up on agentic security work in Mistral's own testing, including cyber-defence and vulnerability-patching tasks"
+    ],
+    "weaknesses": [
+      "Reasons at length before answering, so high raw throughput doesn't translate into a fast-feeling first answer",
+      "Agentic coding is reported as a weaker spot than its larger Mistral 5 Flash sibling"
+    ],
+    "notes": "Preview open-weight release (announced 2026-12-17, alongside Mistral 5 Flash) under a MIT-derived open-weight licence with use restrictions for large resellers/high-revenue companies; exact licence name/terms and official Hugging Face URL could not be confirmed from a primary source this run (outbound fetches to mistral.ai and huggingface.co were blocked by this environment's network policy), so license is left null — see data/spec-gaps.md. Press reports an Artificial Analysis Intelligence Index score and Terminal-Bench 4.1 figure, but these use suites/versions not tracked here and the figures conflict across secondary sources, so benchmarks are left null — see data/stats-gaps.md."
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "company": "mistral",
+    "releaseDate": "2026-12-17",
+    "status": "unknown",
+    "tier": "balanced",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 256000,
+    "pricing": { "inputPerMTok": 0.21, "outputPerMTok": 0.60 },
+    "costPerTask": { "usd": null, "effort": null },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": { "outputTokensPerSec": null, "timeToFirstTokenSec": null, "effort": null },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Solves real pull requests well in Mistral's own 200-PR test, well ahead of the outgoing Mistral Large 4 on that task",
+      "Takes image input alongside text"
+    ],
+    "weaknesses": [
+      "Trails DeepSeek's competing Flash-class model on coding-agent and terminal benchmarks per early third-party testing",
+      "Reported as verbose, burning many output tokens per task relative to its size class"
+    ],
+    "notes": "Preview open-weight release (announced 2026-12-17, alongside Mistral 5 Nano) under a MIT-derived open-weight licence with use restrictions for large resellers/high-revenue companies; exact licence name/terms and official Hugging Face URL could not be confirmed from a primary source this run (outbound fetches to mistral.ai and huggingface.co were blocked by this environment's network policy), so license is left null — see data/spec-gaps.md. Press reports an Artificial Analysis Intelligence Index score and Terminal-Bench 4.1 figure, but these use suites/versions not tracked here and the figures conflict across secondary sources, so benchmarks are left null — see data/stats-gaps.md."
   }
 ]

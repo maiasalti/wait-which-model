@@ -488,3 +488,9 @@ deepseek-v4-1-flash-1214 · retirementDate · 2026-12-16 · New checkpoint; no l
 clef-2 · predecessorId · 2026-12-16 · Workers AI changelog calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces or deprecates Clef; HF card presents it as a separate model. Left null.
 clef-2 · speed · 2026-12-16 · Decision model with no token output; Cloudflare gives ~100 ms typical latency, not tokens/s, and AA has no page. Left null.
 clef-2 · retirementDate · 2026-12-16 · New release; no lifecycle notice. Left null.
+mistral-5-nano · license, apiIds · 2026-12-17 · Secondary coverage describes an MIT-derived open-weight licence with reseller/high-revenue restrictions, but exact licence name, URL and API model string conflict across sources; outbound fetches to mistral.ai and huggingface.co were blocked by this environment's network policy this run. Left null/empty — needs primary-source confirmation.
+mistral-5-nano · predecessorId, retirementDate · 2026-12-17 · New preview release; no primary source reachable this run to check for an explicit replacement statement or lifecycle notice. Left null.
+mistral-5-nano · speed · 2026-12-17 · Reported figures (output tokens/sec, time-to-first-token) are not clearly attributed between Nano and Flash across secondary sources and no Artificial Analysis page could be fetched directly. Left null.
+mistral-5-flash · license, apiIds · 2026-12-17 · Same as mistral-5-nano: licence name/URL and API model string unconfirmed from a primary source this run. Left null/empty.
+mistral-5-flash · predecessorId, retirementDate · 2026-12-17 · New preview release; no primary source reachable this run. Left null.
+mistral-5-flash · speed · 2026-12-17 · Same ambiguity as mistral-5-nano. Left null.
