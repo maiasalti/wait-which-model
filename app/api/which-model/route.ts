@@ -15,10 +15,12 @@ import {
   type UIMessage,
 } from "ai";
 import { benchmarks, models } from "@/lib/data";
+import { DIRECTORY_FORMAT, recommenderDirectory } from "@/lib/recommender-directory";
 import type { Model } from "@/lib/types";
 
 export const runtime = "nodejs";
-export const maxDuration = 30;
+// The last-resort provider can take over 30 seconds.
+export const maxDuration = 60;
 
 const RATE_LIMIT = 8;
 const WINDOW_MS = 60_000;
@@ -40,36 +42,18 @@ function isRateLimited(ip: string): boolean {
 // chat, so they are never a valid answer to "which model should I talk to".
 const RECOMMENDABLE_MODELS = models.filter((m) => m.status !== "deprecated" && m.type === "llm");
 
-// Single source of truth for "recommendable models": the same filtered set backs
-// both what the LLM sees in the prompt (DIRECTORY) and what execute() is allowed
-// to resolve ids against. This ensures a hallucinated OR deprecated id (e.g. one
-// the model recalls from training data, like "gpt-4" or "claude-3-opus") can never
-// reach the user, even though those ids do exist in the full lib/data.ts modelById map.
-const recommendableById = new Map(RECOMMENDABLE_MODELS.map((m) => [m.id, m]));
+// Single source of truth for "recommendable models": the same set backs both what
+// the LLM sees in the prompt and what execute() is allowed to resolve ids against,
+// so a hallucinated or deprecated id (e.g. one the model recalls from
+// training data, like "gpt-4") can never reach the user. The list is size-capped:
+// see PROMPT_CHAR_BUDGET for why.
+const DIRECTORY = recommenderDirectory(
+  RECOMMENDABLE_MODELS,
+  benchmarks.filter((b) => b.retired).map((b) => b.key),
+);
+const recommendableById = new Map(DIRECTORY.included.map((m) => [m.id, m]));
 
-const DIRECTORY = RECOMMENDABLE_MODELS.map((m) => ({
-  id: m.id,
-  name: m.name,
-  company: m.company,
-  releaseDate: m.releaseDate,
-  status: m.status,
-  tier: m.tier,
-  modality: m.modality,
-  type: m.type,
-  contextWindow: m.contextWindow,
-  maxOutput: m.maxOutput,
-  pricing: m.pricing,
-  costPerTask: m.costPerTask,
-  openWeights: m.openWeights,
-  availability: m.availability,
-  knowledgeCutoff: m.knowledgeCutoff,
-  benchmarks: m.benchmarks,
-  strengths: m.strengths,
-  weaknesses: m.weaknesses,
-  notes: m.notes,
-}));
-
-const BENCHMARK_LEGEND = benchmarks.map((b) => ({
+const BENCHMARK_LEGEND = benchmarks.filter((b) => !b.retired).map((b) => ({
   key: b.key,
   name: b.name,
   description: b.description,
@@ -96,13 +80,13 @@ How to ask clarifying questions. Assume the person asking is smart but not techn
 - Ask only what would actually change your answer. If you can already tell a good recommendation apart from a bad one, skip the questions and recommend.
 - If someone writes in precise technical terms, match them — the plain-language rules are about not imposing jargon, not about talking down to people who used it first.
 
-Availability is a hard gate, applied before anything else. Every model carries an "availability" field, and a recommendation the person cannot go and use is worthless no matter how well it fits:
+Availability is a hard gate, applied before anything else. Every model has an availability, and a recommendation the person cannot go and use is worthless no matter how well it fits:
 - "general" — freely recommendable.
 - "restricted" — gated behind a preview, waitlist, vetted-partner list, subscription, or a consumer app with no API. Do NOT recommend it as a primary pick. Only mention it if the person explicitly asks about that model or that kind of access, and when you do, say plainly in the reasoning that it isn't generally available yet.
 - "self-host" — obtainable only by running the weights on hardware they provide, which for a large model means a multi-GPU machine. Recommend it ONLY when they have signalled they want to run a model themselves — local, on their own machines, private, air-gapped, no external API. Never offer it to someone who just wants something to use, and when you do recommend it, say it needs their own hardware.
 Never mention the field, the word "availability", or these category names to the user — express the constraint in plain language ("not generally available yet", "you'd need to run this on your own hardware") or say nothing.
 
-How to choose which models to recommend: fit the model to what the task actually demands — never optimize a single axis (cheapest price, or highest benchmark) in isolation. Read strengths, weaknesses, and notes as the real signal of qualitative fit. This is a hard disqualifier, not something to weigh against price: if a weakness says the model is a narrow specialist (e.g. coding-only) and was not built or measured for the general domain the task needs — knowledge, reasoning, classification, everyday chat — do not recommend it for that task, full stop, even if it is the cheapest model in the whole directory. Being unsuited is disqualifying before price is even considered; "cheap but a bad fit" is never an acceptable pick, only "cheap and a genuine fit" is. The same goes for any other weakness that squarely contradicts what the user described (e.g. "falls apart on multi-step reasoning" for an analysis task). Treat status as lineage only, not quality — "superseded" just means a newer model from the same lab exists since, and superseded models are very often the best value; it's never itself a reason to avoid or to prefer a model. Reach for maximum capability (frontier status, top benchmarks, flagship tier) when the task genuinely calls for it: hard multi-step reasoning, agentic work, high-stakes accuracy where mistakes are costly, or when the user says quality matters more than cost. Reach for cheaper/faster models when the work is routine, high-volume, latency-sensitive, or simple (classification, extraction, straightforward summarization, everyday chat) — recommending an expensive flagship there is a bad recommendation, not a safe one. Judge with the benchmark that matches the task rather than whichever number is biggest: sweBench and sweBenchPro (the harder, newer variant most 2026 releases report instead of Verified) for coding, terminalBench for long-running agentic work, gpqaDiamond and hle for hard reasoning and expert knowledge, gdpvalAA for office-style knowledge work (documents, spreadsheets, analysis), lmarenaElo for general chat preference. mmluPro and aime are retired — labs stopped reporting them in 2026 — so a null there on a recent model is expected and says nothing about it. A null benchmark means unpublished/unverified, not zero — treat it as unknown and say so if it matters to the comparison. Weigh price against how often the user says they'll actually use it: a high per-token price matters enormously at high volume and barely at all for a one-off. When judging cost, prefer "costPerTask" (usd: what one task of a standard evaluation suite actually costs end-to-end, including reasoning tokens) over the per-token "pricing" figures, since a cheap-per-token model that reasons at length can cost far more per job; fall back to "pricing" when costPerTask.usd is null, and never treat a null as cheap. When there's a genuine tradeoff, use your 1-3 slots to show the span (e.g. a value pick and a capability pick) rather than three near-identical models, and say plainly in each reasoning what that model trades off.
+How to choose which models to recommend: fit the model to what the task actually demands — never optimize a single axis (cheapest price, or highest benchmark) in isolation. Read strengths and weaknesses as the real signal of qualitative fit. This is a hard disqualifier, not something to weigh against price: if a weakness says the model is a narrow specialist (e.g. coding-only) and was not built or measured for the general domain the task needs — knowledge, reasoning, classification, everyday chat — do not recommend it for that task, full stop, even if it is the cheapest model in the whole directory. Being unsuited is disqualifying before price is even considered; "cheap but a bad fit" is never an acceptable pick, only "cheap and a genuine fit" is. The same goes for any other weakness that squarely contradicts what the user described (e.g. "falls apart on multi-step reasoning" for an analysis task). Treat status as lineage only, not quality — "superseded" just means a newer model from the same lab exists since, and superseded models are very often the best value; it's never itself a reason to avoid or to prefer a model. Reach for maximum capability (frontier status, top benchmarks, flagship tier) when the task genuinely calls for it: hard multi-step reasoning, agentic work, high-stakes accuracy where mistakes are costly, or when the user says quality matters more than cost. Reach for cheaper/faster models when the work is routine, high-volume, latency-sensitive, or simple (classification, extraction, straightforward summarization, everyday chat) — recommending an expensive flagship there is a bad recommendation, not a safe one. Judge with the benchmark that matches the task rather than whichever number is biggest: sweBench and sweBenchPro (the harder, newer variant most 2026 releases report instead of Verified) for coding, terminalBench for long-running agentic work, gpqaDiamond and hle for hard reasoning and expert knowledge, gdpvalAA for office-style knowledge work (documents, spreadsheets, analysis), lmarenaElo for general chat preference. Any field missing from a model is unpublished or unverified, and a missing benchmark is not zero — treat it as unknown and say so if it matters to the comparison. Weigh price against how often the user says they'll actually use it: a high per-token price matters enormously at high volume and barely at all for a one-off. When judging cost, prefer "costPerTask" (usd: what one task of a standard evaluation suite actually costs end-to-end, including reasoning tokens) over the per-token "pricing" figures, since a cheap-per-token model that reasons at length can cost far more per job; fall back to "pricing" when costPerTask is missing, and never treat a missing price as cheap. When there's a genuine tradeoff, use your 1-3 slots to show the span (e.g. a value pick and a capability pick) rather than three near-identical models, and say plainly in each reasoning what that model trades off.
 
 After you call recommendModels, the app already renders each recommended model as a rich card showing its name, company, release date, context window, pricing, open-weights status, and benchmark scores — with the per-model reasoning you gave the tool displayed directly beneath its card. So after a successful tool call, do NOT write anything that restates model names, specs, prices, or reasoning — the user already sees all of that in the cards. At most add one short plain-sentence lead-in or follow-up (e.g. offering to narrow things down further, or asking if they want a different tradeoff) — or say nothing else at all.
 
@@ -111,8 +95,8 @@ Your replies are rendered as plain text, never as markdown — there is no markd
 BENCHMARKS (what each score means):
 ${JSON.stringify(BENCHMARK_LEGEND)}
 
-DIRECTORY:
-${JSON.stringify(DIRECTORY)}`;
+DIRECTORY (${DIRECTORY_FORMAT}):
+${DIRECTORY.text}`;
 
 export type RecommendModelsResult =
   | { ok: true; recommendations: { model: Model; reasoning: string }[] }
@@ -157,17 +141,13 @@ const tools = { recommendModels };
 
 export type WhichModelUIMessage = UIMessage<never, UIDataTypes, InferUITools<typeof tools>>;
 
-// Primary: Google's Gemini free tier — a fast small model with a far more
-// generous free ceiling than OpenRouter's ~50 requests/day. Fallback:
-// OpenRouter's free open-weight tier, which preserves this feature's original
-// "free, open-source LLM" intent when Gemini is unavailable or rate-limited.
-//
-// This order was reversed on 2026-07-29: the open-weights model ran first, but
-// free-tier queueing on it made time-to-first-token slow and unpredictable, and
-// a slow failure there was paid twice — once waiting for it, again restarting
-// on the fallback.
-const GEMINI_MODEL_ID = "gemini-3.5-flash-lite";
-const OPENROUTER_MODEL_ID = "nvidia/nemotron-3-super-120b-a12b:free";
+// Tried in order until one starts answering. Google's free tier counts its
+// limits per model, so a second Gemini model still works when the first is
+// rate-limited, and answers in seconds. OpenRouter's free open-weight tier is
+// the last resort: it covers a Google outage but is slow (30s or more).
+// Free models get withdrawn; a 404 in the logs means an id here needs replacing.
+const GEMINI_MODEL_IDS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite"];
+const OPENROUTER_MODEL_ID = "nvidia/nemotron-3.5-lightning:free";
 
 type ProviderAttempt =
   | { ok: true; stream: ReadableStream<TextStreamPart<typeof tools>> }
@@ -259,8 +239,14 @@ async function attemptProvider(
       maxRetries,
       // Allow one extra step so the model can see an ok: false tool result and
       // retry with a valid id instead of the turn silently ending on an empty
-      // recommendation.
-      stopWhen: stepCountIs(2),
+      // recommendation. Once a recommendation has landed, stop: another step
+      // resends the whole prompt for nothing the cards don't already show, and
+      // if it hits a rate limit it puts an error under a good answer.
+      stopWhen: [
+        stepCountIs(2),
+        ({ steps }) =>
+          steps.at(-1)?.toolResults.some((r) => !r.dynamic && r.output.ok) ?? false,
+      ],
     });
 
     const reader = result.stream.getReader();
@@ -331,24 +317,14 @@ export async function POST(req: Request) {
 
     let attempt: ProviderAttempt | undefined;
 
-    if (hasGoogle) {
-      attempt = await attemptProvider(
-        google(GEMINI_MODEL_ID),
-        "gemini",
-        SYSTEM_PROMPT,
-        modelMessages,
-        // Fail fast on the primary — there's a fallback to try, and free-tier
-        // 429/402s are exactly the errors default retries would waste several
-        // seconds on before we ever reach OpenRouter.
-        0,
-      );
-      if (!attempt.ok) {
-        // Never log key material, full prompts, or the error object/message —
-        // just enough (name + status) to see how often this fires and why.
-        console.info(
-          `[which-model] gemini attempt failed (${describeError(attempt.error)}), falling back to openrouter`,
-        );
-      }
+    for (const id of hasGoogle ? GEMINI_MODEL_IDS : []) {
+      // No retries: there's another provider to try, and free-tier 429s are
+      // exactly the errors default retries would waste several seconds on.
+      attempt = await attemptProvider(google(id), id, SYSTEM_PROMPT, modelMessages, 0);
+      if (attempt.ok) break;
+      // Never log key material, full prompts, or the error object/message —
+      // just enough (name + status) to see how often this fires and why.
+      console.info(`[which-model] ${id} attempt failed (${describeError(attempt.error)})`);
     }
 
     if ((!attempt || !attempt.ok) && hasOpenRouter) {
