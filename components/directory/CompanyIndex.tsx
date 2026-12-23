@@ -100,8 +100,7 @@ export function CompanyIndex() {
           No companies match these filters. Clear one to widen the view.
         </p>
       ) : (
-        // items-start: an opened card grows on its own, not its whole row.
-        <div className="grid grid-cols-1 items-start gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {shown.map((l) => (
             <CompanyCard key={l.company.id} listing={l} />
           ))}
