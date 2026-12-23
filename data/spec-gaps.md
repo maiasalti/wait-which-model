@@ -435,7 +435,6 @@ microsoft-decision-1-1 · predecessorId · 2026-11-19 · GA post (commandline.mi
 microsoft-decision-1-1 · speed · 2026-11-19 · Decision model with no output tokens; no Artificial Analysis speed entry. Left null.
 microsoft-decision-1-1 · retirementDate · 2026-11-19 · No lifecycle notice. Left null.
 glm-5-4 · predecessorId · 2026-11-24 · docs.z.ai/guides/llm/glm-5.4 calls it Z.ai's "latest flagship" and sets its Coding Plan quota relative to GLM-5.3, but has no replace/successor wording; GLM-5.3 stays available (coverage recommends A/B testing the two). Left null.
-glm-5-4 · license · 2026-11-24 · Not applicable — weights unreleased (huggingface.co/zai-org/GLM-5.4 not public); Z.ai says they will be open-sourced after safety hardening, no date. Re-check once published.
 glm-5-4 · retirementDate · 2026-11-24 · No lifecycle notice. Left null.
 hy4 · predecessorId · 2026-11-25 · Tencent Cloud's Hy API guide (tencentcloud.com/document/product/1300/80695) calls it "The official release of Hy4" with "comprehensive and substantial improvements over Hy4 Preview" and marks hy4-preview "(to be discontinued soon)"; the HF card says only "Compared with Hy4 preview, Hy4 substantially scales up…". No explicit replace/successor wording, so left null.
 hy4 · speed · 2026-11-25 · Not on Artificial Analysis (artificialanalysis.ai/models/hy4 404). Left null.
