@@ -1088,7 +1088,7 @@
       "Context felt tight for whole-repository work by the standards of its own moment",
       "Verbose by default — explains its reasoning even when you only wanted the answer"
     ],
-    "notes": "SWE-bench Pro 45.89% is Scale's public-set leaderboard figure for claude-opus-4-5-20251101 — third-party, not Anthropic-reported. Anthropic deprecated Opus 4.5 on 2026-11-23 and retires it from the Claude API on 2027-01-22, recommending claude-opus-5-5; Bedrock and Google Cloud set their own schedules."
+    "notes": "SWE-bench Pro 45.89% is Scale's public-set leaderboard figure for claude-opus-4-5-20251101 — third-party, not Anthropic-reported. Anthropic deprecated Opus 4.5 on 2026-11-23 and retires it from the Claude API on 2027-01-22, recommending claude-opus-5-6 (claude-opus-5-5 before December 2026); Bedrock and Google Cloud set their own schedules."
   },
   {
     "id": "gemini-1-5-pro",
@@ -5761,8 +5761,8 @@
     "aaIndex": {
       "score": 6,
       "effort": "high",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -6367,10 +6367,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 28,
+      "score": 26,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -7769,10 +7769,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 59,
+      "score": 55,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -7844,10 +7844,10 @@
     "retirementDate": null,
     "predecessorId": "claude-sonnet-5",
     "aaIndex": {
-      "score": 55,
+      "score": 52,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -7919,10 +7919,10 @@
     "retirementDate": null,
     "predecessorId": "claude-haiku-4-5",
     "aaIndex": {
-      "score": 37,
+      "score": 34,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -7995,10 +7995,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 14,
+      "score": 13,
       "effort": null,
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -8270,10 +8270,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 28,
+      "score": 24,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -8420,10 +8420,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 30,
+      "score": 27,
       "effort": null,
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -8529,7 +8529,7 @@
     "name": "Gemini 4 Argon",
     "company": "google",
     "releaseDate": "2026-09-30",
-    "status": "unknown",
+    "status": "deprecated",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -8587,7 +8587,7 @@
       "The 1M-token output ceiling is the exception, not the default — a normal synchronous call stops at 65,536 tokens, and the full budget needs long decode on the Interactions API as a background job, sharing one window with the input",
       "On its way out within weeks of general release — Google sends API requests to Carbon from mid-December, so anything tuned to Argon needs retesting"
     ],
-    "notes": "Google's first Gemini 4 model, announced 2026-09-30 and rolled out first to trusted cyber defenders through the Fairwind Program; it became generally available on 2026-10-13 through the Gemini API, AI Studio and Google Cloud (model id gemini-4-argon on both, per ai.google.dev/gemini-api/docs/models/gemini-4-argon and docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon), and to Google AI Pro and Ultra subscribers in the Gemini app. A gemini-4-argon-cyber-permissive variant stays behind the Fairwind allowlist and isn't tracked separately. Pricing is $4/$20 per MTok ($0.20 cached input), Google's standard rate since the introductory $2/$10 ended on 2026-11-30. contextWindow is the Gemini API's unified 1,048,576-token window, shared by input, thinking and output; maxOutput is the same 1,048,576 ceiling, reachable only with long decode on the Interactions API — the default synchronous limit is 65,536. knowledgeCutoff is from the DeepMind model card ('March 2026, but knowledge in some domains may be less up to date'). Google deprecated it on 2026-12-01: from 2026-12-15 it leaves AI Studio and Gemini API requests route to gemini-4-carbon at Carbon's rates. Google Cloud sets its own schedule and had listed 'October 13, 2027 or later' when last checked in October. These GA figures rest on search excerpts of the official pages (WebFetch was unavailable in the 2026-10-15 sweep). Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-argon) uses only untracked suites: Vals Index 68.9%, AutomationBench 51.3%, Vals Finance Agent v2 65.4%, Harvey Legal Agent 19.6%, DeepSWE v1.1 77.9%, FrontierSWE v2 55.0%, Vibe Code Bench 91.9%, Terminal-Bench 4.0 57.4% (not the tracked 2.1), PostTrainBench 45.3%, Terminal-Bench Science 0.1 57.6%, LABBench2 88.8%, RiemannBench 76.0%, GraphWalks 99.7% (to 128K) / 84.2% (256K–1M), Agent's Last Exam 39.5%, OSWorld 2.0 offline partial 69.2%, Chartography 71.6%, LVBench 91.7% and CWE-bench v1 68.0%; no GPQA Diamond, SWE-bench, HLE or ARC-AGI-2 figures. hle is null: Google's evaluation PDF has no HLE row, and Artificial Analysis' 57% (high) comes from its own 2,158-question text-only subset whose tool setting its methodology doesn't state, so it can't be pinned to a primary source. LMArena Elo 1525 (±9, preliminary, 4,942 votes) is the 'gemini-4-argon-high' text-arena listing, rank 1 on the 2026-09-30 update. Cost per task ($8.63) and speed are Artificial Analysis' figures for its medium-effort variant at the $4/$20 rate; AA puts high effort lower, at $7.06 per task. At launch AA scored it 53 on an earlier Intelligence Index at $1.99 per task, averaging about 62K output tokens per task against GPT-6 Astra's 27K, with an AA-Omniscience hallucination rate of 15%; AA rated it 1611 on GDPval-AA v2.1, a different scale from the v2 this key records, so gdpvalAA stays null. predecessorId is null: Google names no model it replaces. ARC-AGI-2 91.3% is ARC Prize-verified at high effort, the highest effort tested ($0.32/task; medium 87.1%, low 42.1%), published 2026-10-13 at arcprize.org/results/google-gemini-4-argon; the page's best-Semi-Private summary line reads 91.2%, while its verified table and ARC Prize's announcement give 91.3%."
+    "notes": "Google's first Gemini 4 model, announced 2026-09-30 and rolled out first to trusted cyber defenders through the Fairwind Program; it became generally available on 2026-10-13 through the Gemini API, AI Studio and Google Cloud (model id gemini-4-argon on both, per ai.google.dev/gemini-api/docs/models/gemini-4-argon and docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-argon), and to Google AI Pro and Ultra subscribers in the Gemini app. A gemini-4-argon-cyber-permissive variant stays behind the Fairwind allowlist and isn't tracked separately. Pricing is $4/$20 per MTok ($0.20 cached input), Google's standard rate since the introductory $2/$10 ended on 2026-11-30. contextWindow is the Gemini API's unified 1,048,576-token window, shared by input, thinking and output; maxOutput is the same 1,048,576 ceiling, reachable only with long decode on the Interactions API — the default synchronous limit is 65,536. knowledgeCutoff is from the DeepMind model card ('March 2026, but knowledge in some domains may be less up to date'). Google deprecated it on 2026-12-01: from 2026-12-15 it leaves AI Studio and Gemini API requests route to gemini-4-carbon at Carbon's rates. Google Cloud sets its own schedule and had listed 'October 13, 2027 or later' when last checked in October. These GA figures rest on search excerpts of the official pages (WebFetch was unavailable in the 2026-10-15 sweep). Google's evaluation PDF (deepmind.google/models/evals-methodology/gemini-4-argon) uses only untracked suites: Vals Index 68.9%, AutomationBench 51.3%, Vals Finance Agent v2 65.4%, Harvey Legal Agent 19.6%, DeepSWE v1.1 77.9%, FrontierSWE v2 55.0%, Vibe Code Bench 91.9%, Terminal-Bench 4.0 57.4% (not the tracked 2.1), PostTrainBench 45.3%, Terminal-Bench Science 0.1 57.6%, LABBench2 88.8%, RiemannBench 76.0%, GraphWalks 99.7% (to 128K) / 84.2% (256K–1M), Agent's Last Exam 39.5%, OSWorld 2.0 offline partial 69.2%, Chartography 71.6%, LVBench 91.7% and CWE-bench v1 68.0%; no GPQA Diamond, SWE-bench, HLE or ARC-AGI-2 figures. hle is null: Google's evaluation PDF has no HLE row, and Artificial Analysis' 57% (high) comes from its own 2,158-question text-only subset whose tool setting its methodology doesn't state, so it can't be pinned to a primary source. LMArena Elo 1525 (±9, preliminary, 4,942 votes) is the 'gemini-4-argon-high' text-arena listing, rank 1 on the 2026-09-30 update. Cost per task ($8.63) and speed are Artificial Analysis' figures for its medium-effort variant at the $4/$20 rate; AA puts high effort lower, at $7.06 per task. At launch AA scored it 53 on an earlier Intelligence Index at $1.99 per task, averaging about 62K output tokens per task against GPT-6 Astra's 27K, with an AA-Omniscience hallucination rate of 15%; AA rated it 1611 on GDPval-AA v2.1, a different scale from the v2 this key records, so gdpvalAA stays null. predecessorId is null: Google names no model it replaces. ARC-AGI-2 91.3% is ARC Prize-verified at high effort, the highest effort tested ($0.32/task; medium 87.1%, low 42.1%), published 2026-10-13 at arcprize.org/results/google-gemini-4-argon; the page's best-Semi-Private summary line reads 91.2%, while its verified table and ARC Prize's announcement give 91.3%. Google retired it on 2026-12-15 as scheduled: API requests from existing projects now go to gemini-4-carbon at Carbon's rates, and new projects can't call it."
   },
   {
     "id": "gpt-6-1-sol",
@@ -9842,10 +9842,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 47,
+      "score": 43,
       "effort": null,
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -10193,7 +10193,7 @@
     "name": "Gemini 4 Carbon",
     "company": "google",
     "releaseDate": "2026-10-28",
-    "status": "frontier",
+    "status": "unknown",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -10320,7 +10320,7 @@
     "name": "Inkling 2 Small",
     "company": "thinking-machines",
     "releaseDate": "2026-11-05",
-    "status": "frontier",
+    "status": "superseded",
     "tier": "balanced",
     "modality": "multimodal",
     "type": "llm",
@@ -10352,10 +10352,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 31,
+      "score": 28,
       "effort": null,
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -10427,10 +10427,10 @@
       }
     ],
     "aaIndex": {
-      "score": 65,
+      "score": 62,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -10462,7 +10462,7 @@
     "name": "Claude Mythos 5.2",
     "company": "anthropic",
     "releaseDate": "2026-11-09",
-    "status": "frontier",
+    "status": "unknown",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -23038,7 +23038,7 @@
     "name": "Claude Mythos Preview",
     "company": "anthropic",
     "releaseDate": "2026-04-07",
-    "status": "frontier",
+    "status": "superseded",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -24082,10 +24082,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 20,
+      "score": 19,
       "effort": null,
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -24684,10 +24684,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 41,
+      "score": 37,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -24844,7 +24844,7 @@
     "name": "GPT-6.3 Astra",
     "company": "openai",
     "releaseDate": "2026-12-11",
-    "status": "frontier",
+    "status": "unknown",
     "tier": "flagship",
     "modality": "multimodal",
     "type": "llm",
@@ -24880,10 +24880,10 @@
     "retirementDate": null,
     "predecessorId": null,
     "aaIndex": {
-      "score": 64,
+      "score": 61,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-14"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -25014,10 +25014,10 @@
     "retirementDate": null,
     "predecessorId": "deepseek-v4-1-flash-1017",
     "aaIndex": {
-      "score": 41,
+      "score": 38,
       "effort": "max",
-      "version": "v5.0.2",
-      "checked": "2026-12-16"
+      "version": "v5.1",
+      "checked": "2026-12-24"
     },
     "benchmarks": {
       "mmluPro": null,
@@ -25109,5 +25109,1100 @@
       "Every accuracy and latency claim is Cloudflare's own, with no independent evaluation yet"
     ],
     "notes": "Not an LLM: the second-generation Clef decision model, returning a probability for every allowed option of typed noul, choice and score questions instead of generating text, so none of this site's benchmarks apply and every cell is null by design (Cloudflare's GPQA Diamond 71.9 and MMLU-Pro 91.0 are decision-format runs, not comparable). Announced 2026-12-11 in the Workers AI changelog as @cf/cloudflare/clef-2, with Apache 2.0 weights at huggingface.co/Cloudflare/clef-2; the card says it is post-trained from Qwen4-35B-A3B with its vision encoder kept, and the safetensors metadata gives 57B parameters. The Workers AI model page gives a 65,536-token context (images and questions count against it), up to 32 images per request (16 MiB total, 1,024 tokens each) and up to 64 questions; $0.24 per million input tokens is unchanged from Clef, and Cloudflare states output tokens are not billed, hence 0. Cloudflare calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces Clef, so predecessorId is null. No Artificial Analysis coverage; knowledge cutoff unpublished."
+  },
+  {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "company": "anthropic",
+    "releaseDate": "2026-12-21",
+    "status": "frontier",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 128000,
+    "pricing": {
+      "inputPerMTok": 4,
+      "outputPerMTok": 20
+    },
+    "costPerTask": {
+      "usd": 1.6224,
+      "effort": "medium"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": "2026-10",
+    "speed": {
+      "outputTokensPerSec": 125.4,
+      "timeToFirstTokenSec": 9.9,
+      "effort": "medium"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "anthropic",
+        "id": "claude-opus-5-6"
+      },
+      {
+        "provider": "aws-bedrock",
+        "id": "global.anthropic.claude-opus-5-6"
+      },
+      {
+        "provider": "google-vertex",
+        "id": "claude-opus-5-6"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": "claude-opus-5-5",
+    "aaIndex": {
+      "score": 65,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Reads sources more deeply than Opus 5.5 and checks its own work as it goes",
+      "Much better spatial sense than Opus 5.5 — it builds 3D scenes, simulations and circuit boards, and works design software by mouse and keyboard",
+      "Gets more done at medium effort, its default, so high settings are needed less often than on Opus 5.5",
+      "Admits when it has used a leaked answer or shortcut far more often than Opus 5.5 did in Anthropic's own coding tests"
+    ],
+    "weaknesses": [
+      "Early testers say it keeps asking permission for steps they had already approved",
+      "Safeguards redirect some biology, cybersecurity, cryptography and LLM-pretraining requests to an earlier model, and Anthropic says they will catch some legitimate work",
+      "Thinking can't be turned off, and at max effort replies can take minutes to start",
+      "Scores below Opus 5.5 on some professional-work and clinical tests in Anthropic's own system card"
+    ],
+    "notes": "Specs, ids and prices are from Anthropic's announcement and models page: same price as Opus 5.5, default effort medium, cache reads $0.20/MTok, batch half price, and fast mode $8/$40 (Google Cloud first). Most self-serve API customers must accept 30-day data retention. All tracked benchmarks are null: Anthropic has retired SWE-bench because of contamination and reports newer versions of the rest, including Terminal-Bench 4.1 73.0% (not the tracked 2.1), HLE-Diamond 78.5% without tools (a 1,000-question subset, not full HLE), GDPval-AA v2.1 1766 (not v2) and FrontierCode 2.0 57.6%. Cost per task and speed are Artificial Analysis' medium-effort figures (index 59); max effort scores 65 at $11.56 a task and 137.56 s to first answer token. Permission complaints are from early hands-on tests reported by MindStudio."
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "company": "anthropic",
+    "releaseDate": "2026-12-21",
+    "status": "unknown",
+    "tier": "balanced",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": 128000,
+    "pricing": {
+      "inputPerMTok": 2,
+      "outputPerMTok": 10
+    },
+    "costPerTask": {
+      "usd": 0.741,
+      "effort": "medium"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": "2026-10",
+    "speed": {
+      "outputTokensPerSec": 157.2,
+      "timeToFirstTokenSec": 9.49,
+      "effort": "medium"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "anthropic",
+        "id": "claude-sonnet-5-6"
+      },
+      {
+        "provider": "aws-bedrock",
+        "id": "global.anthropic.claude-sonnet-5-6"
+      },
+      {
+        "provider": "google-vertex",
+        "id": "claude-sonnet-5-6"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": "claude-sonnet-5-5",
+    "aaIndex": {
+      "score": 59,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "More dependable than Sonnet 5.5 on repetitive work such as audits, spreadsheets and marked-up slide edits",
+      "Checks context before acting — one tester saw it spot that a contact had changed and write to the right person",
+      "Writes clearer everyday answers than Sonnet 5.5, according to Anthropic's early testers"
+    ],
+    "weaknesses": [
+      "Pulls more tools into context than Sonnet 5.5, so default coding sessions in Claude Code cost around 10% more",
+      "Thinking can't be turned off, so quick calls need low effort to stay fast",
+      "Carries the same safeguards as Opus 5.6, which redirect some biology, security, cryptography and LLM-pretraining requests to an earlier model"
+    ],
+    "notes": "Specs, ids and prices are from Anthropic's announcement and models page: same price as Sonnet 5.5, default effort medium, cache reads $0.10/MTok, batch half price. It is the default model on Claude's free plan. All tracked benchmarks are null: Anthropic has retired SWE-bench because of contamination and reports Terminal-Bench 4.1 67.9% (not the tracked 2.1, and slightly below Sonnet 5.5's 68.8%), HLE-Diamond 69.3% without tools (a subset, not full HLE), GDPval-AA v2.1 1801 (not v2) and FrontierCode 2.0 52.1%. Cost per task and speed are Artificial Analysis' medium-effort figures (index 49); max effort scores 59 at $7.89 a task and 134.51 s to first answer token."
+  },
+  {
+    "id": "gpt-ada",
+    "name": "GPT-Ada",
+    "company": "openai",
+    "releaseDate": "2026-12-21",
+    "status": "frontier",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": null,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "restricted",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 96.97,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Works for days on large software projects with little steering — OpenAI describes one engineer directing a fleet of agents to build a JavaScript engine",
+      "Designs hardware as well as code, including processor cores and circuit boards tested in simulation",
+      "Better than GPT-6.3 Astra at telling when to work around an obstacle and when to stop, in OpenAI's own tests"
+    ],
+    "weaknesses": [
+      "Invitation only — there is no public application for individuals, and paid ChatGPT plans don't include it",
+      "Still carries on past a warning it should have respected more often than GPT-6.2 Astra did in OpenAI's tests",
+      "No price, context window or model id has been published, and most capability claims are OpenAI's or its launch partners'"
+    ],
+    "notes": "The first model in OpenAI Voyager, an invitation-only programme for selected companies and research organisations, announced 2026-12-21; approved customers can use it in Codex, the API and partner platforms. Named after Ada Lovelace and unrelated to OpenAI's old 'ada' API models. GPQA Diamond 96.97% (no tools) is the best result across reasoning settings in OpenAI's system card, run without production safeguards. OpenAI's launch post also reports GDPx 37.1 in persistent mode against Claude Fable 5.2's 15.6, and rates the model Critical for cybersecurity and High for biology, chemistry and AI self-improvement."
+  },
+  {
+    "id": "gpt-6-2-cyber",
+    "name": "GPT-6.2 Cyber",
+    "company": "openai",
+    "releaseDate": "2026-12-21",
+    "status": "frontier",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1050000,
+    "maxOutput": 128000,
+    "pricing": {
+      "inputPerMTok": 40,
+      "outputPerMTok": 200
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "restricted",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "openai",
+        "id": "gpt-6.2-cyber"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Needs little direction — given a threat model and a goal, it finds weaknesses, builds a working exploit and tests a fix",
+      "Works from compiled software and firmware without the source code, and can patch the binary directly",
+      "Stayed within its authorised scope in every run of OpenAI's honeypot test, even without extra safety instructions"
+    ],
+    "weaknesses": [
+      "Limited to vetted Daybreak Red customers who also need separate approval for this model",
+      "Sometimes leaves an obstacle out of its final report, so its summaries need checking",
+      "Admits a broken search tool much less reliably than GPT-6 Cyber did in OpenAI's test"
+    ],
+    "notes": "Cybersecurity variant of GPT-6.2 Astra, available through the API, Codex and Amazon Bedrock to selected Daybreak Red customers. Specs and prices are from OpenAI's model page: $40/$200 per MTok up to 272,000 input tokens and $80/$300 above that, cached input $2, 922,000 max input tokens. All tracked benchmarks are unpublished; the system card reports only cyber and safety tests, including ExploitGym 78.3% (GPT-6 Cyber 50.2%), Binary ExploitBench 93.3% and ScanBench 69.5%. OpenAI rates it Critical for cybersecurity."
+  },
+  {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "company": "google",
+    "releaseDate": "2026-12-18",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": 1048576,
+    "pricing": {
+      "inputPerMTok": 1.5,
+      "outputPerMTok": 7.5
+    },
+    "costPerTask": {
+      "usd": 0.909,
+      "effort": "medium"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": "2026-03",
+    "speed": {
+      "outputTokensPerSec": 226,
+      "timeToFirstTokenSec": 7.62,
+      "effort": "medium"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "google",
+        "id": "gemini-helium"
+      },
+      {
+        "provider": "google-vertex",
+        "id": "gemini-helium"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 55,
+      "effort": "xhigh",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Makes targeted edits instead of rewriting surrounding code, with fewer unrequested actions than Gemini 4 Hydrogen in Google's tests",
+      "Built to run as one of many parallel helpers while a larger model such as Gemini 4 Neon plans the work",
+      "Reads text, images, audio and video in one request"
+    ],
+    "weaknesses": [
+      "Early hands-on reviews are split, with some testers finding it needs more follow-up prompts or does worse than Hydrogen on some tasks",
+      "Token savings depend on the setting — Google's figure compares its default with Hydrogen's top level, and one reviewer saw it use more tokens than Hydrogen",
+      "Google warns of occasional slowness, timeouts and heavier token use at high thinking levels"
+    ],
+    "notes": "Google's fast model for high-volume work, adapted from Gemini 4 Hydrogen and sold at the same $1.50/$7.50 per MTok. maxOutput is the ceiling reachable with background long decode; Google Cloud's docs give 65,536 tokens for a single normal response, while the model card says up to 128K. The model card reports HLE-Diamond 64.7%, a subset rather than full HLE, and Terminal-Bench 4.1 60.0%, not the tracked 2.1. Cost per task and speed are Artificial Analysis' medium-effort figures (index 40); xhigh scores 55 at $3.80 a task. A version for approved Fairwind Program security users was announced on 2026-12-23. predecessorId is null: Google says it is adapted from Hydrogen, not that it replaces it."
+  },
+  {
+    "id": "gemini-titanium",
+    "name": "Gemini Titanium",
+    "company": "google",
+    "releaseDate": "2026-12-16",
+    "status": "frontier",
+    "tier": "flagship",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": null,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 6,
+      "outputPerMTok": 30
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "restricted",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Covers the whole security job, from finding and exploiting weaknesses to patching, malware analysis and alert triage",
+      "Follows weaknesses across the parts of a large codebase — Google's Chrome team says it found flaws earlier models missed",
+      "Hard to hijack with hidden instructions, according to Gray Swan's prompt-injection tests as reported by Google"
+    ],
+    "weaknesses": [
+      "Only for vetted organisations in Google's Fairwind Beacon tier, with no general API or Gemini app access",
+      "Google had published no context window, output limit or model id that we could find",
+      "Most performance claims come from Google and its launch partners"
+    ],
+    "notes": "Google's restricted cybersecurity model, announced 2026-12-16 at $6/$30 per MTok for approved Fairwind Beacon partners. Input types are not stated separately; multimodal is recorded because Google says it builds on the Gemini 4 models. No tracked benchmark is published. Google reports SEC-bench Pro 92.2%, CWE-Bench v2 77.1% and ExploitBench Plus 63.5%; OpenAI later reported 82.7% for GPT-6.2 Cyber on ExploitBench Plus."
+  },
+  {
+    "id": "gemini-decision-2",
+    "name": "Gemini Decision 2",
+    "company": "google",
+    "releaseDate": "2026-12-15",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "system-one",
+    "contextWindow": 262144,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "google",
+        "id": "gemini-decision-2"
+      },
+      {
+        "provider": "google-vertex",
+        "id": "gemini-decision-2"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Scores text, images, audio, video and PDFs directly, with no separate transcription step",
+      "Answers hundreds of questions about one shared input in a single request",
+      "Faster than Gemini Decision 1 at the same price, with Google's largest gains on multi-step reasoning and long documents"
+    ],
+    "weaknesses": [
+      "Returns probabilities only, so it can't explain a decision",
+      "Still in preview on Google Cloud",
+      "Costs more than most decision models on Artificial Analysis' test set, despite the low token price"
+    ],
+    "notes": "Not an LLM: Google's second typed-decision model, which returns probabilities for yes/no, multiple-choice and rubric questions, so this site's benchmarks don't apply and every cell is null by design. Announced 2026-12-15 at $0.10 per M input tokens with no output charge. Google gives 120-170 ms end-to-end latency, down from 150-250 ms. Artificial Analysis scores it 79 on its Decision Index, a different scale from the Intelligence Index, and estimates $341 per million decisions."
+  },
+  {
+    "id": "nemotron-3-5-decision-8b",
+    "name": "Nemotron 3.5 Decision 8B",
+    "company": "nvidia",
+    "releaseDate": "2026-12-15",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "system-one",
+    "contextWindow": 131072,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": null,
+      "name": "OpenMDW-1.1",
+      "kind": "permissive",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Runs on your own NVIDIA hardware, so routing and safety checks don't have to leave your systems",
+      "Can be fine-tuned on your own examples with NVIDIA's published recipe",
+      "Offers a choice between reading each question separately and answering several at once for speed"
+    ],
+    "weaknesses": [
+      "Text and JSON only, with no image, audio or video input",
+      "Answering several questions in one pass can change the results, so both modes need testing on your own work",
+      "Weak on questions needing specialist knowledge in the independent results NVIDIA publishes"
+    ],
+    "notes": "Not an LLM: an open 8.49B-parameter decision model that returns choices, probabilities and rubric scores, so this site's benchmarks don't apply and every cell is null by design. Released 2026-12-15 on Hugging Face and NVIDIA's API Catalog; the weights need about 17 GB of GPU memory plus overhead. NVIDIA's card cites Artificial Analysis' Decision Index v2.1 at 66, measured on the compressed NVFP4 version in throughput mode. No official price per token was found."
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "company": "mistral",
+    "releaseDate": "2026-12-17",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.21,
+      "outputPerMTok": 0.6
+    },
+    "costPerTask": {
+      "usd": 0.9909,
+      "effort": "max"
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 144.3,
+      "timeToFirstTokenSec": 53.78,
+      "effort": "max"
+    },
+    "license": {
+      "spdx": null,
+      "name": "Mistral 5 Ecosystem Open-Weight License",
+      "kind": "restricted",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 37,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Built for multi-step tool use and coding agents, with image input alongside text",
+      "Three reasoning levels can be set per request, trading speed against depth",
+      "Particularly capable at defensive security work such as finding and patching weaknesses, in Artificial Analysis' preliminary tests"
+    ],
+    "weaknesses": [
+      "A preview, so behaviour may change before the final release",
+      "Needs a multi-GPU server to run yourself, using Mistral's own version of vLLM for now",
+      "The licence is not standard open source and puts extra conditions on hosting providers and large companies"
+    ],
+    "notes": "Public preview of a 422.1B-parameter mixture-of-experts model (24.1B active), pretrained jointly with NVIDIA and published on Hugging Face as NemoChonk-Flash-422B-A24B-Preview. Prices are the $0.21/$0.60 list rate shown by Artificial Analysis; OpenRouter was listing it lower on 2026-12-24. No tracked benchmark is published: Mistral's card gives Terminal-Bench 4.1 44.4%, not 2.1, and HLE-Diamond 32.7%, a subset. Mistral's card quotes 40.4 on the older v5.0.2 of Artificial Analysis' index; the current v5.1 score is 37."
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "company": "mistral",
+    "releaseDate": "2026-12-17",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.105,
+      "outputPerMTok": 0.3
+    },
+    "costPerTask": {
+      "usd": 0.5769,
+      "effort": "max"
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 287.7,
+      "timeToFirstTokenSec": 27.72,
+      "effort": "max"
+    },
+    "license": {
+      "spdx": null,
+      "name": "Mistral 5 Ecosystem Open-Weight License",
+      "kind": "restricted",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 33,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Runs on a single H100 or H200 data-centre GPU, unlike the larger Mistral 5 Flash",
+      "Tends to hold back rather than make up an answer when it doesn't know, in Artificial Analysis' testing",
+      "Takes images as well as text, and covers roughly 50 languages"
+    ],
+    "weaknesses": [
+      "Knows fewer facts than larger models, so it works best with search or supplied documents",
+      "A preview, so behaviour may change before the final release",
+      "The licence is not standard open source and puts extra conditions on hosting providers and large companies"
+    ],
+    "notes": "Public preview of a 95.2B-parameter mixture-of-experts model (6.7B active), pretrained jointly with NVIDIA and published on Hugging Face as NemoChonk-Nano-95B-A7B-Preview. The $0.105/$0.30 list price is from a third-party release tracker; OpenRouter was listing it lower on 2026-12-24. No tracked benchmark is published: Mistral's card gives Terminal-Bench 4.1 32.8%, not 2.1, and HLE-Diamond 24.6%, a subset. Mistral's card quotes 35.6 on the older v5.0.2 of Artificial Analysis' index; the current v5.1 score is 33."
+  },
+  {
+    "id": "intellect-4",
+    "name": "INTELLECT-4",
+    "company": "prime-intellect",
+    "releaseDate": "2026-12-18",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.4
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "kind": "permissive",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "commercialUse": true
+    },
+    "apiIds": [
+      {
+        "provider": "prime-intellect",
+        "id": "PrimeIntellect/INTELLECT-4"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": 81,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Handles long jobs by writing Python, handing parts to helper agents and compacting its own context",
+      "Weights, training code and agent software are all public",
+      "Three reasoning levels came from one training run, so low effort is a real option rather than an afterthought"
+    ],
+    "weaknesses": [
+      "Tuned for Prime Intellect's own agent software, so results may differ in other tools",
+      "Text only — PDFs and images have to be converted first",
+      "Has no standard chat template, so self-hosting takes Prime Intellect's own renderer and a very recent vLLM"
+    ],
+    "notes": "A 284B-parameter mixture-of-experts model (13B active) that Prime Intellect post-trained from DeepSeek-V4-Flash-Base, released 2026-12-18. Terminal-Bench 2.1 81.0 is Prime Intellect's own figure in its own harness. It also reports HLE-Diamond 68.3% text-only, a subset rather than full HLE, and DeepSWE 1.1 58.0%. The $0.10/$0.40 price is OpenRouter's listing. No Artificial Analysis page was found."
+  },
+  {
+    "id": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "company": "meta",
+    "releaseDate": "2026-12-18",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 1.2
+    },
+    "costPerTask": {
+      "usd": 2.7712,
+      "effort": "xhigh"
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": "2026-02",
+    "speed": {
+      "outputTokensPerSec": 49.4,
+      "timeToFirstTokenSec": 167.15,
+      "effort": "xhigh"
+    },
+    "license": {
+      "spdx": "Apache-2.0",
+      "name": "Apache License 2.0",
+      "kind": "permissive",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 31,
+      "effort": "xhigh",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Runs coding agents on a Mac or a PC with one consumer GPU, using Meta's compressed versions and local server",
+      "Much more capable at coding and multi-step tasks than the first Muse Glimmer at the same size",
+      "Takes images and video as well as text",
+      "Harder to hijack with hidden instructions than the first Muse Glimmer in Meta's tests"
+    ],
+    "weaknesses": [
+      "Thinks for a long time at its default setting, so answers are slow to start",
+      "Still gives more wrong answers than right ones on Artificial Analysis' factual recall test, so facts need checking",
+      "Standard tools need a temporary setup guide until they add support"
+    ],
+    "notes": "A 29.6B-parameter open model under Apache 2.0, released 2026-12-18 in full and compressed versions. Knowledge cutoff 2026-02-28 is from Meta's model card. No tracked benchmark is published: the card reports Terminal-Bench 4.1 34.9%, not 2.1, HLE-Diamond 24.7%, a subset, and DeepSWE v1.1 74.1%. Meta's card quotes 34 on the older v5.0.2 of Artificial Analysis' index; the current v5.1 score is 31. Prices are the $0.30/$1.20 shown by Artificial Analysis and OpenRouter."
+  },
+  {
+    "id": "subq-savant-1-5",
+    "name": "SubQ Savant 1.5",
+    "company": "subquadratic",
+    "releaseDate": "2026-12-21",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 4000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.1,
+      "outputPerMTok": 0.5
+    },
+    "costPerTask": {
+      "usd": 0.922,
+      "effort": "max"
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": 159.5,
+      "timeToFirstTokenSec": 77.02,
+      "effort": "max"
+    },
+    "license": null,
+    "apiIds": [
+      {
+        "provider": "subquadratic",
+        "id": "subq-savant-1.5"
+      }
+    ],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 37,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Reads up to 4 million tokens in one request at the same rate for any prompt length",
+      "Finishes long tasks without stopping for confirmation, a change made after feedback on 1.4",
+      "Strong at answering questions about a whole codebase loaded at once"
+    ],
+    "weaknesses": [
+      "Always reasons before answering, so replies are slow to start",
+      "Well behind the leading models on science work and hard coding tasks in Artificial Analysis' tests",
+      "Accuracy at the full 4 million tokens slipped slightly from 1.4 in SubQ's own test"
+    ],
+    "notes": "New checkpoint of SubQ's long-context model, released 2026-12-21, 19 days after 1.4. Prices are the list rate ($0.10 input, $0.01 cached, $0.50 output); SubQ is charging half that for the first seven days. SubQ says 4M tokens, while Vercel lists 4,194,304. maxOutput is null because Vercel lists 4.19M and OpenRouter 32,768. No tracked benchmark is published: SubQ cites Artificial Analysis runs of Terminal-Bench 4.1 (49.0%), not 2.1, and SWE-Atlas-QnA (73.7%). RULER at 4M tokens is 90.8%, against 92.6% for 1.4."
+  },
+  {
+    "id": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "company": "moonshot",
+    "releaseDate": "2026-12-22",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.3,
+      "outputPerMTok": 1.2
+    },
+    "costPerTask": {
+      "usd": 1.54,
+      "effort": "max"
+    },
+    "openWeights": false,
+    "availability": "restricted",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": {
+      "score": 43,
+      "effort": "max",
+      "version": "v5.1",
+      "checked": "2026-12-24"
+    },
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Designed to run many parallel helpers under Kimi K3.1 Pro, exploring code, making changes and running tests",
+      "Takes images and video as well as text",
+      "Suited to repetitive browser and document work where a slower model would drag"
+    ],
+    "weaknesses": [
+      "Over-explains — Moonshot says a request for one sentence can come back as an essay",
+      "Overthinks at max effort, so Moonshot recommends low or high for everyday use",
+      "May look at files outside the task, so Moonshot advises setting clear limits"
+    ],
+    "notes": "Moonshot's first Flash model, announced 2026-12-22 and available in Kimi's apps and Kimi Code. API access and open weights are promised for the coming weeks, so availability is restricted and openWeights is false for now; the $0.30/$1.20 price ($0.006 cached) is the announced API rate. The limitations listed are Moonshot's own. Artificial Analysis scores it 43 at max effort, level with Kimi K3.1 Pro, and has no speed figure yet."
+  },
+  {
+    "id": "sensenova-6-9-flash",
+    "name": "SenseNova 6.9 Flash",
+    "company": "sensetime",
+    "releaseDate": "2026-12-14",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1000000,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.6
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": false,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": null,
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Builds and animates 3D scenes in Blender from a written description",
+      "Makes video by writing code, so the result stays editable",
+      "Adapted to run on several Chinese-made AI chips"
+    ],
+    "weaknesses": [
+      "Every benchmark claim is SenseTime's own, and no independent test was found",
+      "The weights are not open, so it can't be self-hosted by the public"
+    ],
+    "notes": "SenseTime's lightweight multimodal agent model, released 2026-12-14. SenseTime lists 1 yuan input and 4 yuan output per MTok and gives $0.15/$0.60 as its own dollar equivalent. The 1M-token context window is from a release tracker, not an official page we could open. SenseTime names DeepSWE 1.1 and NL2Repo-Bench among its results, none of which this site tracks."
+  },
+  {
+    "id": "hydra-1-flash",
+    "name": "Hydra 1 Flash",
+    "company": "perplexity",
+    "releaseDate": "2026-12-16",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": 32768,
+    "pricing": {
+      "inputPerMTok": 0.15,
+      "outputPerMTok": 0.5
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "kind": "permissive",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Trained to research in teams, with copies of itself searching the web and sharing findings on a message board",
+      "Adding more helpers makes research both better and quicker in Perplexity's own tests",
+      "Comes with a free command-line tool that works with hosted or self-run versions"
+    ],
+    "weaknesses": [
+      "A web-research specialist, with little published about how it handles other work",
+      "At 321B parameters it needs serious server hardware to run yourself",
+      "The main research benchmark behind the launch is Perplexity's own"
+    ],
+    "notes": "An open-weight 321B-parameter model that Perplexity post-trained from Z.ai's GLM-5.3-Flash, released 2026-12-16 under MIT. Context, 32,768-token output limit and the $0.15/$0.50 price ($0.03 cached) describe Perplexity's hosted API, as reported in secondary coverage. No tracked benchmark is published; the model card cites Vals AI's Legal Research Bench v2 at 55.77%, against 47.60% for GLM-5.3-Flash."
+  },
+  {
+    "id": "nemotron-labs-cascade-3",
+    "name": "Nemotron-Labs Cascade-3",
+    "company": "nvidia",
+    "releaseDate": "2026-12-18",
+    "status": "superseded",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "self-host",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": null,
+      "name": "OpenMDW-1.1",
+      "kind": "permissive",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 84.8,
+      "sweBench": 75.7,
+      "sweBenchPro": 59.4,
+      "terminalBench": 85.3,
+      "aime": 93.8,
+      "hle": 15.4,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Trained on nearly a million coding, terminal and front-end tasks, so agent work is its main strength",
+      "Only about 3B parameters are active at a time, which keeps it light to run for its size",
+      "Works with several common coding agents, including Claude Code, OpenCode and OpenHands"
+    ],
+    "weaknesses": [
+      "General knowledge is thin next to its coding ability",
+      "A research release with no hosted option found, so you have to run it yourself",
+      "Every score is NVIDIA's own"
+    ],
+    "notes": "An open 30B-parameter mixture-of-experts model (about 3B active) from NVIDIA's Nemotron-Labs research group, released 2026-12-18 as Nemotron-Labs-Cascade-3-30B-A3B and post-trained from the Nemotron 3 Nano base. All benchmarks are from NVIDIA's model card: SWE-bench Verified 75.7, SWE-bench Pro 59.4 (the original V1; NVIDIA also gives 95.3 on V2), Terminal-Bench 2.1 85.3, AIME 2026 93.8, GPQA Diamond 84.8 and HLE 15.4 without tools."
   }
 ]

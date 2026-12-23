@@ -988,5 +988,15 @@
     "color": null,
     "notable": false,
     "order": 99
+  },
+  {
+    "id": "prime-intellect",
+    "name": "Prime Intellect",
+    "country": "United States",
+    "founded": null,
+    "website": "https://www.primeintellect.ai",
+    "color": "#3E9B6E",
+    "notable": false,
+    "order": 100
   }
 ]

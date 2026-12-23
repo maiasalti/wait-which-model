@@ -1,5 +1,233 @@
 [
   {
+    "id": "2026-12-22-kimi-k3-2-flash",
+    "date": "2026-12-22",
+    "title": "Moonshot releases Kimi K3.2 Flash, its first Flash model",
+    "summary": "Kimi K3.2 Flash has a 1M-token context window and takes image and video input. It is live in Kimi's apps and Kimi Code; API access at $0.30/$1.20 per million tokens and open weights are promised for the coming weeks.",
+    "category": "release",
+    "companies": [
+      "moonshot"
+    ],
+    "modelIds": [
+      "kimi-k3-2-flash"
+    ],
+    "sourceName": "Moonshot AI",
+    "sourceUrl": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  },
+  {
+    "id": "2026-12-21-claude-opus-5-6-sonnet-5-6",
+    "date": "2026-12-21",
+    "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 at unchanged prices",
+    "summary": "Opus 5.6 stays at $4/$20 per million tokens and Sonnet 5.6 at $2/$10, with large gains in vision, spatial tasks and coding on Anthropic's own benchmarks. Anthropic held back Opus 5.6 to strengthen safeguards; both models redirect some biology, cybersecurity, cryptography and LLM-pretraining requests to an earlier model. Sonnet 5.6 becomes the default on Claude's free plan.",
+    "category": "release",
+    "companies": [
+      "anthropic"
+    ],
+    "modelIds": [
+      "claude-opus-5-6",
+      "claude-sonnet-5-6"
+    ],
+    "sourceName": "Anthropic",
+    "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+    "id": "2026-12-21-gpt-ada",
+    "date": "2026-12-21",
+    "title": "OpenAI unveils GPT-Ada, available only through its new invitation-only Voyager programme",
+    "summary": "Voyager gives selected companies and research organisations early access to OpenAI's most advanced models. OpenAI says GPT-Ada, the first of them, has designed processor cores, sped up GPU software and built large software projects with little steering. No price or public release date was given.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-ada"
+    ],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/voyager/"
+  },
+  {
+    "id": "2026-12-21-gpt-6-2-cyber",
+    "date": "2026-12-21",
+    "title": "OpenAI releases GPT-6.2 Cyber to selected Daybreak Red security customers",
+    "summary": "The cybersecurity model costs $40/$200 per million tokens and is also offered through Amazon Bedrock. OpenAI reports a 78.3% success rate on ExploitGym, up from 50.2% for GPT-6 Cyber, and says it can find and patch flaws in compiled software without the source code.",
+    "category": "release",
+    "companies": [
+      "openai"
+    ],
+    "modelIds": [
+      "gpt-6-2-cyber"
+    ],
+    "sourceName": "OpenAI",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "id": "2026-12-21-subq-savant-1-5",
+    "date": "2026-12-21",
+    "title": "Subquadratic releases SubQ Savant 1.5, tuned for coding and long tasks",
+    "summary": "The new checkpoint keeps the 4M-token context window and the $0.10/$0.50 list price, halved for the first seven days. Subquadratic says it finishes long tasks without asking for confirmation and calls tools more reliably than 1.4.",
+    "category": "release",
+    "companies": [
+      "subquadratic"
+    ],
+    "modelIds": [
+      "subq-savant-1-5"
+    ],
+    "sourceName": "Subquadratic",
+    "sourceUrl": "https://subq.ai/subq-savant-1-5"
+  },
+  {
+    "id": "2026-12-18-gemini-helium",
+    "date": "2026-12-18",
+    "title": "Google launches Gemini Helium for fast, high-volume work",
+    "summary": "Gemini Helium costs $1.50/$7.50 per million tokens, the same as Gemini 4 Hydrogen, with a 1M-token context window. Google says its default setting matches Hydrogen's top score on Artificial Analysis' index with over 40% fewer output tokens.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-helium"
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+    "id": "2026-12-18-muse-glimmer-1-5",
+    "date": "2026-12-18",
+    "title": "Meta releases Muse Glimmer 1.5, an open 30B model for running agents locally",
+    "summary": "The Apache 2.0 model takes text, images and video, raises the context window from 131,072 to over 1M tokens, and comes in compressed versions for a Mac or a PC with one consumer GPU. Meta also released software for running it locally.",
+    "category": "release",
+    "companies": [
+      "meta"
+    ],
+    "modelIds": [
+      "muse-glimmer-1-5"
+    ],
+    "sourceName": "Meta",
+    "sourceUrl": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+  },
+  {
+    "id": "2026-12-18-intellect-4",
+    "date": "2026-12-18",
+    "title": "Prime Intellect releases INTELLECT-4, an MIT-licensed model for long-running agents",
+    "summary": "The 284B-parameter model was post-trained from DeepSeek-V4-Flash-Base and has a 1M-token context window. Prime Intellect published the weights with its training code and agent software; its own tables show it behind GLM-5.3 Flash on some coding tests.",
+    "category": "release",
+    "companies": [
+      "prime-intellect"
+    ],
+    "modelIds": [
+      "intellect-4"
+    ],
+    "sourceName": "Prime Intellect",
+    "sourceUrl": "https://www.primeintellect.ai/blog/intellect-4"
+  },
+  {
+    "id": "2026-12-18-nemotron-labs-cascade-3",
+    "date": "2026-12-18",
+    "title": "NVIDIA releases Nemotron-Labs Cascade-3, an open 30B coding-agent model",
+    "summary": "Cascade-3 has about 3B active parameters and was trained on nearly a million coding, terminal, security and 3D tasks. NVIDIA reports 85.3% on Terminal-Bench 2.1 and 75.7% on SWE-bench Verified.",
+    "category": "release",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [
+      "nemotron-labs-cascade-3"
+    ],
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+  },
+  {
+    "id": "2026-12-17-mistral-5-flash-nano",
+    "date": "2026-12-17",
+    "title": "Mistral previews Mistral 5 Flash and Mistral 5 Nano, open-weight models pretrained with NVIDIA",
+    "summary": "Flash has 422B parameters (24B active) and Nano 95B (6.7B active), small enough for a single H100. Both take text and images with a 1M-token context window. The licence is Mistral's own open-weight licence rather than a standard open-source one.",
+    "category": "release",
+    "companies": [
+      "mistral",
+      "nvidia"
+    ],
+    "modelIds": [
+      "mistral-5-flash",
+      "mistral-5-nano"
+    ],
+    "sourceName": "Mistral AI",
+    "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+  },
+  {
+    "id": "2026-12-16-gemini-titanium",
+    "date": "2026-12-16",
+    "title": "Google introduces Gemini Titanium, a cybersecurity model for vetted defenders only",
+    "summary": "Titanium is limited to approved partners in Fairwind Beacon, a new and stricter tier of Google's cyber defence programme, at $6/$30 per million tokens. Google says five outside researchers and groups used it to report more than 100 previously unknown flaws in 48 hours.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-titanium"
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+    "id": "2026-12-16-hydra-1-flash",
+    "date": "2026-12-16",
+    "title": "Perplexity open-sources Hydra 1 Flash, a model trained to research in teams",
+    "summary": "The 321B-parameter model was post-trained from Z.ai's GLM-5.3-Flash so that several copies can search the web and share findings. The weights are MIT-licensed, and Perplexity also released a command-line tool for running it.",
+    "category": "release",
+    "companies": [
+      "perplexity"
+    ],
+    "modelIds": [
+      "hydra-1-flash"
+    ],
+    "sourceName": "Perplexity",
+    "sourceUrl": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+  },
+  {
+    "id": "2026-12-15-gemini-decision-2",
+    "date": "2026-12-15",
+    "title": "Google releases Gemini Decision 2, a faster decision model at the same price",
+    "summary": "The model returns probabilities instead of text for questions about text, images, audio, video and PDFs. It costs $0.10 per million input tokens with no output charge, and Google says responses now take 120-170 ms.",
+    "category": "release",
+    "companies": [
+      "google"
+    ],
+    "modelIds": [
+      "gemini-decision-2"
+    ],
+    "sourceName": "Google",
+    "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+    "id": "2026-12-15-nemotron-3-5-decision",
+    "date": "2026-12-15",
+    "title": "NVIDIA releases Nemotron 3.5 Decision, an open 8B decision model",
+    "summary": "The model returns choices, probabilities and scores rather than text, for jobs such as routing and reviewing AI agents' actions. NVIDIA published the weights under a licence that allows commercial use, along with a recipe for fine-tuning.",
+    "category": "release",
+    "companies": [
+      "nvidia"
+    ],
+    "modelIds": [
+      "nemotron-3-5-decision-8b"
+    ],
+    "sourceName": "NVIDIA",
+    "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+  },
+  {
+    "id": "2026-12-14-sensenova-6-9-flash",
+    "date": "2026-12-14",
+    "title": "SenseTime releases SenseNova 6.9 Flash for 3D scenes and code-generated video",
+    "summary": "The multimodal model builds 3D scenes in Blender from written descriptions and makes video by writing code. API pricing is 1 yuan input and 4 yuan output per million tokens.",
+    "category": "release",
+    "companies": [
+      "sensetime"
+    ],
+    "modelIds": [
+      "sensenova-6-9-flash"
+    ],
+    "sourceName": "Pandaily",
+    "sourceUrl": "https://pandaily.com/sensetime-sensenova-6-9-flash-3d-creation-code2video"
+  },
+  {
     "id": "2026-12-15-openai-federal-ai-agency",
     "date": "2026-12-15",
     "title": "OpenAI pitches Washington on a new federal AI agency with a companion international body",

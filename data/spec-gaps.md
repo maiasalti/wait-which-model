@@ -488,3 +488,38 @@ deepseek-v4-1-flash-1214 · retirementDate · 2026-12-16 · New checkpoint; no l
 clef-2 · predecessorId · 2026-12-16 · Workers AI changelog calls it the second generation of Clef with a model-ID swap to migrate, but does not say it replaces or deprecates Clef; HF card presents it as a separate model. Left null.
 clef-2 · speed · 2026-12-16 · Decision model with no token output; Cloudflare gives ~100 ms typical latency, not tokens/s, and AA has no page. Left null.
 clef-2 · retirementDate · 2026-12-16 · New release; no lifecycle notice. Left null.
+gpt-ada · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+gpt-ada · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+gpt-ada · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+gpt-6-2-cyber · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+gpt-6-2-cyber · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+gemini-helium · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+gemini-titanium · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+gemini-titanium · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+gemini-titanium · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+gemini-decision-2 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+gemini-decision-2 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+nemotron-3-5-decision-8b · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+nemotron-3-5-decision-8b · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+nemotron-3-5-decision-8b · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+mistral-5-flash · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+mistral-5-flash · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+mistral-5-nano · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+mistral-5-nano · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+intellect-4 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+intellect-4 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+muse-glimmer-1-5 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+muse-glimmer-1-5 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+subq-savant-1-5 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+kimi-k3-2-flash · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+kimi-k3-2-flash · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+kimi-k3-2-flash · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+sensenova-6-9-flash · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+sensenova-6-9-flash · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+sensenova-6-9-flash · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+hydra-1-flash · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+hydra-1-flash · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+hydra-1-flash · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+nemotron-labs-cascade-3 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
+nemotron-labs-cascade-3 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
+nemotron-labs-cascade-3 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
