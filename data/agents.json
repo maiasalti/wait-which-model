@@ -1,5 +1,37 @@
 [
   {
+    "id": "openai-skydive",
+    "name": "Skydive",
+    "company": "openai",
+    "releaseDate": "2026-12-14",
+    "notable": true,
+    "description": "Computer-control agent in the ChatGPT desktop app that watches the screen live and clicks, types and moves between apps on a Mac or Windows PC while the user steers it by voice or text.",
+    "strengths": [
+      "About 2 minutes per OSWorld 2.1 task, against 11 for ChatGPT's existing computer use at similar accuracy (OpenAI's own test)",
+      "Starts working while the user is still talking, and can be redirected mid-task",
+      "Points, draws and writes on screen to teach a task instead of doing it"
+    ],
+    "weaknesses": [
+      "Pro plan or Business Premium seat needed outside a holiday trial",
+      "Not on Pro in the EEA, UK or Switzerland",
+      "Background listening uses up the allowance shared with ChatGPT Work and Codex"
+    ],
+    "links": {
+      "official": "https://openai.com/index/meet-skydive/",
+      "docs": "https://learn.chatgpt.com/docs/features/skydive"
+    },
+    "domain": "general",
+    "underlyingModels": [
+      "gpt-6-1-terra"
+    ],
+    "access": "ga",
+    "pricing": {
+      "plan": "Pro $100/mo",
+      "notes": "Included in Pro 100/200/500 ($100/$200/$500 per month) and Business Premium seats. Weekly time if the whole allowance goes on Skydive: 5 hours on Pro 100 and Business Premium, 10 on Pro 200, 25 on Pro 500 (2.7 at the Pro 500-only Fastest speed). Beyond that, 50 credits per minute at Default speed. Holiday trial for Plus and Business Standard: up to 60 minutes a week until 2027-01-02."
+    },
+    "notes": "Notable: frontier-lab developer (OpenAI). Launched on macOS 2026-12-14; Windows added 2026-12-18 (update on the launch post). Needs macOS 26 or later, or Windows 10 version 2004 or later. Model per the GPT-6.1 Terra system card, whose Skydive appendix says it is 'powered by GPT-6.1 Terra'. OpenAI reports responses 17x faster than existing ChatGPT computer use on Default and 26x on Fastest; it gives no OSWorld 2.1 accuracy score in the post's text, so no leaderboard placement is claimed. Access set to 'ga' because no source labels it beta, though the Windows and trial rollouts are gradual."
+  },
+  {
     "id": "stitch-loop",
     "name": "Stitch Loop",
     "company": "google",

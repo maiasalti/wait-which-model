@@ -23,7 +23,7 @@ const DIRECTORY_FILES = {
   features: "feature",
 };
 
-function checkData({ models, news, companies, reigns, directory = {} }) {
+function checkData({ models, news, companies, reigns, directory = {}, profiles = [] }) {
   const errors = [];
   const err = (s) => errors.push(s);
   const companyIds = new Set(companies.map((c) => c.id));
@@ -31,6 +31,17 @@ function checkData({ models, news, companies, reigns, directory = {} }) {
 
   for (const c of companies)
     if (c.color == null && c.notable !== false) err(`notable company ${c.id} has no colour`);
+
+  const profileIds = new Set();
+  for (const p of profiles) {
+    if (profileIds.has(p.id)) err(`duplicate company profile ${p.id}`);
+    profileIds.add(p.id);
+    if (!companyIds.has(p.id)) err(`profile for unknown company ${p.id}`);
+    if (!Array.isArray(p.founders) || !Array.isArray(p.sources)) err(`profile ${p.id}: founders and sources must be lists`);
+    else if ((p.about || p.headquarters || p.ownership || p.founders.length) && !p.sources.length)
+      err(`profile ${p.id}: facts without a source`);
+    else if (p.sources.some((s) => !/^https?:\/\//.test(s))) err(`profile ${p.id}: source is not a URL`);
+  }
 
   const seen = new Set();
   for (const m of models) {
@@ -138,6 +149,7 @@ function loadData(dir) {
     companies: read("companies.json"),
     reigns: read("frontier-reigns.json"),
     directory,
+    profiles: read("company-profiles.json"),
   };
 }
 

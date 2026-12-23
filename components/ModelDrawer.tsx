@@ -3,8 +3,8 @@
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import type { Model } from "@/lib/types";
-import { CompanyLogo } from "./CompanyLogo";
-import { companyName, formatDate } from "@/lib/data";
+import { CompanyLink } from "./company/CompanyLink";
+import { formatDate } from "@/lib/data";
 import { ModelStatsGrid } from "./model/ModelStatsGrid";
 import { ModelBenchmarks } from "./model/ModelBenchmarks";
 import { ModelProsCons } from "./model/ModelProsCons";
@@ -32,12 +32,7 @@ export function ModelDrawer({ model }: { model: Model }) {
       <aside className="absolute inset-y-0 right-0 flex w-full max-w-2xl flex-col gap-6 overflow-y-auto border-l border-line bg-surface p-6 shadow-2xl">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2">
-              <CompanyLogo companyId={model.company} size={15} />
-              <span className="mono text-xs uppercase tracking-wider text-ink-2">
-                {companyName(model.company)}
-              </span>
-            </div>
+            <CompanyLink companyId={model.company} size={15} />
             <h2 className="mt-1 text-2xl font-semibold">{model.name}</h2>
             <p className="mono mt-1 text-xs text-ink-3">
               Released {formatDate(model.releaseDate)} · knowledge cutoff{" "}

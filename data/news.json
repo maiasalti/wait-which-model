@@ -1594,12 +1594,20 @@
     "id": "2026-12-14-openai-skydive",
     "date": "2026-12-14",
     "title": "OpenAI launches Skydive, real-time voice and text control of a Mac from ChatGPT",
-    "summary": "Skydive is a new mode in the ChatGPT desktop app for macOS that sees the screen, clicks, types and moves between apps while the user watches and redirects it by voice or text, and can draw overlays to guide the user. OpenAI says it is over 10 times faster than ChatGPT's existing computer use: responses are 17 times faster on the Default tier and 26 times faster on the Fastest tier than GPT-6.1 Terra on its Fast tier, and OSWorld 2.1 tasks take about 2 minutes instead of 11 at similar accuracy. It is available to all Pro users outside the EEA, UK and Switzerland and to Business Premium users globally; Windows support is coming. OpenAI credits the GPT-6 model family but does not name the model behind it.",
+    "summary": "Skydive is a new mode in the ChatGPT desktop app for macOS that sees the screen, clicks, types and moves between apps while the user watches and redirects it by voice or text, and can draw overlays to guide the user. OpenAI says it is over 10 times faster than ChatGPT's existing computer use: responses are 17 times faster on the Default tier and 26 times faster on the Fastest tier than GPT-6.1 Terra on its Fast tier, and OSWorld 2.1 tasks take about 2 minutes instead of 11 at similar accuracy. It is available to all Pro users outside the EEA, UK and Switzerland and to Business Premium users globally; Windows support followed on December 18. It runs on GPT-6.1 Terra, according to that model's system card.",
     "category": "release",
     "companies": [
       "openai"
     ],
-    "modelIds": [],
+    "modelIds": [
+      "gpt-6-1-terra"
+    ],
+    "refs": [
+      {
+        "type": "agent",
+        "id": "openai-skydive"
+      }
+    ],
     "sourceName": "OpenAI",
     "sourceUrl": "https://openai.com/index/meet-skydive"
   },

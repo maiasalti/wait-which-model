@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "xai",
+    "about": "xAI, renamed SpaceXSI in 2026, is an AI company that develops the Grok family of language, image and video models and operates the social network X through a subsidiary.",
+    "headquarters": "Austin, Texas, United States",
+    "founders": [],
+    "ownership": "Subsidiary of SpaceX",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SpaceXSI",
+      "https://www.engadget.com/2209300/xai-now-officially-spacexai/",
+      "https://cybernews.com/news/spacexai-super-intelligence-rebrand/"
+    ]
+  },
+  {
+    "id": "anthropic",
+    "about": "Anthropic is an AI company and public benefit corporation that develops the Claude family of large language models and researches AI safety.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Dario Amodei",
+      "Daniela Amodei",
+      "Jared Kaplan",
+      "Jack Clark",
+      "Chris Olah",
+      "Ben Mann",
+      "Sam McCandlish",
+      "Tom Brown"
+    ],
+    "ownership": "Public (NASDAQ: ANT)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anthropic"
+    ]
+  },
+  {
+    "id": "google",
+    "about": "Google DeepMind is an AI research laboratory owned by Alphabet, formed from the merger of DeepMind and Google Brain, that develops AI models and conducts scientific research.",
+    "headquarters": "London, United Kingdom",
+    "founders": [
+      "Demis Hassabis",
+      "Shane Legg",
+      "Mustafa Suleyman"
+    ],
+    "ownership": "Subsidiary of Alphabet",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Google_DeepMind"
+    ]
+  },
+  {
+    "id": "openai",
+    "about": "OpenAI is an AI company that develops the GPT family of language models, the ChatGPT assistant and the Codex coding agent.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Sam Altman",
+      "Elon Musk",
+      "Ilya Sutskever",
+      "Greg Brockman",
+      "Trevor Blackwell",
+      "Vicki Cheung",
+      "Andrej Karpathy",
+      "Durk Kingma",
+      "John Schulman",
+      "Pamela Vagata",
+      "Wojciech Zaremba"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/OpenAI"
+    ]
+  },
+  {
+    "id": "meta",
+    "about": "Meta AI is an AI division of Meta Platforms, now organised as Meta Superintelligence Labs, that develops AI models and assistants for the parent company's products.",
+    "headquarters": "Menlo Park, California, United States",
+    "founders": [
+      "Mark Zuckerberg",
+      "Yann LeCun",
+      "Rob Fergus",
+      "Serkan Piantino"
+    ],
+    "ownership": "Division of Meta Platforms",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meta_AI",
+      "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs"
+    ]
+  },
+  {
+    "id": "mistral",
+    "about": "Mistral AI is an AI company that develops large language models and an AI assistant, releasing some of its models with open weights.",
+    "headquarters": "Paris, France",
+    "founders": [
+      "Arthur Mensch",
+      "Guillaume Lample",
+      "Timothée Lacroix"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mistral_AI"
+    ]
+  },
+  {
+    "id": "deepseek",
+    "about": "DeepSeek is an AI company that develops open-weight large language models and a chatbot, funded by the Chinese hedge fund High-Flyer.",
+    "headquarters": "Hangzhou, China",
+    "founders": [
+      "Liang Wenfeng"
+    ],
+    "ownership": "Private (owned by High-Flyer)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/DeepSeek"
+    ]
+  },
+  {
+    "id": "moonshot",
+    "about": "Moonshot AI is an AI company that develops the Kimi series of open-weight large language models and the Kimi assistant.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Yang Zhilin",
+      "Zhou Xinyu",
+      "Wu Yuxin"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moonshot_AI"
+    ]
+  },
+  {
+    "id": "alibaba",
+    "about": "Alibaba is a technology company with e-commerce, logistics, media and cloud computing businesses; its cloud division develops the Qwen family of AI models.",
+    "headquarters": "Hangzhou, China",
+    "founders": [
+      "Jack Ma"
+    ],
+    "ownership": "Public (NYSE: BABA; HKEX: 9988)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alibaba_Group",
+      "https://en.wikipedia.org/wiki/Qwen"
+    ]
+  },
+  {
+    "id": "zhipu",
+    "about": "Zhipu AI is an AI company, spun out of Tsinghua University and now branded Z.ai, that develops the GLM family of open-weight language models.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Tang Jie",
+      "Li Juanzi"
+    ],
+    "ownership": "Public (HKEX: 2513)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Z.ai"
+    ]
+  },
+  {
+    "id": "soofi",
+    "about": "Soofi is a German publicly funded research project, coordinated by the KI Bundesverband (German AI Association), in which research institutions and startups develop open-source language models.",
+    "headquarters": "Berlin, Germany",
+    "founders": [],
+    "ownership": "Publicly funded research consortium",
+    "sources": [
+      "https://www.soofi.info",
+      "https://heise.de/-11083336"
+    ]
+  },
+  {
+    "id": "poolside",
+    "about": "poolside is an AI company that develops large language models for software development and coding.",
+    "headquarters": null,
+    "founders": [
+      "Jason Warner",
+      "Eiso Kant"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Poolside_AI",
+      "https://research.contrary.com/company/poolside",
+      "https://forgeglobal.com/poolside-ai_ipo"
+    ]
+  },
+  {
+    "id": "thinking-machines",
+    "about": "Thinking Machines Lab is an AI company and public benefit corporation that develops AI models, including the open-weight Inkling language model.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Mira Murati"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thinking_Machines_Lab"
+    ]
+  },
+  {
+    "id": "nvidia",
+    "about": "NVIDIA is a technology company that designs graphics processors, systems on chips and software for gaming, data centres, AI and automotive uses.",
+    "headquarters": "Santa Clara, California, United States",
+    "founders": [
+      "Jensen Huang",
+      "Chris Malachowsky",
+      "Curtis Priem"
+    ],
+    "ownership": "Public (NASDAQ: NVDA)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nvidia"
+    ]
+  },
+  {
+    "id": "tencent",
+    "about": "Tencent is a technology conglomerate with businesses in internet services, video games, entertainment and artificial intelligence.",
+    "headquarters": "Shenzhen, China",
+    "founders": [
+      "Ma Huateng",
+      "Tony Zhang",
+      "Xu Chenye",
+      "Charles Chen",
+      "Zeng Liqing"
+    ],
+    "ownership": "Public (HKEX: 700)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tencent"
+    ]
+  },
+  {
+    "id": "meituan",
+    "about": "Meituan is a technology company that runs a platform for local services, including food delivery, consumer reviews, travel booking and instant retail.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Wang Xing"
+    ],
+    "ownership": "Public (HKEX: 3690)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meituan"
+    ]
+  },
+  {
+    "id": "motif-technologies",
+    "about": "Motif Technologies is an AI company that develops language and multimodal foundation models, set up by members of the AI business division of infrastructure firm Moreh.",
+    "headquarters": "Seoul, South Korea",
+    "founders": [],
+    "ownership": "Subsidiary of Moreh",
+    "sources": [
+      "https://dealroom.co/companies/motif-technologies/",
+      "https://view.asiae.co.kr/en/article/2025061016182480623",
+      "https://www.digitaltoday.co.kr/en/view/58610/motif-technologies-raises-24-billion-won-series-b-to-boost-proprietary-ai-development"
+    ]
+  },
+  {
+    "id": "syzygy",
+    "about": "Syzygy is an AI company that builds model compression methods and inference software for running AI models more efficiently on a range of hardware.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://withsyzygy.com/about",
+      "https://ascii.jp/en/elem/000/004/459/4459384/"
+    ]
+  },
+  {
+    "id": "ant-group",
+    "about": "Ant Group is a financial technology company that operates the Alipay mobile payment platform and other online financial services.",
+    "headquarters": "Hangzhou, China",
+    "founders": [
+      "Jack Ma"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ant_Group"
+    ]
+  },
+  {
+    "id": "minimax",
+    "about": "MiniMax is an AI company that develops multimodal models and consumer applications, including the Hailuo AI video service and the Talkie character app.",
+    "headquarters": "Shanghai, China",
+    "founders": [
+      "Yan Junjie",
+      "Yun Yeyi",
+      "Zhou Yucong"
+    ],
+    "ownership": "Public (HKEX: 100)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/MiniMax_Group"
+    ]
+  },
+  {
+    "id": "bytedance",
+    "about": "ByteDance is an internet technology company that operates TikTok, Douyin, Toutiao and CapCut, and develops the Doubao chatbot and other generative AI models.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Zhang Yiming",
+      "Liang Rubo"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ByteDance"
+    ]
+  },
+  {
+    "id": "baidu",
+    "about": "Baidu is a technology company that operates the Baidu search engine and develops AI models, cloud services and autonomous driving systems.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Robin Li",
+      "Eric Xu"
+    ],
+    "ownership": "Public (NASDAQ: BIDU; HKEX: 9888)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baidu"
+    ]
+  },
+  {
+    "id": "amazon",
+    "about": "Amazon is a technology company with businesses in online retail, cloud computing, advertising, digital streaming and artificial intelligence.",
+    "headquarters": "Seattle, Washington, United States",
+    "founders": [
+      "Jeff Bezos"
+    ],
+    "ownership": "Public (NASDAQ: AMZN)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amazon_(company)"
+    ]
+  },
+  {
+    "id": "cohere",
+    "about": "Cohere is an AI company that develops large language models and AI products for businesses and the public sector, with a focus on regulated industries.",
+    "headquarters": "Toronto, Canada",
+    "founders": [
+      "Aidan Gomez",
+      "Ivan Zhang",
+      "Nick Frosst"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cohere"
+    ]
+  },
+  {
+    "id": "deepreinforce",
+    "about": "DeepReinforce is an AI company that applies reinforcement learning to code optimisation and develops the Ornith family of open-weight coding models.",
+    "headquarters": "Santa Clara, California, United States",
+    "founders": [
+      "Jiwei Li"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.alphaxiv.org/@jiwei-li",
+      "https://www.everydev.ai/developers/deep-reinforce"
+    ]
+  },
+  {
+    "id": "sakana",
+    "about": "Sakana AI is a Tokyo-based AI research and development company that builds AI models and automated-research systems, and develops AI applications for Japanese businesses and public bodies.",
+    "headquarters": "Tokyo, Japan",
+    "founders": [
+      "David Ha",
+      "Llion Jones",
+      "Ren Ito"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://sakana.ai/company-info/",
+      "https://en.wikipedia.org/wiki/Sakana_AI"
+    ]
+  },
+  {
+    "id": "typesafe",
+    "about": "TypeSafe AI develops machine-learning models that return typed, confidence-scored decisions for use inside software, rather than generating text.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Diogo Almeida",
+      "Erik Gafni",
+      "Sasha Sheng"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://siliconangle.com/?p=847135",
+      "https://sacra.com/c/typesafe-ai/"
+    ]
+  },
+  {
+    "id": "shanghai-ai-lab",
+    "about": "Shanghai AI Laboratory is a Chinese research institution that studies AI theory and technology and develops the Intern family of models and the OpenCompass evaluation system.",
+    "headquarters": "Shanghai, China",
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://www.shlab.org.cn/aboutus",
+      "https://zh.wikipedia.org/wiki/上海人工智能实验室"
+    ]
+  },
+  {
+    "id": "stepfun",
+    "about": "StepFun is a Chinese AI company that develops general-purpose foundation models.",
+    "headquarters": "Shanghai, China",
+    "founders": [
+      "Jiang Daxin",
+      "Zhu Yibo",
+      "Jiao Binxing"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/StepFun",
+      "https://finance.yahoo.com/markets/stocks/articles/chinese-ai-startup-stepfun-unwind-065550401.html"
+    ]
+  },
+  {
+    "id": "convai-innovations",
+    "about": "Convai Innovations is an Indian company that builds on-device AI software for application security, compliance and clinical research.",
+    "headquarters": "Kasaragod, India",
+    "founders": [
+      "Nandakishor Mukkunnoth",
+      "Anjali Mukkunnoth",
+      "Archana Mukkunnoth"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://convaiinnovations.com",
+      "https://startups.startupmission.in/startups/ZDwE8"
+    ]
+  },
+  {
+    "id": "xiaomi",
+    "about": "Xiaomi is a Chinese technology company that makes smartphones, consumer electronics, software and electric vehicles, and develops the MiMo family of AI models.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Lei Jun",
+      "Lin Bin",
+      "Zhou Guangping",
+      "Liu De",
+      "Li Wanqiang",
+      "Huang Jiangji",
+      "Hong Feng"
+    ],
+    "ownership": "Public (HKEX: 1810)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xiaomi"
+    ]
+  },
+  {
+    "id": "aleph-alpha",
+    "about": "Aleph Alpha is a German AI company that develops language models and AI software for businesses and government agencies.",
+    "headquarters": "Heidelberg, Germany",
+    "founders": [
+      "Jonas Andrulis",
+      "Samuel Weinbach"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aleph_Alpha",
+      "https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai"
+    ]
+  },
+  {
+    "id": "noiz",
+    "about": "Noiz AI develops audio AI models and tools for speech synthesis, voice cloning, dubbing and sound-effect generation.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://news.pedaily.cn/202608/567481.shtml",
+      "https://app.dealroom.co/companies/noiz_ai",
+      "https://www.voiceaispace.com/tool/noiz-ai-2"
+    ]
+  },
+  {
+    "id": "liquid-ai",
+    "about": "Liquid AI is a company spun out of MIT that develops efficient general-purpose AI models designed to run on many kinds of devices.",
+    "headquarters": "Boston, Massachusetts, United States",
+    "founders": [
+      "Ramin Hasani",
+      "Mathias Lechner",
+      "Alexander Amini",
+      "Daniela Rus"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://liquid.ai/company/about",
+      "https://cap.csail.mit.edu/node/4185",
+      "https://nextomoro.com/liquid-ai/"
+    ]
+  },
+  {
+    "id": "cloudflare",
+    "about": "Cloudflare provides content delivery, cybersecurity, domain registration and related network services for websites and applications.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Matthew Prince",
+      "Lee Holloway",
+      "Michelle Zatlyn"
+    ],
+    "ownership": "Public (NYSE: NET)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cloudflare"
+    ]
+  },
+  {
+    "id": "reflection",
+    "about": "Reflection AI develops open foundation models and software agents for programming.",
+    "headquarters": "New York City, New York, United States",
+    "founders": [
+      "Misha Laskin",
+      "Ioannis Antonoglou"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reflection_AI",
+      "https://www.bloomberg.com/news/articles/2025-03-07/ex-deepmind-researchers-new-startup-aims-for-superintelligence"
+    ]
+  },
+  {
+    "id": "microsoft",
+    "about": "Microsoft is a technology company that makes the Windows operating system, Microsoft 365 software, Azure cloud services and Xbox gaming products.",
+    "headquarters": "Redmond, Washington, United States",
+    "founders": [
+      "Bill Gates",
+      "Paul Allen"
+    ],
+    "ownership": "Public (NASDAQ: MSFT)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Microsoft"
+    ]
+  },
+  {
+    "id": "black-forest-labs",
+    "about": "Black Forest Labs is an AI company that develops the FLUX family of image generation and editing models.",
+    "headquarters": "Freiburg im Breisgau, Germany",
+    "founders": [],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Forest_Labs"
+    ]
+  },
+  {
+    "id": "reve",
+    "about": "Reve develops AI models and tools for creating and editing images.",
+    "headquarters": "Palo Alto, California, United States",
+    "founders": [
+      "Christian Cantrell",
+      "Michaël Gharbi",
+      "Taesung Park",
+      "Jon Watte",
+      "Mike Speiser"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://blog.reve.com/posts/the-new-reve/",
+      "https://www.everydev.ai/developers/reve-image",
+      "https://neuronfeed.com/startups/reve-ai"
+    ]
+  },
+  {
+    "id": "skywork-ai",
+    "about": "Skywork AI is a Singapore-based AI company, part of China's Kunlun Tech, that develops AI models and the SkyReels video generation platform.",
+    "headquarters": "Singapore",
+    "founders": [],
+    "ownership": "Subsidiary of Kunlun Tech",
+    "sources": [
+      "https://labindex.pages.dev/labs/skywork",
+      "https://www.emis.cn/php/company-profile/SG/Skywork_Ai_Pte_Ltd_en_16584828.html",
+      "https://www.itiger.com/news/2560106601"
+    ]
+  },
+  {
+    "id": "utopai-studios",
+    "about": "Utopai Studios, formerly Cybever, is a film and television production company that develops its own AI tools for video and 3D content.",
+    "headquarters": null,
+    "founders": [
+      "Cecilia Shen",
+      "Jie Yang"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.layer3labs.io/guides/utopai-studios-explained",
+      "https://www.utopaistudios.com/news-blog/cybever-rebrands-as-utopai-studios-with-110-million-in-revenue-and-a-hollywood-slate"
+    ]
+  },
+  {
+    "id": "sapiens-ai",
+    "about": "Sapiens AI is a Singapore-based company that develops Agnes, an AI productivity and collaboration assistant, and related AI models.",
+    "headquarters": "Singapore",
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://technode.global/prnasia/sapiensai-launches-agnes-singapores-homegrown-answer-to-deepseek/",
+      "https://dealroom.co/companies/agnes-ai/",
+      "https://www.ai-market-watch.com/company/sapiens-ai"
+    ]
+  },
+  {
+    "id": "world-labs",
+    "about": "World Labs develops AI models that generate, reconstruct and simulate interactive 3D environments.",
+    "headquarters": null,
+    "founders": [
+      "Fei-Fei Li",
+      "Justin Johnson",
+      "Christoph Lassner",
+      "Ben Mildenhall"
+    ],
+    "ownership": "Subsidiary of AMD",
+    "sources": [
+      "https://en.wikipedia.org/wiki/World_Labs",
+      "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/",
+      "https://www.aol.com/news/ai-godmother-fei-fei-li-120458432.html"
+    ]
+  },
+  {
+    "id": "runway",
+    "about": "Runway develops generative AI models and tools for video, images and other media, and researches world models.",
+    "headquarters": "New York City, New York, United States",
+    "founders": [
+      "Cristóbal Valenzuela",
+      "Alejandro Matamala",
+      "Anastasis Germanidis"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Runway_(company)",
+      "https://runwayml.com/news/runway-opens-london-hq"
+    ]
+  },
+  {
+    "id": "odyssey",
+    "about": "Odyssey is an AI lab that develops world models, which learn to simulate environments that users can interact with.",
+    "headquarters": null,
+    "founders": [
+      "Oliver Cameron",
+      "Jeff Hawke"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://techcrunch.com/2026/06/17/world-model-maker-odyssey-nabs-1-45b-valuation-backed-by-amazon-and-other-big-names/",
+      "https://www.businesswire.com/news/home/20260617490386/en/",
+      "https://odyssey.systems"
+    ]
+  },
+  {
+    "id": "decart",
+    "about": "Decart develops real-time generative video and world models, and software that makes AI models run more efficiently on different chips.",
+    "headquarters": null,
+    "founders": [
+      "Dean Leitersdorf",
+      "Moshe Shalev",
+      "Orian Leitersdorf"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://research.contrary.com/company/decart",
+      "https://aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+      "https://en.globes.co.il/en/article-israeli-ai-co-decart-raises-100m-at-31b-valuation-1001518392"
+    ]
+  },
+  {
+    "id": "overworld",
+    "about": "Overworld, formerly Wayfarer Labs, develops real-time interactive world models that can run on a user's own computer.",
+    "headquarters": "Providence, Rhode Island, United States",
+    "founders": [
+      "Louis Castricato",
+      "Shahbuland Matiana"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.bostonglobe.com/2026/06/24/business/tech-entrepreneurs-seeking-next-ai-frontier-are-pivoting-chatbots-world-models/",
+      "https://pulse2.com/overworld-4-5-million-pre-seed-funding/",
+      "https://www.globenewswire.com/news-release/2026/01/20/3222189/0/en/overworld-unveils-real-time-diffusion-world-model-for-playable-ai-native-worlds.html"
+    ]
+  },
+  {
+    "id": "alaya-lab",
+    "about": "Alaya Lab is a Tokyo-based research lab working on world models, game agents and generative rendering for video games.",
+    "headquarters": "Tokyo, Japan",
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://alayalab.ai/",
+      "https://github.com/AlayaLab/AlayaWorld",
+      "https://awesomeagents.ai/models/alayaworld/"
+    ]
+  },
+  {
+    "id": "spaitial",
+    "about": "SpAItial develops AI models that generate and reason about 3D environments.",
+    "headquarters": "London, United Kingdom",
+    "founders": [
+      "Matthias Niessner",
+      "Ricardo Martin-Brualla",
+      "David Novotny",
+      "Luke Rogers"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/15994344",
+      "https://spaitial.ai/privacy",
+      "https://dealroom.co/companies/spaitial/"
+    ]
+  },
+  {
+    "id": "anysphere",
+    "about": "Anysphere is the company behind Cursor, an AI coding agent and development environment.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Michael Truell",
+      "Sualeh Asif",
+      "Aman Sanger",
+      "Arvid Lunnemark"
+    ],
+    "ownership": "Subsidiary of SpaceX",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anysphere",
+      "https://en.wikipedia.org/wiki/Cursor_(company)",
+      "https://aiweekly.co/alerts/spacex-closes-60b-cursor-deal-folds-it-into-spacexai-unit"
+    ]
+  },
+  {
+    "id": "github",
+    "about": "GitHub runs a platform for storing, sharing and collaborating on software code, and makes the Copilot coding assistant.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Tom Preston-Werner",
+      "Chris Wanstrath",
+      "P. J. Hyett",
+      "Scott Chacon"
+    ],
+    "ownership": "Subsidiary of Microsoft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GitHub"
+    ]
+  },
+  {
+    "id": "swe-agent",
+    "about": "SWE-agent is an open-source research project, built by researchers at Princeton and Stanford universities, that uses language models to fix issues in code repositories.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "University research project",
+    "sources": [
+      "https://github.com/SWE-agent/SWE-agent",
+      "https://arxiv.org/abs/2405.15793v3"
+    ]
+  },
+  {
+    "id": "cline",
+    "about": "Cline develops an open-source AI coding agent for software developers and companies.",
+    "headquarters": null,
+    "founders": [
+      "Saoud Rizwan"
+    ],
+    "ownership": "Subsidiary of Replit",
+    "sources": [
+      "https://www.replit.com/news/replit-acquires-cline",
+      "https://natlawreview.com/press-releases/cline-raises-32m-seed-and-series-funding-bring-agentic-ai-coding-enterprise",
+      "https://automationatlas.io/companies/cline/"
+    ]
+  },
+  {
+    "id": "aider-ai",
+    "about": "Aider is an open-source tool that lets developers edit code with language models from the terminal.",
+    "headquarters": null,
+    "founders": [
+      "Paul Gauthier"
+    ],
+    "ownership": "Open-source project",
+    "sources": [
+      "https://aider.chat/",
+      "https://www.noze.it/en/insights/aider-pair-programming/",
+      "https://simonwillison.net/2024/Jul/31/aider"
+    ]
+  },
+  {
+    "id": "all-hands-ai",
+    "about": "All Hands AI, now operating as OpenHands, develops an open-source platform for AI agents that write and maintain software.",
+    "headquarters": null,
+    "founders": [
+      "Robert Brennan",
+      "Graham Neubig",
+      "Xingyao Wang"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://openhands.dev/blog/introducing-all-hands-ai",
+      "https://www.citybiz.co/article/774316/openhands-raises-18-8m-series-a/",
+      "https://www.cbinsights.com/investor/all-hands"
+    ]
+  },
+  {
+    "id": "anomaly",
+    "about": "Anomaly develops OpenCode, an open-source AI coding agent, along with other open-source developer tools including SST.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://www.ycombinator.com/companies/opencode"
+    ]
+  },
+  {
+    "id": "zed-industries",
+    "about": "Zed Industries develops Zed, a code editor with real-time collaboration and AI features.",
+    "headquarters": null,
+    "founders": [
+      "Nathan Sobo",
+      "Max Brunsfeld",
+      "Antonio Scandurra"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://techcrunch.com/?p=2494692",
+      "https://sequoiacap.com/article/partnering-with-zed-the-ai-powered-code-editor-built-from-scratch/",
+      "https://www.redpoint.com/companies/zed/"
+    ]
+  },
+  {
+    "id": "warp",
+    "about": "Warp develops a terminal and coding environment in which developers work with AI agents.",
+    "headquarters": "New York, New York, United States",
+    "founders": [
+      "Zach Lloyd"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Warp_(terminal)",
+      "https://www.boringbusinessnerd.com/startups/warp"
+    ]
+  },
+  {
+    "id": "agentic-ai-foundation",
+    "about": "The Agentic AI Foundation is a Linux Foundation-hosted organisation that oversees open-source projects for AI agents, including the Model Context Protocol, goose and AGENTS.md.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "Hosted by the Linux Foundation (nonprofit)",
+    "sources": [
+      "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+      "https://aaif.io/"
+    ]
+  },
+  {
+    "id": "factory",
+    "about": "Factory develops AI agents, called Droids, that carry out software engineering tasks for companies.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Matan Grinberg",
+      "Eno Reyes"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://factory.com/news/series-c",
+      "https://siliconvalleyinvestclub.com/companies/factory/",
+      "https://techcrunch.com/2023/11/02/factory-wants-to-use-ai-to-automate-the-software-dev-lifecycle"
+    ]
+  },
+  {
+    "id": "kilo",
+    "about": "Kilo Code develops an open-source AI coding agent for code editors, the web and the command line.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "Subsidiary of Anaconda",
+    "sources": [
+      "https://anaconda.com/press/anaconda-acquires-kilo-code",
+      "https://blog.kilo.ai/p/kilo-raised-8-million-seed-round",
+      "https://www.everydev.ai/developers/kilo"
+    ]
+  },
+  {
+    "id": "jetbrains",
+    "about": "JetBrains makes code editors and other software development tools, and created the Kotlin programming language.",
+    "headquarters": "Amsterdam, Netherlands",
+    "founders": [
+      "Sergey Dmitriev",
+      "Valentin Kipyatkov",
+      "Eugene Belyaev"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://www.jetbrains.com/company/contacts/",
+      "https://en.wikipedia.org/wiki/JetBrains"
+    ]
+  },
+  {
+    "id": "cognition",
+    "about": "Cognition develops Devin, an AI agent that carries out software engineering work.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Scott Wu",
+      "Steven Hao",
+      "Walden Yan"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cognition_AI"
+    ]
+  },
+  {
+    "id": "manus",
+    "about": "Manus develops an AI agent that carries out multi-step tasks such as resume screening and stock analysis; its parent company is Butterfly Effect.",
+    "headquarters": "Singapore",
+    "founders": [
+      "Xiao Hong",
+      "Ji Yichao"
+    ],
+    "ownership": "Private (parent company: Butterfly Effect)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manus_(AI_agent)",
+      "https://technode.global/2026/10/08/manus-parent-raises-more-than-500-million-after-meta-exit/"
+    ]
+  },
+  {
+    "id": "genspark",
+    "about": "Genspark develops an AI workspace that uses agents to carry out research, documents and other office tasks.",
+    "headquarters": "Palo Alto, California, United States",
+    "founders": [
+      "Eric Jing",
+      "Kay Zhu"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://techcrunch.com/2024/06/18/genspark-is-the-latest-attempt-at-an-ai-powered-search-engine",
+      "https://qatar.websummit.com/wp-media/2026/01/Genspark-WebSummit-Press-Release.pdf"
+    ]
+  },
+  {
+    "id": "perplexity",
+    "about": "Perplexity develops an AI search engine that answers questions using information from the web.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Aravind Srinivas",
+      "Denis Yarats",
+      "Johnny Ho",
+      "Andy Konwinski"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Perplexity_AI",
+      "https://linkedin.com/company/perplexity-ai"
+    ]
+  },
+  {
+    "id": "replit",
+    "about": "Replit operates an online platform for building and running software, including with AI agents.",
+    "headquarters": null,
+    "founders": [
+      "Amjad Masad",
+      "Faris Masad",
+      "Haya Odeh"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.replit.com/news/replit-acquires-cline",
+      "https://en.wikipedia.org/wiki/Replit"
+    ]
+  },
+  {
+    "id": "lovable",
+    "about": "Lovable develops a platform for building websites and apps by describing them in plain language.",
+    "headquarters": "Stockholm, Sweden",
+    "founders": [
+      "Anton Osika",
+      "Fabian Hedin"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lovable_(company)"
+    ]
+  },
+  {
+    "id": "recursive",
+    "about": "Recursive, formally Recursive Superintelligence, is an AI research company working on systems that can improve themselves.",
+    "headquarters": null,
+    "founders": [
+      "Richard Socher",
+      "Tim Rocktäschel",
+      "Alexey Dosovitskiy",
+      "Josh Tobin",
+      "Caiming Xiong",
+      "Yuandong Tian",
+      "Tim Shi",
+      "Jeff Clune"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://gv.com/news/recursive-superintelligence-self-improving-ai",
+      "https://tech.eu/2026/05/13/recursive-superintelligence-emerges-from-stealth-with-650m-raise/",
+      "https://siliconangle.com/2026/05/13/recursive-superintelligence-raises-650m-build-self-improving-ai-models/"
+    ]
+  },
+  {
+    "id": "krafton",
+    "about": "Krafton is a video game publisher and holding company, known for PUBG: Battlegrounds, that also develops AI models.",
+    "headquarters": "Seoul, South Korea",
+    "founders": [],
+    "ownership": "Public (KRX: 259960)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Krafton"
+    ]
+  },
+  {
+    "id": "inception",
+    "about": "Inception develops language models that use diffusion, a method that generates many words in parallel, including its Mercury series.",
+    "headquarters": null,
+    "founders": [
+      "Stefano Ermon",
+      "Aditya Grover",
+      "Volodymyr Kuleshov"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://techcrunch.com/2025/02/26/inception-emerges-from-stealth-with-a-new-type-of-ai-model",
+      "https://menlovc.com/perspective/from-the-lab-to-the-frontier-the-story-behind-inception/",
+      "https://www.businesswire.com/news/home/20260224034496/en"
+    ]
+  },
+  {
+    "id": "block",
+    "about": "Block is a financial technology company whose products include Square, Cash App, Afterpay and Tidal.",
+    "headquarters": null,
+    "founders": [
+      "Jack Dorsey",
+      "Jim McKelvey",
+      "Tristan O'Tierney"
+    ],
+    "ownership": "Public (NYSE: XYZ)",
+    "sources": [
+      "https://s29.q4cdn.com/628966176/files/doc_financials/2026/ar/Block-Inc-2025-ARS.pdf",
+      "https://en.wikipedia.org/wiki/Block,_Inc."
+    ]
+  },
+  {
+    "id": "pixverse",
+    "about": "PixVerse develops AI models and a platform for generating video.",
+    "headquarters": null,
+    "founders": [
+      "Wang Changhu",
+      "Jaden Xie"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+      "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment"
+    ]
+  },
+  {
+    "id": "heygen",
+    "about": "HeyGen develops software that generates videos with AI avatars and translates video into other languages.",
+    "headquarters": "Los Angeles, California, United States",
+    "founders": [
+      "Joshua Xu",
+      "Wayne Liang"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://research.contrary.com/company/heygen",
+      "https://en.wikipedia.org/wiki/HeyGen"
+    ]
+  },
+  {
+    "id": "nanbeige",
+    "about": "Nanbeige is the language-model research lab of BOSS Zhipin, a Chinese online recruitment platform, and releases open-weight models.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "Research lab of BOSS Zhipin (Kanzhun Limited)",
+    "sources": [
+      "https://arxiv.org/pdf/2512.06266v1",
+      "https://entrepreneurloop.com/nanbeige-4-3-33b-open-model/",
+      "https://en.wikipedia.org/wiki/Boss_Zhipin"
+    ]
+  },
+  {
+    "id": "phonic",
+    "about": "Phonic develops speech-to-speech models and a platform that businesses use to build voice agents.",
+    "headquarters": null,
+    "founders": [
+      "Moin Nadeem",
+      "Nikhil Murthy"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://home.phonic.ai/about",
+      "https://techcrunch.com/2025/04/03/end-to-end-voice-ai-solution-phonic-gets-backing-from-lux/",
+      "https://tracxn.com/d/companies/phonic/__4TPVIPNDFpbV6xRNF8_OeUI3ZQMO-qYLkT5bm53BIx0"
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "about": "ElevenLabs develops AI voice and audio models, along with tools for generating speech and building conversational agents.",
+    "headquarters": null,
+    "founders": [
+      "Mati Staniszewski",
+      "Piotr Dąbkowski"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/ElevenLabs",
+      "https://elevenlabs.io/blog/london-office-opening"
+    ]
+  },
+  {
+    "id": "deepslate",
+    "about": "Deepslate develops speech-to-speech AI models for voice applications, with a focus on European languages and businesses.",
+    "headquarters": null,
+    "founders": [
+      "Paskal Paesler",
+      "Jan Brachthäuser"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://startupvalley.news/de/deepslate-sprach-ki-speech-to-speech-modell/",
+      "https://tech.eu/2026/10/01/deepslate-secures-eur77m-for-its-european-voice-ai-platform/",
+      "https://www.preqin.com/data/profile/asset/deepslate-gmbh/1117840"
+    ]
+  },
+  {
+    "id": "boson-ai",
+    "about": "Boson AI develops real-time voice and video models for conversation, covering speech recognition, text-to-speech and on-screen avatars.",
+    "headquarters": "Santa Clara, California, United States",
+    "founders": [
+      "Alex Smola",
+      "Mu Li"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.boson.ai/about",
+      "https://fortune.com/2026/07/27/ex-aws-scientist-alex-smola-boson-ai-speech-to-speech-voice-model/"
+    ]
+  },
+  {
+    "id": "kyutai",
+    "about": "Kyutai is a non-profit AI research lab that works on multimodal models and open science.",
+    "headquarters": "Paris, France",
+    "founders": [
+      "Xavier Niel",
+      "Rodolphe Saadé",
+      "Eric Schmidt"
+    ],
+    "ownership": "Nonprofit",
+    "sources": [
+      "https://www.cmacgm-group.com/en/news-media/launch-kyutai-europes-first-independent-research-lab-dedicated-ai-open-science",
+      "https://techcrunch.com/2023/11/17/kyutai-is-an-french-ai-research-lab-with-a-330-million-budget-that-will-make-everything-open-source"
+    ]
+  },
+  {
+    "id": "ricursive",
+    "about": "Ricursive Intelligence is an AI lab building systems that automate and improve computer chip design.",
+    "headquarters": "Palo Alto, California, United States",
+    "founders": [
+      "Anna Goldie",
+      "Azalia Mirhoseini"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://lsvp.com/company/ricursive-intelligence/",
+      "https://pitchbook.com/profiles/company/1167640-12",
+      "https://techcrunch.com/2026/02/16/how-ricursive-intelligence-raised-335m-at-a-4b-valuation-in-4-months"
+    ]
+  },
+  {
+    "id": "sensetime",
+    "about": "SenseTime develops AI software including computer vision, facial recognition, medical image analysis and autonomous driving technology.",
+    "headquarters": "Hong Kong, China",
+    "founders": [
+      "Tang Xiao'ou",
+      "Xu Li"
+    ],
+    "ownership": "Public (SEHK: 20)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SenseTime"
+    ]
+  },
+  {
+    "id": "01-ai",
+    "about": "01.AI is a Chinese AI company that initially developed open-source language models and now sells tailored AI systems to businesses.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Kai-Fu Lee"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/01.AI"
+    ]
+  },
+  {
+    "id": "ai21",
+    "about": "AI21 Labs is an Israeli AI company that has developed language models and writing tools and now focuses on optimising AI agents.",
+    "headquarters": "Tel Aviv, Israel",
+    "founders": [
+      "Yoav Shoham",
+      "Ori Goshen",
+      "Amnon Shashua"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/AI21_Labs",
+      "https://www.calcalistech.com/tags/AI21_Labs"
+    ]
+  },
+  {
+    "id": "inflection",
+    "about": "Inflection AI is a public benefit corporation that develops generative AI software, including the Pi chatbot.",
+    "headquarters": "Palo Alto, California, United States",
+    "founders": [
+      "Reid Hoffman",
+      "Mustafa Suleyman",
+      "Karén Simonyan"
+    ],
+    "ownership": "Private (public benefit corporation)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inflection_AI"
+    ]
+  },
+  {
+    "id": "tii",
+    "about": "The Technology Innovation Institute is a government-funded research centre working on AI, quantum computing, robotics, cryptography and advanced materials.",
+    "headquarters": "Abu Dhabi, United Arab Emirates",
+    "founders": [],
+    "ownership": "Government research institute (part of Abu Dhabi's Advanced Technology Research Council)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Technology_Innovation_Institute",
+      "https://www.tii.ae/about-us"
+    ]
+  },
+  {
+    "id": "bigscience",
+    "about": "BigScience was an open research collaboration, run as a year-long workshop, that produced the multilingual language model BLOOM.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "Open research collaboration (not incorporated)",
+    "sources": [
+      "https://bigscience.huggingface.co/",
+      "https://ar5iv.labs.arxiv.org/html/2212.04960",
+      "https://en.wikipedia.org/wiki/BLOOM_(language_model)"
+    ]
+  },
+  {
+    "id": "databricks",
+    "about": "Databricks provides a cloud platform for data analytics and artificial intelligence, and was started by the creators of Apache Spark.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Ali Ghodsi",
+      "Andy Konwinski",
+      "Ion Stoica",
+      "Patrick Wendell",
+      "Reynold Xin",
+      "Matei Zaharia",
+      "Arsalan Tavakoli"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Databricks"
+    ]
+  },
+  {
+    "id": "reka",
+    "about": "Reka develops multimodal AI models that process text, images, video and audio, along with enterprise agents.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://latent.space/wiki/reka-4b5ab511/",
+      "https://techcrunch.com/2023/06/27/reka-emerges-from-stealth-to-build-custom-ai-models-for-the-enterprise"
+    ]
+  },
+  {
+    "id": "snowflake",
+    "about": "Snowflake provides a cloud-based data platform for storing, sharing and analysing data and building AI applications.",
+    "headquarters": "Menlo Park, California, United States",
+    "founders": [
+      "Benoît Dageville",
+      "Thierry Cruanes",
+      "Marcin Żukowski"
+    ],
+    "ownership": "Public (NYSE: SNOW)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Snowflake_Inc."
+    ]
+  },
+  {
+    "id": "ai2",
+    "about": "Ai2 is a non-profit research institute that conducts AI research and engineering intended to serve the common good.",
+    "headquarters": "Seattle, Washington, United States",
+    "founders": [
+      "Paul Allen"
+    ],
+    "ownership": "Nonprofit",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allen_Institute_for_AI"
+    ]
+  },
+  {
+    "id": "arcee-ai",
+    "about": "Arcee AI is a US model lab that develops and releases open-weight language models.",
+    "headquarters": null,
+    "founders": [
+      "Mark McQuade",
+      "Brian Benedict",
+      "Jacob Solawetz"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://www.arcee.ai/about",
+      "https://www.emcap.com/portfolio/arcee-ai",
+      "https://venturebeat.com/technology/arcees-new-open-source-trinity-large-thinking-is-the-rare-powerful-u-s-made"
+    ]
+  },
+  {
+    "id": "sarvam",
+    "about": "Sarvam AI develops language, speech and vision models with a focus on Indian languages.",
+    "headquarters": "Bengaluru, India",
+    "founders": [
+      "Vivek Raghavan",
+      "Pratyush Kumar"
+    ],
+    "ownership": "Private",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sarvam_AI"
+    ]
+  },
+  {
+    "id": "china-telecom",
+    "about": "China Telecom is a telecommunications operator offering mobile, fixed-line, internet and cloud services; TeleAI is its artificial intelligence research institute.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": "Public (SSE: 601728; SEHK: 728)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/China_Telecom",
+      "https://www.chinatelecom-h.com/en/company/company_overview.php",
+      "https://www.globenewswire.com/news-release/2025/12/19/3208465/0/en/TeleAI-Unveils-Breakthrough-Metric-to-Quantify-AI-Talent-in-Large-Language-Models.html"
+    ]
+  },
+  {
+    "id": "openbmb",
+    "about": "OpenBMB is an open-source community that builds foundation models and related tools, including the MiniCPM family of compact models.",
+    "headquarters": null,
+    "founders": [],
+    "ownership": null,
+    "sources": [
+      "https://github.com/OpenBMB",
+      "https://aiwiki.ai/wiki/openbmb/raw"
+    ]
+  },
+  {
+    "id": "kuaishou",
+    "about": "Kuaishou Technology operates short-video and social apps and develops the Kling AI video generation models.",
+    "headquarters": "Beijing, China",
+    "founders": [
+      "Su Hua",
+      "Cheng Yixiao"
+    ],
+    "ownership": "Public (SEHK: 1024)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kuaishou"
+    ]
+  },
+  {
+    "id": "sand-ai",
+    "about": "Sand.ai develops video generation models, including MAGI-1, and AI video creation products.",
+    "headquarters": null,
+    "founders": [
+      "Cao Yue"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://eu.36kr.com/en/p/3873965241931014",
+      "https://techcrunch.com/2025/04/22/a-chinese-ai-video-startup-appears-to-be-blocking-politically-sensitive-images",
+      "https://aiwiki.ai/wiki/sand_ai/raw"
+    ]
+  },
+  {
+    "id": "subquadratic",
+    "about": "Subquadratic develops language models designed to handle very long inputs using less computing power and memory.",
+    "headquarters": null,
+    "founders": [
+      "Justin Dangel",
+      "Alexander Whedon"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://subq.ai/about",
+      "https://www.technologyreview.com/2026/06/19/1139313/",
+      "https://venturebeat.com/technology/miami-startup-subquadratic-claims-1-000x-ai-efficiency-gain-with-subq-model-researchers-demand-independent-proof"
+    ]
+  },
+  {
+    "id": "ideogram",
+    "about": "Ideogram develops text-to-image models, with an emphasis on rendering legible text within images.",
+    "headquarters": "Toronto, Canada",
+    "founders": [
+      "Mohammad Norouzi",
+      "William Chan",
+      "Chitwan Saharia",
+      "Jonathan Ho"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ideogram_(text-to-image_model)",
+      "https://betakit.com/midjourney-competitor-ideogram-closes-80-million-series-a-round-as-it-launches-latest-text-to-image-model/"
+    ]
+  },
+  {
+    "id": "prime-intellect",
+    "about": "Prime Intellect provides computing infrastructure and tools for training, evaluating and deploying AI models, and develops open models.",
+    "headquarters": "San Francisco, California, United States",
+    "founders": [
+      "Vincent Weisser",
+      "Johannes Hagemann"
+    ],
+    "ownership": null,
+    "sources": [
+      "https://sacra.com/c/prime-intellect",
+      "https://latent.space/wiki/prime-intellect/"
+    ]
+  }
+]

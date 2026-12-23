@@ -149,3 +149,11 @@ test("aaIndex must be present and well formed", () => {
   d.models[0].aaIndex = { score: "40", effort: "max", version: "v5.0.2", checked: "2026-12-14" };
   assert.deepEqual(checkData(d), ["bad aaIndex on m1"]);
 });
+
+test("company profiles need a known company and a source for their facts", () => {
+  const p = { id: "anthropic", about: "x", headquarters: null, founders: [], ownership: null, sources: ["https://x"] };
+  assert.deepEqual(checkData({ ...base(), profiles: [p] }), []);
+  const errs = checkData({ ...base(), profiles: [{ ...p, sources: [] }, { ...p, id: "nope" }, p] }).join("\n");
+  for (const s of ["facts without a source", "unknown company nope", "duplicate company profile anthropic"])
+    assert.match(errs, new RegExp(s));
+});

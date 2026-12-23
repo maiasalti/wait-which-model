@@ -9,7 +9,8 @@ export type DirectoryKey =
   | "voice-models"
   | "harnesses"
   | "agents"
-  | "features";
+  | "features"
+  | "companies";
 
 export interface DirectoryTab {
   key: DirectoryKey;
@@ -26,6 +27,7 @@ export const DIRECTORY_TABS: readonly DirectoryTab[] = [
   { key: "harnesses", label: "Harnesses", href: "/harnesses" },
   { key: "agents", label: "Agents", href: "/agents" },
   { key: "features", label: "Frontier Features", href: "/features" },
+  { key: "companies", label: "Companies", href: "/companies" },
 ];
 
 /** A tab ships only once its data file has an entry, so no empty page is
@@ -118,4 +120,59 @@ export function groupByMonth<E extends Dated>(entries: E[]): { month: string; en
     else groups.push({ month, entries: [e] });
   }
   return groups;
+}
+
+// ── The Companies index: every company with what it has in each directory.
+
+export interface CompanyGroup {
+  key: DirectoryKey;
+  /** Newest first. */
+  entries: Dated[];
+}
+
+export interface CompanyListing<C> {
+  company: C;
+  /** Directories the company has entries in, in tab order. */
+  groups: CompanyGroup[];
+  total: number;
+  /** Date of its newest entry anywhere, "" when none is dated. */
+  latest: string;
+}
+
+/** Derived from the directories themselves, so it can't drift from them.
+ *  Companies with nothing listed are left out. */
+export function companyListings<C extends { id: string }>(
+  companies: C[],
+  directories: { key: DirectoryKey; entries: Dated[] }[]
+): CompanyListing<C>[] {
+  return companies.flatMap((company) => {
+    const groups = directories
+      .map((d) => ({
+        key: d.key,
+        entries: sortEntries(d.entries.filter((e) => e.company === company.id), "newest"),
+      }))
+      .filter((g) => g.entries.length > 0);
+    if (groups.length === 0) return [];
+    return [{
+      company,
+      groups,
+      total: groups.reduce((n, g) => n + g.entries.length, 0),
+      latest: groups.map((g) => entryDate(g.entries[0])).reduce((a, b) => (b > a ? b : a), ""),
+    }];
+  });
+}
+
+export type CompanySort = "name" | "most" | "latest";
+
+export function sortListings<C extends { name: string }>(
+  listings: CompanyListing<C>[],
+  sort: CompanySort
+): CompanyListing<C>[] {
+  const byName = (a: CompanyListing<C>, b: CompanyListing<C>) =>
+    a.company.name.localeCompare(b.company.name, "en", { sensitivity: "base" });
+  return listings.slice().sort((a, b) => {
+    if (sort === "most") return b.total - a.total || byName(a, b);
+    if (sort === "latest") return b.latest.localeCompare(a.latest) || byName(a, b);
+    return byName(a, b);
+  });
 }

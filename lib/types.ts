@@ -142,6 +142,17 @@ export interface Model {
   notes: string;
 }
 
+/** data/company-profiles.json: background facts for a company's page. Null or
+ *  empty when no reliable source gives it; `sources` are shown on the page. */
+export interface CompanyProfile {
+  id: string;
+  about: string | null;
+  headquarters: string | null;
+  founders: string[];
+  ownership: string | null;
+  sources: string[];
+}
+
 export interface Company {
   id: string;
   name: string;

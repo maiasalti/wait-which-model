@@ -1,15 +1,14 @@
 import type { AnyEntry } from "@/lib/types";
-import { companyName, formatDate } from "@/lib/data";
+import { formatDate } from "@/lib/data";
 import { entryDate } from "@/lib/directory";
-import { CompanyLogo } from "../CompanyLogo";
+import { CompanyLink } from "../company/CompanyLink";
 
 export function EntryHeader({ entry, as: H = "h1" }: { entry: AnyEntry; as?: "h1" | "h2" }) {
   const notable = "notable" in entry && entry.notable;
   return (
     <div>
       <div className="flex items-center gap-2">
-        <CompanyLogo companyId={entry.company} size={15} />
-        <span className="mono text-xs uppercase tracking-wider text-ink-2">{companyName(entry.company)}</span>
+        <CompanyLink companyId={entry.company} size={15} />
         {notable && (
           <span className="mono rounded bg-accent/15 px-1.5 py-0.5 text-[10px] uppercase tracking-wider text-accent">
             Notable

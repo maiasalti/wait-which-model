@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CompanyLogo } from "@/components/CompanyLogo";
+import { CompanyLink } from "@/components/company/CompanyLink";
 import { ModelStatsGrid } from "@/components/model/ModelStatsGrid";
 import { ModelBenchmarks } from "@/components/model/ModelBenchmarks";
 import { benchmarkCoverage } from "@/components/model/benchmarkCoverage";
@@ -75,12 +75,7 @@ export default async function ModelPage({
       </Link>
 
       <header className="mt-6">
-        <div className="flex items-center gap-2">
-          <CompanyLogo companyId={model.company} size={17} />
-          <span className="mono text-xs uppercase tracking-wider text-ink-2">
-            {companyName(model.company)}
-          </span>
-        </div>
+        <CompanyLink companyId={model.company} size={17} />
         <h1 className="mt-2 text-3xl font-semibold sm:text-4xl">{model.name}</h1>
         <p className="mono mt-2 text-xs text-ink-3">
           Released {formatDate(model.releaseDate)} · knowledge cutoff{" "}

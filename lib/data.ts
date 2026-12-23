@@ -24,7 +24,8 @@ import type {
   NewsRefType,
 } from "./types";
 import type { Reign } from "./reigns";
-import { companiesWithEntries, sortEntries, type DirectoryKey } from "./directory";
+import { companiesWithEntries, companyListings, sortEntries, type DirectoryKey } from "./directory";
+import { newsAboutCompany } from "./company-news";
 import { NEUTRAL_COMPANY_COLOR, resolveColor } from "./format";
 import { lightPalette, lightVariant } from "./palette";
 
@@ -57,6 +58,13 @@ export function entryById<K extends EntryKind>(kind: K, id: string): DirectoryEn
   return (entries[kind] as DirectoryEntries[K][]).find((e) => e.id === id);
 }
 
+/** Every company with an entry in any directory, for the Companies index.
+ *  Models carry no description, which the index doesn't show. */
+export const companyIndex = companyListings(companies, [
+  { key: "models", entries: models.map((m) => ({ ...m, description: "" })) },
+  ...(Object.keys(entries) as EntryKind[]).map((key) => ({ key, entries: entries[key] })),
+]);
+
 /** Entry counts that decide which Directory tabs are visible. */
 export const directoryCounts: Record<DirectoryKey, number> = {
   models: models.length,
@@ -67,6 +75,7 @@ export const directoryCounts: Record<DirectoryKey, number> = {
   harnesses: entries.harnesses.length,
   agents: entries.agents.length,
   features: entries.features.length,
+  companies: companyIndex.length,
 };
 
 /** news.refs[].type for each directory. */
@@ -201,4 +210,17 @@ export function usedBy(modelId: string): { kind: EntryKind; entry: AnyEntry }[] 
       if (entryModelIds(e).includes(modelId) || ("scores" in e && e.scores.some((s) => s.modelId === modelId)))
         out.push({ kind, entry: e });
   return out;
+}
+
+/** Every story about a company or anything it makes, newest first. */
+export function newsForCompany(company: Company): NewsItem[] {
+  const own = (e: { company: string }) => e.company === company.id;
+  return newsAboutCompany(news, company, {
+    modelIds: new Set(models.filter(own).map((m) => m.id)),
+    refs: new Set(
+      (Object.keys(entries) as EntryKind[]).flatMap((kind) =>
+        (entries[kind] as AnyEntry[]).filter(own).map((e) => `${REF_TYPE[kind]}:${e.id}` as const)
+      )
+    ),
+  });
 }

@@ -8,14 +8,16 @@ import {
   filterEntries,
   sortEntries,
   groupByMonth,
+  companyListings,
+  sortListings,
 } from "./directory.ts";
 
-const ZERO = { models: 0, "image-models": 0, "video-models": 0, "world-models": 0, "voice-models": 0, harnesses: 0, agents: 0, features: 0 };
+const ZERO = { models: 0, "image-models": 0, "video-models": 0, "world-models": 0, "voice-models": 0, harnesses: 0, agents: 0, features: 0, companies: 0 };
 
 test("tabs are in the spec's order", () => {
   assert.deepEqual(
     DIRECTORY_TABS.map((t) => t.label),
-    ["Models", "Image models", "Video models", "World models", "Voice models", "Harnesses", "Agents", "Frontier Features"]
+    ["Models", "Image models", "Video models", "World models", "Voice models", "Harnesses", "Agents", "Frontier Features", "Companies"]
   );
 });
 
@@ -85,4 +87,34 @@ test("groupByMonth buckets consecutive entries by YYYY-MM", () => {
     ["2026-10", ["a", "b"]],
     ["2026-08", ["c"]],
   ]);
+});
+
+const listings = () =>
+  companyListings(
+    [{ id: "z", name: "Zeta" }, { id: "none", name: "None" }, { id: "a", name: "acme" }],
+    [
+      { key: "models", entries: [E("old", "2025-01-01", { company: "z" }), E("new", "2026-05-01", { company: "z" }), E("m", "2026-02-01", { company: "a" })] },
+      { key: "agents", entries: [E("ag", "2026-03-01", { company: "z" })] },
+      { key: "features", entries: [{ id: "f", name: "F", company: "a", description: "", launchDate: "2026-06-01" }] },
+    ]
+  );
+
+test("companyListings groups each company's entries by directory, newest first, and drops empty companies", () => {
+  const [z, a, ...rest] = listings();
+  assert.equal(rest.length, 0);
+  assert.deepEqual(z.groups.map((g) => [g.key, g.entries.map((e) => e.id)]), [["models", ["new", "old"]], ["agents", ["ag"]]]);
+  assert.equal(z.total, 3);
+  assert.equal(z.latest, "2026-05-01");
+  assert.equal(a.latest, "2026-06-01"); // from launchDate
+});
+
+test("sortListings by name ignores case; by count and by latest release run high to low", () => {
+  const ids = (s: "name" | "most" | "latest") => sortListings(listings(), s).map((l) => l.company.id);
+  assert.deepEqual(ids("name"), ["a", "z"]);
+  assert.deepEqual(ids("most"), ["z", "a"]);
+  assert.deepEqual(ids("latest"), ["a", "z"]);
+});
+
+test("the Companies page belongs to the Companies tab", () => {
+  assert.equal(activeDirectoryTab("/companies"), "companies");
 });

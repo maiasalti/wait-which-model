@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { entries, models } from "@/lib/data";
+import { companyIndex, entries, models } from "@/lib/data";
 import { entryDate } from "@/lib/directory";
 import { KINDS } from "@/components/directory/kinds";
 import type { EntryKind } from "@/lib/types";
@@ -9,7 +9,7 @@ const BASE = "https://www.waitwhichmodel.fyi";
 /** Without this the per-model pages exist but nothing points a crawler at them,
  *  since they are only reachable by clicking a card. */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ["", "/compare", "/news", "/info", "/which-model", "/cost-calculator", "/subscribe"].map((path) => ({
+  const staticPages = ["", "/companies", "/compare", "/news", "/info", "/which-model", "/cost-calculator", "/subscribe"].map((path) => ({
     url: `${BASE}${path}`,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.8,
@@ -39,5 +39,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ]
   );
 
-  return [...staticPages, ...modelPages, ...directoryPages];
+  const companyPages = companyIndex.map((l) => ({
+    url: `${BASE}/companies/${l.company.id}`,
+    ...(l.latest ? { lastModified: new Date(l.latest) } : {}),
+    changeFrequency: "weekly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticPages, ...modelPages, ...directoryPages, ...companyPages];
 }
