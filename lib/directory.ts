@@ -20,6 +20,7 @@ export interface DirectoryTab {
 
 export const DIRECTORY_TABS: readonly DirectoryTab[] = [
   { key: "models", label: "Models", href: "/" },
+  { key: "companies", label: "Companies", href: "/companies" },
   { key: "image-models", label: "Image models", href: "/image-models" },
   { key: "video-models", label: "Video models", href: "/video-models" },
   { key: "world-models", label: "World models", href: "/world-models" },
@@ -27,7 +28,6 @@ export const DIRECTORY_TABS: readonly DirectoryTab[] = [
   { key: "harnesses", label: "Harnesses", href: "/harnesses" },
   { key: "agents", label: "Agents", href: "/agents" },
   { key: "features", label: "Frontier Features", href: "/features" },
-  { key: "companies", label: "Companies", href: "/companies" },
 ];
 
 /** A tab ships only once its data file has an entry, so no empty page is

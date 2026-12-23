@@ -17,7 +17,7 @@ const ZERO = { models: 0, "image-models": 0, "video-models": 0, "world-models": 
 test("tabs are in the spec's order", () => {
   assert.deepEqual(
     DIRECTORY_TABS.map((t) => t.label),
-    ["Models", "Image models", "Video models", "World models", "Voice models", "Harnesses", "Agents", "Frontier Features", "Companies"]
+    ["Models", "Companies", "Image models", "Video models", "World models", "Voice models", "Harnesses", "Agents", "Frontier Features"]
   );
 });
 
