@@ -20,6 +20,7 @@ test("round-trips a fully populated state", () => {
       search: "opus",
     },
     picks: ["gpt-4", "claude-opus-4-8"],
+    headToHead: ["sweBenchPro" as const, "hle" as const],
     diffBaseline: "gpt-4",
     diffOthers: ["claude-opus-4-8"],
   };
@@ -63,7 +64,7 @@ test("a deselected-everything state round-trips", () => {
 
 const benchmarkMeta = JSON.parse(
   readFileSync(new URL("../data/benchmarks.json", import.meta.url), "utf8")
-) as { key: string; retired?: boolean }[];
+) as { key: string; unit: string; retired?: boolean }[];
 
 test("every non-retired benchmark key survives the URL round-trip", () => {
   for (const b of benchmarkMeta.filter((x) => !x.retired)) {
@@ -101,4 +102,27 @@ test("legacy open=1 links still mean open weights only", () => {
 
 test("an unknown weights value falls back to all", () => {
   assert.equal(queryToState(new URLSearchParams("weights=banana")).filters.weights, "all");
+});
+
+test("head-to-head accepts exactly the non-retired percentage benchmarks", () => {
+  for (const b of benchmarkMeta) {
+    const { headToHead } = queryToState(new URLSearchParams(`h2h=${b.key}`));
+    assert.deepEqual(headToHead, b.unit === "%" && !b.retired ? [b.key] : null, b.key);
+  }
+});
+
+test("head-to-head: absent or all means all, empty means none, junk is dropped", () => {
+  const h2h = (q: string) => queryToState(new URLSearchParams(q)).headToHead;
+  const all = benchmarkMeta.filter((b) => b.unit === "%" && !b.retired).map((b) => b.key);
+  assert.equal(h2h(""), null);
+  assert.equal(h2h(`h2h=${all.join(",")}`), null);
+  assert.deepEqual(h2h("h2h="), []);
+  assert.deepEqual(h2h("h2h=banana,hle"), ["hle"]);
+  assert.equal(h2h("h2h=banana"), null);
+});
+
+test("the head-to-head choice leaves picks and filters alone", () => {
+  const before = queryToState(new URLSearchParams("bench=hle&min=40&picks=gpt-4,gpt-5"));
+  const after = queryToState(new URLSearchParams(stateToQuery({ ...before, headToHead: ["sweBench"] })));
+  assert.deepEqual(after, { ...before, headToHead: ["sweBench"] });
 });

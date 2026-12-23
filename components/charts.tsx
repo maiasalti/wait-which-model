@@ -19,7 +19,7 @@ import {
   useXAxisScale,
   useYAxisScale,
 } from "recharts";
-import { activeBenchmarks, benchmarkByKey, companyColor, modelCompanies, companyName, formatCostPerTask, formatDate } from "@/lib/data";
+import { benchmarkByKey, companyColor, headToHeadBenchmarks, modelCompanies, companyName, formatCostPerTask, formatDate } from "@/lib/data";
 import { hasActiveHighlight, isHighlighted } from "@/lib/filter";
 import { doublingMonths, evalFit, fitExponential, monthlyCounts, type ExpFit } from "@/lib/projection";
 import { useId, useState } from "react";
@@ -804,23 +804,31 @@ export function CostPerfScatter({
   );
 }
 
-const PCT_KEYS: BenchmarkKey[] = activeBenchmarks
-  .filter((b) => b.unit === "%")
-  .map((b) => b.key);
-
-export function HeadToHead({ picked }: { picked: Model[] }) {
+/** `benchmarks` null shows every percentage benchmark. */
+export function HeadToHead({
+  picked,
+  benchmarks = null,
+}: {
+  picked: Model[];
+  benchmarks?: BenchmarkKey[] | null;
+}) {
   if (picked.length < 2)
     return (
-      <EmptyChart label="Pick two to five models above to compare them across every benchmark." />
+      <EmptyChart label="Pick two to five models above to compare them on the benchmarks you choose." />
     );
 
-  const data = PCT_KEYS.map((k) => {
-    const row: Record<string, string | number | null> = {
-      bench: benchmarkByKey.get(k)?.name ?? k,
-    };
+  if (benchmarks?.length === 0)
+    return <EmptyChart label="Pick at least one benchmark above." />;
+
+  const chosen = headToHeadBenchmarks.filter((b) => !benchmarks || benchmarks.includes(b.key));
+  const data = chosen.map(({ key: k, name }) => {
+    const row: Record<string, string | number | null> = { bench: name };
     for (const m of picked) row[m.id] = m.benchmarks[k] ?? null;
     return row;
   }).filter((row) => picked.some((m) => row[m.id] != null));
+
+  if (data.length === 0)
+    return <EmptyChart label="None of these models has a reported score on the chosen benchmarks." />;
 
   return (
     <figure>

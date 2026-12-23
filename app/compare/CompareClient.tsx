@@ -2,10 +2,10 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
-import { defaultBenchmark, models } from "@/lib/data";
+import { defaultBenchmark, headToHeadBenchmarks, models } from "@/lib/data";
 import { applyFilters } from "@/lib/filter";
 import { DEFAULT_COMPARE_STATE, queryToState, stateToQuery } from "@/lib/compare-url";
-import type { Filters, Highlight } from "@/lib/types";
+import type { BenchmarkKey, Filters, Highlight } from "@/lib/types";
 import { FilterRail } from "@/components/FilterRail";
 import { CostPerfScatter, HeadToHead, ReleasesTimeline } from "@/components/charts";
 import { SpecDiff } from "@/components/SpecDiff";
@@ -35,6 +35,7 @@ export default function CompareClient() {
   // No fallback here — DEFAULT_PICKS in lib/compare-url.ts is the single
   // source of truth, so an untouched page serialises to a bare URL.
   const [picks, setPicks] = useState<string[]>(initial.picks);
+  const [h2hBenchmarks, setH2hBenchmarks] = useState<BenchmarkKey[] | null>(initial.headToHead);
   const [showLabels, setShowLabels] = useState(false);
   const [now] = useState(() => new Date());
   const [diffBaseline, setDiffBaseline] = useState<string | null>(initial.diffBaseline);
@@ -52,14 +53,22 @@ export default function CompareClient() {
   // `replace`, not `push`: filtering is not navigation, and every keystroke in
   // the search box would otherwise become a back-button entry.
   useEffect(() => {
-    const q = stateToQuery({ ...COMPARE_DEFAULTS, filters, picks, diffBaseline, diffOthers }, COMPARE_DEFAULTS);
+    const q = stateToQuery({ ...COMPARE_DEFAULTS, filters, picks, headToHead: h2hBenchmarks, diffBaseline, diffOthers }, COMPARE_DEFAULTS);
     router.replace(q ? `?${q}` : "/compare", { scroll: false });
-  }, [filters, picks, diffBaseline, diffOthers, router]);
+  }, [filters, picks, h2hBenchmarks, diffBaseline, diffOthers, router]);
 
   const togglePick = (id: string) => {
     setPicks((p) =>
       p.includes(id) ? p.filter((x) => x !== id) : p.length < MAX_PICKS ? [...p, id] : p
     );
+  };
+
+  const h2hShown = h2hBenchmarks ?? headToHeadBenchmarks.map((b) => b.key);
+  const toggleH2h = (key: BenchmarkKey) => {
+    const next = headToHeadBenchmarks
+      .map((b) => b.key)
+      .filter((k) => (k === key ? !h2hShown.includes(k) : h2hShown.includes(k)));
+    setH2hBenchmarks(next.length === headToHeadBenchmarks.length ? null : next);
   };
 
   return (
@@ -137,7 +146,43 @@ export default function CompareClient() {
                   </button>
                 ))}
             </div>
-            <HeadToHead picked={picked} />
+            <h3 className="mono text-xs font-semibold uppercase tracking-widest text-ink">
+              Head-to-head benchmarks ({h2hShown.length}/{headToHeadBenchmarks.length})
+            </h3>
+            <div
+              className="mt-2 mb-4 flex flex-wrap gap-1.5"
+              role="group"
+              aria-label="Benchmarks on the head-to-head chart"
+            >
+              {headToHeadBenchmarks.map((b) => {
+                const on = h2hShown.includes(b.key);
+                const unscored = picked.length > 0 && picked.every((m) => m.benchmarks[b.key] == null);
+                return (
+                  <button
+                    key={b.key}
+                    onClick={() => toggleH2h(b.key)}
+                    aria-pressed={on}
+                    className={`rounded border px-2 py-1 text-xs ${
+                      on
+                        ? "border-line-strong bg-surface-2 text-ink"
+                        : "border-line text-ink-2 hover:text-ink"
+                    }`}
+                  >
+                    {b.name}
+                    {unscored && <span className="text-ink-3"> · no scores</span>}
+                  </button>
+                );
+              })}
+              {h2hBenchmarks && (
+                <button
+                  onClick={() => setH2hBenchmarks(null)}
+                  className="px-2 py-1 text-xs text-accent hover:underline"
+                >
+                  Show all
+                </button>
+              )}
+            </div>
+            <HeadToHead picked={picked} benchmarks={h2hBenchmarks} />
           </section>
 
           <hr className="border-line-strong" />

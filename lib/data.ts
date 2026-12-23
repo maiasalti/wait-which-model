@@ -96,6 +96,9 @@ export const benchmarks = benchmarksJson as BenchmarkMeta[];
  *  Compare's picker, the head-to-head chart and the URL allowlist. */
 export const activeBenchmarks = benchmarks.filter((b) => !b.retired);
 
+/** The benchmarks the head-to-head chart can show: its axis is a percentage. */
+export const headToHeadBenchmarks = activeBenchmarks.filter((b) => b.unit === "%");
+
 /** Compare's opening benchmark: the active one most reported by models
  *  released in the last 3 months of data (see `mostReportedBenchmark`). */
 export const defaultBenchmark = mostReportedBenchmark(

@@ -4,6 +4,9 @@ import { DEFAULT_FILTERS } from "./filter.ts";
 export interface CompareState {
   filters: Filters;
   picks: string[];
+  /** Benchmarks on the head-to-head chart. `null` means all of them, so a
+   *  benchmark added later shows up without anyone re-selecting. */
+  headToHead: BenchmarkKey[] | null;
   diffBaseline: string | null;
   diffOthers: string[];
 }
@@ -22,6 +25,7 @@ export const DEFAULT_PICKS = [
 export const DEFAULT_COMPARE_STATE: CompareState = {
   filters: DEFAULT_FILTERS,
   picks: DEFAULT_PICKS,
+  headToHead: null,
   diffBaseline: null,
   diffOthers: [],
 };
@@ -44,6 +48,21 @@ const BENCHMARKS: BenchmarkKey[] = [
   "gpqaDiamond", "sweBench", "sweBenchPro", "terminalBench",
   "hle", "lmarenaElo", "gdpvalAA", "arcAgi2",
 ];
+
+/** The head-to-head chart's axis is a percentage, so it takes only the "%"
+ *  benchmarks (same test pin as above). */
+const HEAD_TO_HEAD: BenchmarkKey[] = [
+  "gpqaDiamond", "sweBench", "sweBenchPro", "terminalBench", "hle", "arcAgi2",
+];
+
+/** `h2h=` (empty) means the user switched every benchmark off; a list with
+ *  nothing recognisable in it is a mangled link and falls back to all. */
+function headToHeadFrom(raw: string | null): BenchmarkKey[] | null {
+  if (raw == null) return null;
+  const keys = HEAD_TO_HEAD.filter((k) => list(raw).includes(k));
+  if (keys.length === HEAD_TO_HEAD.length) return null;
+  return keys.length > 0 || raw === "" ? keys : null;
+}
 
 const num = (raw: string | null): number | null => {
   if (raw == null) return null;
@@ -75,6 +94,7 @@ export function stateToQuery(
   if (f.maxInputPrice != null) p.set("max", String(f.maxInputPrice));
   if (f.search) p.set("q", f.search);
   if (!sameList(state.picks, defaults.picks)) p.set("picks", state.picks.join(","));
+  if (state.headToHead) p.set("h2h", state.headToHead.join(","));
   if (state.diffBaseline) p.set("base", state.diffBaseline);
   if (state.diffOthers.length) p.set("vs", state.diffOthers.join(","));
 
@@ -118,6 +138,7 @@ export function queryToState(
     // an explicitly empty `picks=` means the user deselected everything and
     // wants that shared.
     picks: params.has("picks") ? list(params.get("picks")) : defaults.picks,
+    headToHead: headToHeadFrom(params.get("h2h")),
     diffBaseline: params.get("base"),
     diffOthers: list(params.get("vs")),
   };
