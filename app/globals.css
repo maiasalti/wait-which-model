@@ -10,6 +10,7 @@
   --ink: #edf0f8;
   --ink-2: #9aa4c0;
   --ink-3: #5f6884;
+  --ideogram-mark: #fff9f4;
   --accent: #8fa3d9;
   /* Native controls and scrollbars follow the active theme. */
   color-scheme: dark;
@@ -40,6 +41,7 @@
     --ink: #10142a;
     --ink-2: #4a5373;
     --ink-3: #646c8a;
+    --ideogram-mark: #232425;
     --accent: #3b54a6;
     --wash: #1e2850;
     /* Tailwind's 700 steps — legible as text on the light surfaces. */
