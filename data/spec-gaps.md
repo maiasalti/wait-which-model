@@ -522,3 +522,6 @@ hydra-1-flash · apiIds · 2026-12-24 · No official model string confirmed. Lef
 nemotron-labs-cascade-3 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
 nemotron-labs-cascade-3 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
 nemotron-labs-cascade-3 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+nemotron-labs-dory-2-0-4b · predecessorId · 2026-12-28 · No lab statement calls this a replacement for Dory1.0-4B (NVIDIA's prior looped-model release) or any other Nemotron model; sources describe it only as the next version in the same research line, which is lineage not supersession. Left null.
+nemotron-labs-dory-2-0-4b · retirementDate · 2026-12-28 · Brand-new release; no lifecycle notice. Left null.
+nemotron-labs-dory-2-0-4b · apiIds · 2026-12-28 · No hosted/aggregator listing (OpenRouter, DeepInfra, Together) found; weights-only release. Left [].
