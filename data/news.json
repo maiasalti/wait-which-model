@@ -249,7 +249,9 @@
     "companies": [
       "nvidia"
     ],
-    "modelIds": [],
+    "modelIds": [
+      "nemotron-labs-dory-2-0-4b"
+    ],
     "sourceName": "NVIDIA",
     "sourceUrl": "https://research.nvidia.com/labs/nemotron/dory2.0/"
   },

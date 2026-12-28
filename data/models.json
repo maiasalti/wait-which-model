@@ -26210,5 +26210,67 @@
       "Every score is NVIDIA's own"
     ],
     "notes": "An open 30B-parameter mixture-of-experts model (about 3B active) from NVIDIA's Nemotron-Labs research group, released 2026-12-18 as Nemotron-Labs-Cascade-3-30B-A3B and post-trained from the Nemotron 3 Nano base. All benchmarks are from NVIDIA's model card: SWE-bench Verified 75.7, SWE-bench Pro 59.4 (the original V1; NVIDIA also gives 95.3 on V2), Terminal-Bench 2.1 85.3, AIME 2026 93.8, GPQA Diamond 84.8 and HLE 15.4 without tools."
+  },
+  {
+    "id": "nemotron-labs-dory-2-0-4b",
+    "name": "Nemotron-Labs Dory2.0 4B",
+    "company": "nvidia",
+    "releaseDate": "2026-12-22",
+    "status": "superseded",
+    "tier": "fast",
+    "modality": "text",
+    "type": "llm",
+    "contextWindow": 262144,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "self-host",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": null,
+      "name": "OpenMDW-1.1",
+      "kind": "permissive",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": 75.6,
+      "sweBench": 65.5,
+      "sweBenchPro": null,
+      "terminalBench": 30.1,
+      "aime": 93.4,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "One checkpoint trades inference compute for accuracy by looping the same 24-layer shared block up to four times, rather than needing a separate larger model for harder questions",
+      "Generates markedly fewer output tokens as the loop count rises, so running it more carefully doesn't multiply token spend the way a bigger model would",
+      "Ships pre-quantized in BF16, NVFP4 and GGUF, so it's easy to get running on a single consumer GPU"
+    ],
+    "weaknesses": [
+      "Every published score is NVIDIA's own single-run measurement; no independent lab or Artificial Analysis evaluation exists yet",
+      "No hosted option anywhere found — using it at all means running the weights yourself and choosing a loop count for the task",
+      "More loops isn't uniformly better: its Terminal-Bench score actually peaks at three loops and dips at four, so the trade-off needs tuning per task"
+    ],
+    "notes": "4.12B-parameter dense hybrid of Gated DeltaProduct and multi-head attention layers (arXiv:2610.12582, \"One Model to Loop Them All\"); the shared 24-layer block can run 1-4 times per forward pass (K). Benchmarks are NVIDIA's own figures from its research page/model card at K=4 (the maximum/best setting) unless noted, cross-checked across several third-party aggregators since the primary Hugging Face card and research.nvidia.com page could not be fetched from this sandbox: SWE-bench Verified rises from 47.1 at K=1 to 65.5 at K=4; GPQA Diamond from 65.7 to 75.6; Terminal-Bench 2.1 peaks at 30.8 (K=3) before dipping to 30.1 at K=4; AIME 2025 reaches 94.6 at K=4, higher than the recorded AIME 2026 figure of 93.4. HLE, SWE-bench Pro, LMArena Elo and ARC-AGI-2 are unpublished. Context window is 262,144 tokens (256K) per the model card; no max output cap or knowledge cutoff was found. No lab statement calls this a replacement for Dory1.0-4B or any Nemotron model, so predecessorId stays null."
   }
 ]
