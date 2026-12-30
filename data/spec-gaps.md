@@ -522,3 +522,6 @@ hydra-1-flash · apiIds · 2026-12-24 · No official model string confirmed. Lef
 nemotron-labs-cascade-3 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
 nemotron-labs-cascade-3 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
 nemotron-labs-cascade-3 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+hy4-1-flash · predecessorId · 2026-12-30 · Secondary reporting says Tencent Cloud swapped it in for Hy4 flash in its hosted API, but that traces to a customer notice, not a primary Tencent statement calling it a replacement. Left null.
+hy4-1-flash · apiIds · 2026-12-30 · No official Tencent Cloud model-string confirmed from a primary source (huggingface.co and the Hunyuan GitHub repo were both unreachable from this sandbox's network). Left empty.
+hy4-1-flash · license (spdx/version) · 2026-12-30 · Could not fetch the license file directly (huggingface.co unreachable); name recorded as "Tencent Hy License" without a version number, carried forward from the Hy4 flash entry's classification.

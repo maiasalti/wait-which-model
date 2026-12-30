@@ -26210,5 +26210,67 @@
       "Every score is NVIDIA's own"
     ],
     "notes": "An open 30B-parameter mixture-of-experts model (about 3B active) from NVIDIA's Nemotron-Labs research group, released 2026-12-18 as Nemotron-Labs-Cascade-3-30B-A3B and post-trained from the Nemotron 3 Nano base. All benchmarks are from NVIDIA's model card: SWE-bench Verified 75.7, SWE-bench Pro 59.4 (the original V1; NVIDIA also gives 95.3 on V2), Terminal-Bench 2.1 85.3, AIME 2026 93.8, GPQA Diamond 84.8 and HLE 15.4 without tools."
+  },
+  {
+    "id": "hy4-1-flash",
+    "name": "Hy4.1 flash",
+    "company": "tencent",
+    "releaseDate": "2026-12-24",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": 0.07,
+      "outputPerMTok": 0.281
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": null,
+      "name": "Tencent Hy License",
+      "kind": "restricted",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Computer-use and office-task follow-through visibly improved over the Hy4 flash checkpoint it replaces, despite no architecture change",
+      "Shipped as a drop-in swap at the same price and tier as Hy4 flash, so existing integrations inherit the gain with no migration step",
+      "Open weights ship same-day in a quantized INT4 build alongside the full release, lowering the hardware bar to self-host"
+    ],
+    "weaknesses": [
+      "Released days before this entry was written — no independent lab had measured it yet, so every figure in circulation traces back to Tencent's own model card",
+      "Tencent swapped it into its hosted API in place of Hy4 flash without a way to pin the old checkpoint, leaving no fallback for integrations tuned against the prior behavior",
+      "Base-model knowledge benchmarks trail the full Hy4 base, the usual cost paid for the smaller active-parameter count"
+    ],
+    "notes": "Flash-tier refresh of the Hy4 family: Tencent's own figures put it at 220B total / 12B active parameters (reports again describe a roughly 64B-parameter Engram lookup block on top of the MoE backbone) with a 1,048,576-token context window, carried over unchanged from Hy4 flash. Tencent reports OSWorld 2.1 at 74.9% (up from Hy4 flash's 68.1) and its internal WorkIndex 2.0 office benchmark at 58.5 against 60.1 for full Hy4, plus a Base-model MMLU/MMLU-Pro of 88.7/71.1 (vs. 91.6 MMLU for Hy4 Base) — none map cleanly to this site's tracked benchmark keys, so all ten are left null. Pricing and license are carried over from Hy4 flash (Tencent Hy License, not Apache 2.0) per multiple reports stating the price is unchanged; maxOutput, knowledgeCutoff, apiIds and aaIndex are unpublished/unverified as of launch week. predecessorId left null: Tencent Cloud reportedly swapped it in for Hy4 flash in its hosted API, but that claim traces to secondary reporting of a customer notice, not a primary Tencent statement explicitly calling it a replacement."
   }
 ]

@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-24-hy4-1-flash",
+    "date": "2026-12-24",
+    "title": "Tencent releases Hy4.1 flash",
+    "summary": "Tencent's Hunyuan team published open weights for Hy4.1 flash, a refreshed flash-tier checkpoint in the Hy4 family reporting a jump on its OSWorld 2.1 computer-use benchmark over the prior Hy4 flash release, at the same price and context window.",
+    "category": "release",
+    "companies": [
+      "tencent"
+    ],
+    "modelIds": [
+      "hy4-1-flash"
+    ],
+    "sourceName": "Hugging Face",
+    "sourceUrl": "https://huggingface.co/tencent/Hy4.1-flash"
+  },
+  {
     "id": "2026-12-23-glm-5-4-weights",
     "date": "2026-12-23",
     "title": "Z.ai publishes the GLM-5.4 weights on Hugging Face",
