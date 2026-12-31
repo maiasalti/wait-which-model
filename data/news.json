@@ -1,9 +1,9 @@
 [
   {
-    "id": "2026-12-24-ling-3-3-flash",
-    "date": "2026-12-24",
+    "id": "2026-12-26-ling-3-3-flash",
+    "date": "2026-12-26",
     "title": "Ant Group releases Ling-3.3-flash",
-    "summary": "InclusionAI published Ling-3.3-flash, a 560B-parameter (25B active) native multimodal mixture-of-experts model with a 1,048,576-token context window, under the MIT license on Hugging Face and ModelScope. Ant pitches it at agentic and automation workloads rather than coding, and its own figures put its Artificial Analysis Intelligence Index score at 41, up from 30 for Ling-3.2-flash.",
+    "summary": "InclusionAI published Ling-3.3-flash, a 560B-parameter (25B active) native multimodal mixture-of-experts model with a 1,048,576-token context window, under the MIT license on Hugging Face and ModelScope. Ant reports strong agentic and automation scores (AutomationBench-AA, Terminal-Bench 4.1) and an Artificial Analysis Intelligence Index of 41, up from 30 for Ling-3.2-flash, though its own comparison shows it weakest on real-world software-maintenance tasks.",
     "category": "release",
     "companies": [
       "ant-group"
