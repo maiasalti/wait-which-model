@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-24-ling-3-3-flash",
+    "date": "2026-12-24",
+    "title": "Ant Group releases Ling-3.3-flash",
+    "summary": "InclusionAI published Ling-3.3-flash, a 560B-parameter (25B active) native multimodal mixture-of-experts model with a 1,048,576-token context window, under the MIT license on Hugging Face and ModelScope. Ant pitches it at agentic and automation workloads rather than coding, and its own figures put its Artificial Analysis Intelligence Index score at 41, up from 30 for Ling-3.2-flash.",
+    "category": "release",
+    "companies": [
+      "ant-group"
+    ],
+    "modelIds": [
+      "ling-3-3-flash"
+    ],
+    "sourceName": "Hugging Face",
+    "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+  },
+  {
     "id": "2026-12-23-glm-5-4-weights",
     "date": "2026-12-23",
     "title": "Z.ai publishes the GLM-5.4 weights on Hugging Face",

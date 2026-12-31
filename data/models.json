@@ -26210,5 +26210,67 @@
       "Every score is NVIDIA's own"
     ],
     "notes": "An open 30B-parameter mixture-of-experts model (about 3B active) from NVIDIA's Nemotron-Labs research group, released 2026-12-18 as Nemotron-Labs-Cascade-3-30B-A3B and post-trained from the Nemotron 3 Nano base. All benchmarks are from NVIDIA's model card: SWE-bench Verified 75.7, SWE-bench Pro 59.4 (the original V1; NVIDIA also gives 95.3 on V2), Terminal-Bench 2.1 85.3, AIME 2026 93.8, GPQA Diamond 84.8 and HLE 15.4 without tools."
+  },
+  {
+    "id": "ling-3-3-flash",
+    "name": "Ling-3.3-flash",
+    "company": "ant-group",
+    "releaseDate": "2026-12-24",
+    "status": "unknown",
+    "tier": "fast",
+    "modality": "multimodal",
+    "type": "llm",
+    "contextWindow": 1048576,
+    "maxOutput": null,
+    "pricing": {
+      "inputPerMTok": null,
+      "outputPerMTok": null
+    },
+    "costPerTask": {
+      "usd": null,
+      "effort": null
+    },
+    "openWeights": true,
+    "availability": "general",
+    "knowledgeCutoff": null,
+    "speed": {
+      "outputTokensPerSec": null,
+      "timeToFirstTokenSec": null,
+      "effort": null
+    },
+    "license": {
+      "spdx": "MIT",
+      "name": "MIT License",
+      "kind": "permissive",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "commercialUse": true
+    },
+    "apiIds": [],
+    "retirementDate": null,
+    "predecessorId": null,
+    "aaIndex": null,
+    "benchmarks": {
+      "mmluPro": null,
+      "gpqaDiamond": null,
+      "sweBench": null,
+      "sweBenchPro": null,
+      "terminalBench": null,
+      "aime": null,
+      "hle": null,
+      "lmarenaElo": null,
+      "gdpvalAA": null,
+      "arcAgi2": null
+    },
+    "strengths": [
+      "Positions itself for agentic and automation workflows rather than coding — Ant's own evaluation has it strongest on tasks that chain tools and documents together",
+      "Natively multimodal at the same 560B-total/25B-active scale as Ling-3.2-flash, now layered with a workflow-automation focus Ant measures with its own AutomationBench",
+      "Open weights ship same-day under the MIT license on Hugging Face and ModelScope, so self-hosting needs no separate request"
+    ],
+    "weaknesses": [
+      "Software-development tasks were its weakest category in Ant's own evaluation — the opposite emphasis from coding-first open releases",
+      "At 560B total parameters it needs a multi-GPU cluster to run, out of reach for a single-GPU self-hoster despite the open license",
+      "Released days before this entry was written — every figure in circulation traces back to Ant's own model card, with no independent lab evaluation yet"
+    ],
+    "notes": "InclusionAI's (Ant Group) 560B-total/25B-active native multimodal MoE, the same scale as Ling-3.2-flash, released 2026-12-24 (one source dates the model-card text itself 2026-12-25) under the MIT license on Hugging Face/ModelScope; DeepInfra lists a hosted endpoint, which is why availability is general despite no OpenRouter listing being found. Ant's own Artificial Analysis Intelligence Index figure of 41 (v5.1.1, up from Ling-3.2-flash's 30) is vendor-reported from a chart embedded in the model card — Artificial Analysis's own site had not published a Ling-3.3-flash page as of 2026-12-25, so aaIndex is left null rather than taken on trust. None of the ten tracked benchmarks are published; Ant reports an HLE-Diamond score and a Terminal-Bench-Science 0.1 score, neither of which maps to this site's tracked HLE or Terminal-Bench 2.1 (2.1-only) keys. Pricing conflicts across secondary listings (a DeepInfra-sourced figure near $0.30/$0.90 per MTok, an OpenRouter-style card nearer $0.35/$1.40, and a yuan-denominated direct-API figure) with no single official number confirmed, so pricing is left null. predecessorId left null: aggregators describe it as replacing Ling-3.2-flash, but no primary Ant/InclusionAI statement explicitly calling it a replacement was found."
   }
 ]

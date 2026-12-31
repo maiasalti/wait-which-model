@@ -522,3 +522,6 @@ hydra-1-flash · apiIds · 2026-12-24 · No official model string confirmed. Lef
 nemotron-labs-cascade-3 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
 nemotron-labs-cascade-3 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
 nemotron-labs-cascade-3 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+ling-3-3-flash · predecessorId · 2026-12-24 · No explicit replacement statement in InclusionAI's launch material; aggregators call it a successor to Ling-3.2-flash, which isn't primary-source evidence. Left null.
+ling-3-3-flash · apiIds · 2026-12-24 · DeepInfra hosts it but no official per-provider model string confirmed; OpenRouter listing not found as of this run. Left empty.
+ling-3-3-flash · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
