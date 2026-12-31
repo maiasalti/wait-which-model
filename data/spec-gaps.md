@@ -522,3 +522,6 @@ hydra-1-flash · apiIds · 2026-12-24 · No official model string confirmed. Lef
 nemotron-labs-cascade-3 · predecessorId · 2026-12-24 · No explicit replacement statement in the lab's launch material. Left null.
 nemotron-labs-cascade-3 · speed · 2026-12-24 · No Artificial Analysis speed figure found. Left null.
 nemotron-labs-cascade-3 · apiIds · 2026-12-24 · No official model string confirmed. Left empty.
+ling-3-3-flash · predecessorId · 2026-12-31 · No explicit replacement statement in InclusionAI's launch material; aggregators call it a successor to Ling-3.2-flash, which isn't primary-source evidence. Left null.
+ling-3-3-flash · apiIds · 2026-12-31 · DeepInfra hosts it but no official per-provider model string confirmed; secondary coverage of Ant's developer docs (developer.ant-ling.com) suggests the id "Ling-3.3-flash" (matching the "ant-ling" provider already used for ling-2-6-1t), but that page could not be opened to confirm. Left empty — re-check once that page is reachable.
+ling-3-3-flash · speed · 2026-12-31 · No Artificial Analysis speed figure found. Left null.
